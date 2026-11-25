@@ -10,7 +10,7 @@ with tarfile.open(target,'w:gz',compresslevel=1) as archive:
     archive.add(checkpoint,arcname=checkpoint.relative_to(root))
     for name,record in [('latest.json',latest),('status.json',state)]:
         data=(json.dumps(record,indent=2)+'\n').encode()
-        item=tarfile.TarInfo('runs/pretrain-42-finite/'+name); item.size=len(data)
+        item=tarfile.TarInfo('runs/pretrain-42-finite/'+name); item.size=len(data); item.mtime=int(time.time())
         archive.addfile(item,io.BytesIO(data))
     for p in sorted(run.rglob('*')):
         if not p.is_file() or 'resume' in p.relative_to(run).parts or p.name in ('latest.json','status.json') or p.name.endswith('.tmp'):

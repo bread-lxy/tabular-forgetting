@@ -1,0 +1,17 @@
+{
+  "last_monitor_before_gap": "2026-11-25T19:50:15+08:00",
+  "monitor_reconnected": "2026-11-25T21:35:09+08:00",
+  "cause": "local tool host wait timeout and runtime replacement",
+  "training_pid_unchanged": 37854,
+  "training_process_interrupted": false,
+  "backup_step": 206000,
+  "backup_hash_verified": true,
+  "logs_cover_every_update_through": 206000,
+  "all_logged_losses_and_gradients_finite": true,
+  "total_nonfinite_rejections_since_resume": 3,
+  "new_rejected_task_ids": [
+    146441,
+    177870
+  ],
+  "each_new_task_accepted_on_attempt": 2
+}
