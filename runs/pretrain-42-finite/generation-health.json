@@ -1,6 +1,6 @@
 {
-  "updates_since_resume": 6232,
-  "last_step": 40232,
+  "updates_since_resume": 76752,
+  "last_step": 110752,
   "nonfinite_rejections": 1,
   "affected_tasks": [
     {
@@ -11,10 +11,10 @@
     }
   ],
   "all_logged_losses_and_gradients_finite": true,
-  "mean_update_seconds": 0.09100689626937261,
-  "mean_data_wait_seconds": 0.0008227744788907,
+  "mean_update_seconds": 0.09075643421662903,
+  "mean_data_wait_seconds": 0.00017054770451989618,
   "branch_counts": {
-    "tree_scm": 1928,
-    "mlp_scm": 4304
+    "tree_scm": 23019,
+    "mlp_scm": 53733
   }
 }
