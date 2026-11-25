@@ -1,0 +1,120 @@
+{
+  "environment": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "torch": "2.9.1",
+      "numpy": "2.3.5",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.0.2",
+      "schedulefree": "1.4.1",
+      "pandas": "2.3.3",
+      "openml": "0.15.1",
+      "PyYAML": "6.0.3",
+      "tabicl": null
+    },
+    "cuda": null,
+    "gpu": null
+  },
+  "synthetic": {
+    "validation": {
+      "tables": 1000,
+      "identity": "448033caa1c9fb7a842e4c6c6e79c8867efca8815925095d18e931b7c255547b",
+      "branches": {
+        "tree_scm": 312,
+        "mlp_scm": 688
+      },
+      "requested_classes": {
+        "3": 57,
+        "2": 554,
+        "8": 57,
+        "6": 44,
+        "9": 62,
+        "10": 62,
+        "7": 61,
+        "4": 49,
+        "5": 54
+      },
+      "actual_classes": {
+        "3": 64,
+        "2": 556,
+        "8": 52,
+        "6": 46,
+        "7": 67,
+        "9": 61,
+        "10": 49,
+        "4": 49,
+        "5": 56
+      },
+      "actual_features_range": [
+        2,
+        100
+      ],
+      "context_rows_range": [
+        102,
+        921
+      ],
+      "regenerations": 41,
+      "manifest_sha256": "5bef266b0b5e77fdbe48ccffd2cede9f544c92d0170bb57ff072d6dd935e5178"
+    },
+    "test": {
+      "tables": 1000,
+      "identity": "3137a432c101aa39c8ea4737dccd32ef128146ad650339aaadd30e09301e970a",
+      "branches": {
+        "tree_scm": 297,
+        "mlp_scm": 703
+      },
+      "requested_classes": {
+        "3": 58,
+        "2": 565,
+        "8": 67,
+        "10": 51,
+        "9": 56,
+        "6": 52,
+        "7": 52,
+        "4": 44,
+        "5": 55
+      },
+      "actual_classes": {
+        "3": 61,
+        "2": 569,
+        "8": 67,
+        "10": 45,
+        "9": 45,
+        "6": 52,
+        "7": 53,
+        "4": 50,
+        "5": 58
+      },
+      "actual_features_range": [
+        2,
+        100
+      ],
+      "context_rows_range": [
+        102,
+        919
+      ],
+      "regenerations": 56,
+      "manifest_sha256": "84208aae2019d85a2d7a2aa78d8d8ad42db7f6672d6d98c931088154632a61e1"
+    },
+    "disjoint_seeds_and_contents": true
+  },
+  "real": {
+    "tasks": 38,
+    "folds": 594,
+    "all_context_preprocessing_finite": true,
+    "manifest_sha256": "bc50eaf4b9fa756cddeef23e0e4c68e94b445470dc61aa94a150a78a29fc162f"
+  },
+  "tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "16",
+    "time": "76.282",
+    "timestamp": "2026-11-25T12:17:33.408385+08:00",
+    "hostname": "LAPTOP-SH6TASGQ"
+  },
+  "complete_for_requested_inputs": true
+}

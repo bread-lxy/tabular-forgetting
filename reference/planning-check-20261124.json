@@ -1,0 +1,343 @@
+{
+  "checked_date": "2026-11-24",
+  "timezone": "Asia/Shanghai",
+  "task": "Project recording and experiment planning only",
+  "workspace_root": "C:/Users/lixue/Documents/ChatGPT/nanotabpfn",
+  "markdown_documents": 21,
+  "local_references_checked": 332,
+  "internal_explicit_anchors_checked": 40,
+  "missing_targets": [],
+  "missing_internal_anchors": [],
+  "documents_unreachable_from_readme": [],
+  "trailing_whitespace": [],
+  "external_references_present": 17,
+  "primary_sources_consulted": [
+    "https://arxiv.org/html/2511.03634v1",
+    "https://arxiv.org/html/2502.05564v2",
+    "https://arxiv.org/html/2506.08982v2",
+    "https://arxiv.org/html/2506.16791v1",
+    "https://arxiv.org/html/2510.06162v2",
+    "https://arxiv.org/pdf/2210.07229.pdf",
+    "https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases"
+  ],
+  "source_scope": "Targeted original papers and official documentation; other inherited web references retain their earlier verification dates.",
+  "input_checks": [
+    {
+      "path": "C:/Users/lixue/Downloads/nano预训练.md",
+      "bytes": 4675,
+      "sha256": "5cd8109dfcae209d50e813a25f56eb557f5b89388e3b4a29997c676ad498ca69",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/lixue/Downloads/旧能力评价.md",
+      "bytes": 12548,
+      "sha256": "7078c8b9db3bb45a13f77b0605e985e2af7c9978ae67c9e322b738cbb13693c0",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/lixue/Downloads/表格模型遗忘现象任务1.md",
+      "bytes": 8663,
+      "sha256": "8f986eda450b814e3477ed0da350c2b2ad55bc5b8001bb3710b2ee7722252c69",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/lixue/Downloads/微调数据&nano预训练&旧能力评价.md",
+      "bytes": 4415,
+      "sha256": "44e80f1e26ea5fc6bdddb63e9ae95b38a3e26be790b05dd405893bb1bf00b2f2",
+      "unchanged": true
+    }
+  ],
+  "protected_source_files_checked": 167,
+  "changed_protected_source_files": [
+    "AGENTS.md",
+    "brainstorm.md",
+    "docs/experiment-plan.md",
+    "docs/research-agreement.md",
+    "handoff.md",
+    "paper/README.md",
+    "README.md",
+    "related_work/README.md",
+    "workflow.md"
+  ],
+  "document_changes_from_local_backup": [
+    {
+      "path": "README.md",
+      "added_lines": 3,
+      "removed_lines": 1
+    },
+    {
+      "path": "handoff.md",
+      "added_lines": 25,
+      "removed_lines": 20
+    },
+    {
+      "path": "workflow.md",
+      "added_lines": 16,
+      "removed_lines": 5
+    },
+    {
+      "path": "docs/research-agreement.md",
+      "added_lines": 20,
+      "removed_lines": 5
+    },
+    {
+      "path": "docs/experiment-plan.md",
+      "added_lines": 73,
+      "removed_lines": 22
+    },
+    {
+      "path": "brainstorm.md",
+      "added_lines": 14,
+      "removed_lines": 4
+    },
+    {
+      "path": "dataset.md",
+      "added_lines": 21,
+      "removed_lines": 2
+    },
+    {
+      "path": "experiment/evaluation.md",
+      "added_lines": 43,
+      "removed_lines": 18
+    },
+    {
+      "path": "related_work/README.md",
+      "added_lines": 1,
+      "removed_lines": 0
+    },
+    {
+      "path": "related_work/nanotabpfn-pretraining.md",
+      "added_lines": 3,
+      "removed_lines": 1
+    },
+    {
+      "path": "reference/README.md",
+      "added_lines": 5,
+      "removed_lines": 1
+    }
+  ],
+  "model_training_or_evaluation_performed": false,
+  "remote_compute_connected": false,
+  "github_repository_created": false,
+  "git_commit_created": false,
+  "decision_status": {
+    "six_layer_multiclass_and_tabicl_v1_mix_scm": "priority_candidates_pending_adoption_conditions",
+    "finetuning_tasks": "all_5_to_6_reselected_names_pending",
+    "main_old_ability_evaluation": "independent_synthetic_and_historical_38",
+    "historical_38_splits": "official_stratified_3fold_less_than_2500_repeat10_otherwise_repeat3",
+    "real_metrics": "pending_user_requested_sources_and_rationale",
+    "memit_algorithm": "pending",
+    "three_stage_design": "proposal_for_discussion"
+  },
+  "validation_method": "markdown-it-py CommonMark, standard-library HTMLParser/urllib/pathlib/hashlib/tarfile/difflib; no experiment execution.",
+  "checked_workspace_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 514,
+      "sha256": "25ae9669593f151d1d7abb807106240910544ea96ac2d7bbf354318492d8d753"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 6013,
+      "sha256": "8e4482de027ae6a796b1069c1d0c69043b707d196391ee2084f375031b5ba44b"
+    },
+    {
+      "path": "brainstorm.md",
+      "bytes": 4640,
+      "sha256": "278abb4c4e32fca3e94c52315e5b01640befc05bb544765b267da7c24e8cd3b9"
+    },
+    {
+      "path": "checkpoints/README.md",
+      "bytes": 701,
+      "sha256": "0e2bf8a6de86f88f8cebe1d7188413047ebcf6ec0930591398ede06757d2af41"
+    },
+    {
+      "path": "DataSet/README.md",
+      "bytes": 718,
+      "sha256": "506029c17f9864d170086f237bf85e7ad658d17a77de187b6b31d05d26a78973"
+    },
+    {
+      "path": "dataset.md",
+      "bytes": 6389,
+      "sha256": "b341192155fec2ff1c044e5236433d0a6d8f389ed43a1781ff9a8aa5bf22c6b4"
+    },
+    {
+      "path": "docs/execution-agent-requirements.md",
+      "bytes": 2552,
+      "sha256": "ee6c79ea4117c482765437e56f0aaa56f449dba3f9db253e685e3b36abac8be3"
+    },
+    {
+      "path": "docs/experiment-plan.md",
+      "bytes": 11506,
+      "sha256": "03707eaa2817bf88aa4ea32980584e45074fcd6e2840b02c08fb90ed3ce9747c"
+    },
+    {
+      "path": "docs/research-agreement.md",
+      "bytes": 4621,
+      "sha256": "9966b33c70135250dc848fb0a8924bc2183a0642842c9f68ead33d59dda9c654"
+    },
+    {
+      "path": "environment/README.md",
+      "bytes": 2199,
+      "sha256": "bfd8776b37aea090407c8052e329f61cebf626deaf5d54767d715e15676354d4"
+    },
+    {
+      "path": "experiment/evaluation.md",
+      "bytes": 6304,
+      "sha256": "1ec205bad44527e146581b925ba83e6257d85e9ed842bc00728b92c518153e19"
+    },
+    {
+      "path": "experiment/README.md",
+      "bytes": 658,
+      "sha256": "78b3b9a59d29e374000975b2f73f8832b0cb0416510ee7a9f4f431ef0836f8db"
+    },
+    {
+      "path": "experiment/results.md",
+      "bytes": 1077,
+      "sha256": "f786a0870a91b05d04b311da24c34bf9557bd2f7e4ae3524bcce0d05b66be59e"
+    },
+    {
+      "path": "handoff.md",
+      "bytes": 3803,
+      "sha256": "5e3c07f156a8466580932f4808a901c31e155839bec9dcbe6da0a363cd45202c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2451,
+      "sha256": "628839882c9dc9381538c287ed91e2bc3a8fbc8363e5d8638a2ba5d680258dc3"
+    },
+    {
+      "path": "reference/inputs-20261124.json",
+      "bytes": 1555,
+      "sha256": "d62655ff942bf733b6f515e5752d58caf988996dafa4f132138864b96a1b6666"
+    },
+    {
+      "path": "reference/README.md",
+      "bytes": 26369,
+      "sha256": "7f18ebf2b22d6539105b174ca2d926a083535071eda55de7cb1f07d27e2e38ce"
+    },
+    {
+      "path": "reference/source-check.json",
+      "bytes": 39920,
+      "sha256": "819de29f367298dba78eb9f0fdf424db36dce766a40834369f019752e97b794d"
+    },
+    {
+      "path": "reference/workspace-check.json",
+      "bytes": 7081,
+      "sha256": "43dafdf4c3f9ce055e7f00ace21e0bc88180b8ed8618825044e3e4674f266084"
+    },
+    {
+      "path": "related_work/nanotabpfn-pretraining.md",
+      "bytes": 4492,
+      "sha256": "ea97ab75bdc5d507d72966f72f542fd243e19e253d0cd0575fac24ebd8b701fd"
+    },
+    {
+      "path": "related_work/planning-notes-20261124.md",
+      "bytes": 6930,
+      "sha256": "a1ad15e9d00fcbc5899d2e38db4cd8a4139660a97214334c69d4f2d140ef0785"
+    },
+    {
+      "path": "related_work/README.md",
+      "bytes": 1737,
+      "sha256": "e50dfce7fa8529c6d0faa481d9f5c3cc00d38633bcf36e531d5ccad7266c5136"
+    },
+    {
+      "path": "runs/README.md",
+      "bytes": 838,
+      "sha256": "289d3387b5dcbad3ae114107a60cde32e4aa6e68c4fba29e279fb95b50f4ed30"
+    },
+    {
+      "path": "workflow.md",
+      "bytes": 6259,
+      "sha256": "34e64f7f5acee185fb46e094cbb7a82bd82a2784e5f817fdd931037a08bfcff7"
+    },
+    {
+      "path": "复现/README.md",
+      "bytes": 1361,
+      "sha256": "fdb42e4ff63392aaa030141703dc51ca1d28cb1617c09f79bd4a95038d73de98"
+    }
+  ],
+  "historical_baseline_comparison": {
+    "baseline": "reference/source-check.json",
+    "files_compared": 167,
+    "files_matching": 158,
+    "differences": [
+      {
+        "path": "AGENTS.md",
+        "baseline_sha256": "9bbbbc5cf6b19c4316ff389693abe141ea0c057ff0a9a838c983bec0742838a7",
+        "current_sha256": "dcc4920a557f4b9d2a8b0758839e12f39a92873019a30be2dae4f5f654b85ba5",
+        "current_bytes": 8585,
+        "modified_local": "2026-11-24T10:16:00",
+        "modification_time_before_planning_backup": false
+      },
+      {
+        "path": "brainstorm.md",
+        "baseline_sha256": "86ea4df0dd309801e2806abea2978d017eb58f4baf78b9e2716d30892113082c",
+        "current_sha256": "790995ca98e576ccd071baef1113fb1f426df788d64f2ecf248a0a718dccd526",
+        "current_bytes": 36363,
+        "modified_local": "2026-11-24T10:20:44",
+        "modification_time_before_planning_backup": false
+      },
+      {
+        "path": "docs/experiment-plan.md",
+        "baseline_sha256": "58c80cb1182bda67f6762267b6dbfc8ac1322704ff97f2fd86c4e65e9d7bd64c",
+        "current_sha256": "3d49055f8b6dd03850adef651488adad1090e684610c46e77ce401c24ba0603d",
+        "current_bytes": 41146,
+        "modified_local": "2026-11-24T10:18:51",
+        "modification_time_before_planning_backup": false
+      },
+      {
+        "path": "docs/research-agreement.md",
+        "baseline_sha256": "8aefb782dee8cbe9d70c194d33470ad67ec84520721f11655abfc62e953665de",
+        "current_sha256": "65d0d8a539ce141576a5be8f0c7e89a186399d22883b80074153f3a447505c26",
+        "current_bytes": 4230,
+        "modified_local": "2026-11-24T10:20:44",
+        "modification_time_before_planning_backup": false
+      },
+      {
+        "path": "handoff.md",
+        "baseline_sha256": "363adf298ff1acaa380205b51872d70e5e2617a913f3d39b99e541db8a66d94e",
+        "current_sha256": "e9c37777c3f05204e04cf2af4f30a00716a2da792860e40bdeaee65329cb2502",
+        "current_bytes": 46102,
+        "modified_local": "2026-11-24T10:17:09",
+        "modification_time_before_planning_backup": false
+      },
+      {
+        "path": "paper/README.md",
+        "baseline_sha256": "7748f168e48ee8c32f82ff44e75eeb19f23ce41ac2a47b1d6397df7cf936f985",
+        "current_sha256": "419eadda0cdeaf98c1d53b854091095684b37116775b7091c7f480b70e3c9855",
+        "current_bytes": 3635,
+        "modified_local": "2026-11-24T10:18:52",
+        "modification_time_before_planning_backup": false
+      },
+      {
+        "path": "README.md",
+        "baseline_sha256": "0c18f508e5be618f88b12fca9dfb19b0a93599d99164ec51662b2abff55cdc84",
+        "current_sha256": "a0fb589c2aafe5d847a0987249e75b312d44ae2104bb72491e0ae69f6f34d384",
+        "current_bytes": 3753,
+        "modified_local": "2026-11-24T10:16:00",
+        "modification_time_before_planning_backup": false
+      },
+      {
+        "path": "related_work/README.md",
+        "baseline_sha256": "c06d9fc3a70cbc30be49f312abac5425221a46f63922212d15b980de5fb140d0",
+        "current_sha256": "920b89d434a1a606f8c39ad243dbc12eb47b00b7409d4f256448a755bee0aa86",
+        "current_bytes": 11431,
+        "modified_local": "2026-11-24T10:18:52",
+        "modification_time_before_planning_backup": false
+      },
+      {
+        "path": "workflow.md",
+        "baseline_sha256": "b8147e2cbb56db64bb5eee63e1a57bcea613f92b32f35db6bd8b7ba1417bf15d",
+        "current_sha256": "0c2748ba801486cf0a8554070e619014edd00f914b2489707ac7b2d081cf9fe0",
+        "current_bytes": 15862,
+        "modified_local": "2026-11-24T10:16:00",
+        "modification_time_before_planning_backup": false
+      }
+    ],
+    "planning_backup_time_local": "2026-11-24T10:09:24",
+    "interpretation": "These are differences from the initialization snapshot. Source files were not written by this planning task; existing versions are retained. Modification times are supporting metadata, not proof of authorship."
+  },
+  "all_document_and_attachment_checks_passed": true,
+  "historical_snapshot_comparison_matches": false
+}

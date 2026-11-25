@@ -1,0 +1,11 @@
+# 官方实现资料
+
+nanoTabPFN 官方来源为 [automl/nanoTabPFN](https://github.com/automl/nanoTabPFN)，已有版本与配置见[预训练资料](../related_work/nanotabpfn-pretraining.md)。
+
+本次固定 nanoTabPFN 提交 `6071eec58a1a3225854480125001d5a62e279f6d`，模型源码逐字节保留在 [model.py](../src/nanopretrain/vendor/nanotabpfn/model.py)。TabICL v1 固定提交为 `c4cd0d02feef7a8440bd7f656aa8f356a6ce0982`，官方 prior 文件保存在 [tabicl_prior](../src/nanopretrain/vendor/tabicl_prior/)。资源修改将树模型内部 `n_jobs=-1` 改为 `n_jobs=1`，差异见 [patch](../src/nanopretrain/vendor/tabicl_prior/resource_threads.patch)。
+
+两项实现分别保留 Apache 2.0 与 BSD 3-Clause 许可证。来源、提交、原始与本地文件 SHA-256 见 [sources.json](../src/nanopretrain/vendor/sources.json)。[获取脚本](../scripts/fetch_sources.py)可重新下载固定公开来源并核对，不覆盖不同内容的本地文件。
+
+[prior.py](../src/nanopretrain/prior.py)调用官方采样、生成、转换与有效性检查，处理参数名称映射、种子、记录和并行顺序。测试核对 MLP 与 Tree 两个分支在相同随机状态下与官方生成路径结果一致。
+
+实际结果见[实验记录](../experiment/results.md)，权重位置见[权重目录](../checkpoints/README.md)。当前任务以 [handoff.md](../handoff.md)为准。

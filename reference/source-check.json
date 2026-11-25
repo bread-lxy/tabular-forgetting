@@ -1,0 +1,1280 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-24",
+  "timezone": "Asia/Shanghai",
+  "source_root": "C:/Users/lixue/Documents/ChatGPT/modded-nanotabpfn-forgetting",
+  "source_git_head": "1da957c3dce9b24ee7ab73aa2711fb0527039e0f",
+  "version_basis": "Actual on-disk file hashes; Git HEAD is supplementary.",
+  "verification_scope": "Local file inventory and selected content hashes; no live remote or web verification.",
+  "top_level_entries": [
+    {
+      "path": ".git",
+      "kind": "directory",
+      "disposition": "source_repository_metadata",
+      "inventory": "not_traversed"
+    },
+    {
+      "path": ".gitignore",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 106
+    },
+    {
+      "path": ".playwright-mcp",
+      "kind": "directory",
+      "disposition": "source_temporary_files",
+      "inventory": "not_traversed"
+    },
+    {
+      "path": ".python-version",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 5
+    },
+    {
+      "path": "__pycache__",
+      "kind": "directory",
+      "disposition": "source_temporary_files",
+      "inventory": "not_traversed"
+    },
+    {
+      "path": "AGENTS.md",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 8138
+    },
+    {
+      "path": "analyze_memit_direction_control.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 13581
+    },
+    {
+      "path": "analyze_memit_study.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 16403
+    },
+    {
+      "path": "analyze_stage5.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 20428
+    },
+    {
+      "path": "brainstorm.md",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 36035
+    },
+    {
+      "path": "checkpoints",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 3,
+      "bytes": 50940499
+    },
+    {
+      "path": "collect_memit_moments.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 4039
+    },
+    {
+      "path": "compare_evaluations.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 4375
+    },
+    {
+      "path": "DataSet",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 66,
+      "bytes": 2149158
+    },
+    {
+      "path": "dataset.md",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 47194
+    },
+    {
+      "path": "docs",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 25,
+      "bytes": 152001
+    },
+    {
+      "path": "env.sh",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 707
+    },
+    {
+      "path": "environment",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 3,
+      "bytes": 4600
+    },
+    {
+      "path": "evaluate.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 3573
+    },
+    {
+      "path": "evaluate_domain.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 8503
+    },
+    {
+      "path": "evaluate_memit_mechanism.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 10841
+    },
+    {
+      "path": "evaluate_memit_ranking.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 15021
+    },
+    {
+      "path": "evaluate_memit_real_geometry.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 12635
+    },
+    {
+      "path": "evaluate_memit_study.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 4589
+    },
+    {
+      "path": "experiment",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 18,
+      "bytes": 782899
+    },
+    {
+      "path": "handoff.md",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 45095
+    },
+    {
+      "path": "inspect_checkpoint.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 2317
+    },
+    {
+      "path": "LICENSE",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 11358
+    },
+    {
+      "path": "memit_protection.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 6121
+    },
+    {
+      "path": "memit_selection.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 1870
+    },
+    {
+      "path": "OPERATIONS.md",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 3524
+    },
+    {
+      "path": "paper",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 19,
+      "bytes": 1317823
+    },
+    {
+      "path": "pfn_core.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 18992
+    },
+    {
+      "path": "plot_domain_results.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 50622
+    },
+    {
+      "path": "plot_memit_results.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 5610
+    },
+    {
+      "path": "prepare_eval_data.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 1255
+    },
+    {
+      "path": "presentations",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 126,
+      "bytes": 10429843
+    },
+    {
+      "path": "program.md",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 1790
+    },
+    {
+      "path": "pyproject.toml",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 654
+    },
+    {
+      "path": "README.md",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 3335
+    },
+    {
+      "path": "reference",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 8,
+      "bytes": 39728
+    },
+    {
+      "path": "related_work",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 8,
+      "bytes": 137278
+    },
+    {
+      "path": "reusable-workflows",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 239,
+      "bytes": 3458991
+    },
+    {
+      "path": "run_memit_backfill.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 3445
+    },
+    {
+      "path": "run_memit_direction_control.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 15653
+    },
+    {
+      "path": "run_memit_study.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 15113
+    },
+    {
+      "path": "run_stage3.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 9573
+    },
+    {
+      "path": "run_stage4.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 34278
+    },
+    {
+      "path": "runs",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 49834,
+      "bytes": 6147350246
+    },
+    {
+      "path": "summarize_memit_direction_mechanism.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 12477
+    },
+    {
+      "path": "summarize_memit_mechanism.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 18328
+    },
+    {
+      "path": "summarize_memit_real_rank.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 11838
+    },
+    {
+      "path": "tests",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 12,
+      "bytes": 75309
+    },
+    {
+      "path": "train_domain.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 22083
+    },
+    {
+      "path": "train_prior_local.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 28369
+    },
+    {
+      "path": "TRAINING_HANDOFF.md",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 9240
+    },
+    {
+      "path": "uv.lock",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 137855
+    },
+    {
+      "path": "VALIDATION.md",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 3002
+    },
+    {
+      "path": "verify_domain.py",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 7743
+    },
+    {
+      "path": "workflow.md",
+      "kind": "file",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 15483
+    },
+    {
+      "path": "复现",
+      "kind": "directory",
+      "disposition": "linked_history",
+      "file_count": 1,
+      "bytes": 3606
+    }
+  ],
+  "protected_source_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 106,
+      "sha256": "ad955c1b0e77d5a7a5b2e9cd45a7c402bfae1ce9ae0ccf5b0c19c49ff71a9389"
+    },
+    {
+      "path": ".python-version",
+      "bytes": 5,
+      "sha256": "02e735b3dfe1c32833eb550b7ff8ffa17f5f2bc3fa1e7bae61a8f5a3883ce398"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 8138,
+      "sha256": "9bbbbc5cf6b19c4316ff389693abe141ea0c057ff0a9a838c983bec0742838a7"
+    },
+    {
+      "path": "analyze_memit_direction_control.py",
+      "bytes": 13581,
+      "sha256": "77b616d408b4d8e5560364ce16677178495c8eca2a6ae785b155d201a97f06f4"
+    },
+    {
+      "path": "analyze_memit_study.py",
+      "bytes": 16403,
+      "sha256": "93a7471087061b754d9719c7a6d6b6e44f1d6ffd977a72559bb2b1801101c415"
+    },
+    {
+      "path": "analyze_stage5.py",
+      "bytes": 20428,
+      "sha256": "3823cf3cf3641b379beb3a8a61e644ae33b9392e203063144fce836cd7f69669"
+    },
+    {
+      "path": "brainstorm.md",
+      "bytes": 36035,
+      "sha256": "86ea4df0dd309801e2806abea2978d017eb58f4baf78b9e2716d30892113082c"
+    },
+    {
+      "path": "checkpoints/w0/README.md",
+      "bytes": 1067,
+      "sha256": "e9d5a4491b0c349634128972311d0bbeedc7d66f262ef9755fffd594eace0c3e"
+    },
+    {
+      "path": "collect_memit_moments.py",
+      "bytes": 4039,
+      "sha256": "0ca127a6bacdc3c32931940c06ee3a4748edc5bc00a2dfdff77863084a66a233"
+    },
+    {
+      "path": "compare_evaluations.py",
+      "bytes": 4375,
+      "sha256": "034be7487785cd875c1a64fad4c13ca883eecb5d45c406f593fcd21d90a54e15"
+    },
+    {
+      "path": "DataSet/cloudpickle-install-2026-11-06.json",
+      "bytes": 5743,
+      "sha256": "d809d83395d5a900a155b36cf51279481296d98d9719ae9f38363a7705718645"
+    },
+    {
+      "path": "DataSet/environment-check-2026-11-06.json",
+      "bytes": 12910,
+      "sha256": "091ed8d8334dcd7a9552ccbded62d8a0585505e24c52c57e88877c27cb82ed80"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Adult-education-mapping.csv",
+      "bytes": 737,
+      "sha256": "20db8ab892326d91aa6c02c2c3423e19e2a7eb3d649c8edf82a7df0bf4ef3fc1"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Adult-features.csv",
+      "bytes": 1481,
+      "sha256": "ee3e99e0edb105e0409860762514166ccfd213a56ae4ae12b139dc356eb2c1f4"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Adult-first5.csv",
+      "bytes": 733,
+      "sha256": "2bc5ec5d4ea483c509c6948e879c79a039897c491abd43b66a4e80f0feabeb3e"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Adult-missing-by-label.csv",
+      "bytes": 49,
+      "sha256": "db2e5c8342bfa8af5b14be10fbb585fa9cbedda3eb9e36d63da0f80e3fe47b7a"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Adult-spearman.csv",
+      "bytes": 773,
+      "sha256": "c06d114421955b29a120b347b0d36d9fe872455fb0c93240d7e847d55da52bdf"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Dermatology-age-missing-by-class.csv",
+      "bytes": 60,
+      "sha256": "18c427d9966f217063802de59e0caf2b6bbfef405f4b5e73ecf644f4bceb0a75"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Dermatology-class-feature-means.csv",
+      "bytes": 3173,
+      "sha256": "b4b9864911b68efdeaddda25fc72daba544cbff3d171eb070ac0c14d91634bfa"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Dermatology-features.csv",
+      "bytes": 5004,
+      "sha256": "aa473ce68fe73fece463608aac483e9bda1f5a7131751c0bc0407e8f6161702b"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Dermatology-first5.csv",
+      "bytes": 1057,
+      "sha256": "f00d77194eabc9ebd4d7401b67e08b000465b65736e9e9849bed0df516bdd53b"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Dermatology-spearman.csv",
+      "bytes": 24171,
+      "sha256": "cebc360c8828623b27ac063e546622b7cc2a8f96f45f8721d21bc4b27855a3ec"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/dgl-environment.txt",
+      "bytes": 510,
+      "sha256": "d9bb8f95c3ee7e170adfb17f3e9148d69937685e0118a2c92c843946012884e1"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/MAGIC-features.csv",
+      "bytes": 1957,
+      "sha256": "849afce0b82f21a8ed912038b305fc918c05cfa3e005f0f829268f933afe1b94"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/MAGIC-first5.csv",
+      "bytes": 490,
+      "sha256": "26f2ea33caa79357afe0deaab3a24272b11721d9d757da69f2fa74ee362e68c5"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/MAGIC-plot-values.csv",
+      "bytes": 472238,
+      "sha256": "6722585e10fb484f1e4a1b2383dd17e9447c0e523ab23b591773a2c3c808ea29"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/MAGIC-spearman.csv",
+      "bytes": 2015,
+      "sha256": "ed9dd24fe281b1cf461c9941871ca7aebba1c6442f201f3a6c316c553d9227f5"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/report.md",
+      "bytes": 25546,
+      "sha256": "e1707badacd6d5e57d7c06e5bfcde432b151163d7d2d65b8d5ad070a0b0afec5"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Steel-features.csv",
+      "bytes": 4437,
+      "sha256": "96c8114c84a599a3748fdfff77df35a17b988cc082bb0c41cde274ec0b5a72c2"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Steel-first5.csv",
+      "bytes": 1191,
+      "sha256": "04cea0b93803c1183a5b13ee9ccbf75bff4180c48d148159dd4fc90341b60c9d"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Steel-label-by-material.csv",
+      "bytes": 118,
+      "sha256": "79b4ba95288d08d67e9e90c121d4e7d5c5a217505d0bf3be29c1235f09f1e6b9"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/Steel-spearman.csv",
+      "bytes": 15067,
+      "sha256": "41396b81df83514322b4f1327d1f67e87b1b7f53a4efdf26065e9faadbb1e578"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/summary.json",
+      "bytes": 9687,
+      "sha256": "dd71e0549027fe8610f8b44e6450296176d18becb491283f19eb530579aaa1b5"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/T-Finance-degree.csv",
+      "bytes": 231958,
+      "sha256": "65691ca1cf2268067ca29e180b1aa937f6ea16298f36c1715fdcfd77ce4254b3"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/T-Finance-features.csv",
+      "bytes": 1846,
+      "sha256": "26b0a73eaf9efad7014d410b417f76bd52211a4839ddd0f5c74bd5a89e9f5f3b"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/T-Finance-first5.csv",
+      "bytes": 468,
+      "sha256": "ce39d1c90fcc96ab207ebfcfab31be32559c40cc5914a7237932cc39fa081da2"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/T-Finance-spearman.csv",
+      "bytes": 2003,
+      "sha256": "bf326909eee369c74cd8c4cebd6d00c113f53e283421d935d80051c8e9260aba"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/T-Finance-summary.json",
+      "bytes": 2468,
+      "sha256": "52dc009769731cf800e7596be4b4baf78b89834014dc5ac6c4a10516e2728055"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/VOCS-date-class-counts.csv",
+      "bytes": 203,
+      "sha256": "177cf97d9d134160000c47b097a5377f285a6d31143c2b373561617a18ed424a"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/VOCS-features.csv",
+      "bytes": 14737,
+      "sha256": "e1b8173441823591c257a301c724b4c81bd09ff7575f428311a722e590e91189"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/VOCS-first5.csv",
+      "bytes": 5865,
+      "sha256": "fc4ac603048878c7742d838d740b3b7794c4c35328ca8df583262ec84e5af1a9"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/VOCS-plot-values.csv",
+      "bytes": 86338,
+      "sha256": "b1cc6c956097c108ce864cea04f70025ded9d505432289ec0e337ac0599f7b3b"
+    },
+    {
+      "path": "DataSet/exploration/2026-11-06/VOCS-spearman.csv",
+      "bytes": 88228,
+      "sha256": "5d89c323a78d206b4520a9d56b972bbe7118bb4fb75678b9a2aabf59a26e0b89"
+    },
+    {
+      "path": "DataSet/explore_raw.py",
+      "bytes": 9762,
+      "sha256": "09bd2020135e78d5e6023296e1de0e75515fa47522ec0fdf5cc7247ee1d788c6"
+    },
+    {
+      "path": "DataSet/explore_tfinance.py",
+      "bytes": 2541,
+      "sha256": "93540eb1039d0bb87083a33aec5fe5b2a692cd0419a5c4668a6e4536e6a31172"
+    },
+    {
+      "path": "DataSet/plot_exploration.py",
+      "bytes": 5508,
+      "sha256": "a6eba9cee6dcabcffc316994920ce53ce7895d308d87c1d1179ecd153ef64044"
+    },
+    {
+      "path": "DataSet/preparation-check-2026-11-06.json",
+      "bytes": 38556,
+      "sha256": "06d2ae57f8ec85c44c2014a8584bb36252b1cd0dd406acf612be95e743a26aa3"
+    },
+    {
+      "path": "DataSet/prepare_features.py",
+      "bytes": 13749,
+      "sha256": "350d58a3b2d6ce998b2c0fa979eeeeaa2aa9ccbe4ad2b5dcb20f795e5e489369"
+    },
+    {
+      "path": "DataSet/prepare_sampling.py",
+      "bytes": 5728,
+      "sha256": "7c8ccaace0dd3c208c03a0fec923eadadcbb95e95fa81c2341d4eaf31ed162c2"
+    },
+    {
+      "path": "DataSet/README.md",
+      "bytes": 2897,
+      "sha256": "34b2232cb56e14543b12d6145a1899beac1d406dde62c1a2bc6d5f83184a2a9d"
+    },
+    {
+      "path": "DataSet/requirements-dgl.txt",
+      "bytes": 282,
+      "sha256": "2691808491dd1716fe1a9b213e86c57c72c970f31cf5353a9298108eb7e3e269"
+    },
+    {
+      "path": "DataSet/sampling-check-2026-11-06.json",
+      "bytes": 113452,
+      "sha256": "bf079c4a6fe2a6b8255c9656f6dc69a2fc6e3cd820419ea7de52259824e20d0c"
+    },
+    {
+      "path": "DataSet/sampling-counts-2026-11-06/Adult.csv",
+      "bytes": 407,
+      "sha256": "c1674e9cd5779a2a155d269dd07d2018315b74f15e776c385d4d645549361792"
+    },
+    {
+      "path": "DataSet/sampling-counts-2026-11-06/Dermatology.csv",
+      "bytes": 6639,
+      "sha256": "bb05bc09b8ef7a6553b8a01fe346d3489c825cf828dcfe7dcda3b77bcffca95e"
+    },
+    {
+      "path": "DataSet/sampling-counts-2026-11-06/MAGIC.csv",
+      "bytes": 403,
+      "sha256": "cfb1b9fd9da9aee43501ce0e2321211ad8df8fcbe66f2a4b1619a5a099d8edf2"
+    },
+    {
+      "path": "DataSet/sampling-counts-2026-11-06/Steel-Plates-Faults.csv",
+      "bytes": 598,
+      "sha256": "5dbe55af4cfb2eac454c7cd679a83a385efad52ad1bc38830c15c5fb87facd06"
+    },
+    {
+      "path": "DataSet/sampling-counts-2026-11-06/T-Finance.csv",
+      "bytes": 403,
+      "sha256": "b635098eb83cb5d284569c2c0b1f0f38ecf314b57a4fd75600a62f1a65c664d4"
+    },
+    {
+      "path": "DataSet/sampling-counts-2026-11-06/VOCS-Peperoncini.csv",
+      "bytes": 4692,
+      "sha256": "24cd6adddd082221a320587e317781d2d9a8aa9f76858a26b05604cfb388af2c"
+    },
+    {
+      "path": "DataSet/split-check-2026-11-06.json",
+      "bytes": 33223,
+      "sha256": "35264cae0464ac0c424767e7fd906a89a188b014d0d1e02abb2702aad0404729"
+    },
+    {
+      "path": "DataSet/split-counts-2026-11-06/Adult.csv",
+      "bytes": 121,
+      "sha256": "7e7e899c1404cd3d7ec6d297d6df219004d2a34d61038c8b5fd3763cfea85be4"
+    },
+    {
+      "path": "DataSet/split-counts-2026-11-06/Dermatology.csv",
+      "bytes": 1399,
+      "sha256": "8004f1784b433e5a226bdd46273b954753880008db04b009077617aa8095e713"
+    },
+    {
+      "path": "DataSet/split-counts-2026-11-06/MAGIC.csv",
+      "bytes": 117,
+      "sha256": "9a2f1f1ac0ad9b9bf0b4f5508bee2f7a59402bf1e04e6675b6529751b91605a3"
+    },
+    {
+      "path": "DataSet/split-counts-2026-11-06/Steel-Plates-Faults.csv",
+      "bytes": 170,
+      "sha256": "d667663e0d677f5b2a0d83a29bc30cc6071fe49a20e73525a5d3870cd9bceb51"
+    },
+    {
+      "path": "DataSet/split-counts-2026-11-06/T-Finance.csv",
+      "bytes": 116,
+      "sha256": "a0de17b3ef821f76a6dbaa037d81a654e2b60b6e76af1d8415f34798adf49385"
+    },
+    {
+      "path": "DataSet/split-counts-2026-11-06/VOCS-Peperoncini.csv",
+      "bytes": 962,
+      "sha256": "3c9f36a9c0747d8e7c180ae994afbe13a7462c6e20df6fbc820a90645067a49d"
+    },
+    {
+      "path": "DataSet/split_fixed.py",
+      "bytes": 2850,
+      "sha256": "d877679eca44a500c728dfd7961e05459360c275e84145623386010ea1a172fd"
+    },
+    {
+      "path": "DataSet/split_nested.py",
+      "bytes": 3921,
+      "sha256": "98a3b34544887be074a1e9e862b8f66039ae2e60cf81eed1d96a40e9270fb058"
+    },
+    {
+      "path": "DataSet/tfinance-transfer-2026-11-06.json",
+      "bytes": 1047,
+      "sha256": "d455717ba2ec002dc28d3757430a0c4675253ff3c9a7c11e737c04452126cda8"
+    },
+    {
+      "path": "dataset.md",
+      "bytes": 47194,
+      "sha256": "cb986559cf75c0f56684b021076ff890b843712324367496a7722d8ef2cfa259"
+    },
+    {
+      "path": "docs/current-state.md",
+      "bytes": 377,
+      "sha256": "b6216ab170276dd3544c064bcb4f1cf50ec2bb560e472d3b2e21b1f2a108b600"
+    },
+    {
+      "path": "docs/execution-agent-requirements.md",
+      "bytes": 2780,
+      "sha256": "b3326a9548d7a2ff1cebbce27ec7e61a763d938e5e2d1e962001d3e21e74c78c"
+    },
+    {
+      "path": "docs/experiment-plan.md",
+      "bytes": 40753,
+      "sha256": "58c80cb1182bda67f6762267b6dbfc8ac1322704ff97f2fd86c4e65e9d7bd64c"
+    },
+    {
+      "path": "docs/method-research/autoresearch-mit.md",
+      "bytes": 7736,
+      "sha256": "9177fdd85d94f51629b2125c0887434b03d6be56e494529767c12f829b8313dc"
+    },
+    {
+      "path": "docs/method-research/data-scope.md",
+      "bytes": 8580,
+      "sha256": "c3fa1fdd4a440b379fda524a9a268490c4e8d064db4d16ed712de0a74ec73cb3"
+    },
+    {
+      "path": "docs/method-research/README.md",
+      "bytes": 4793,
+      "sha256": "93e065ae668793c6f029ddb3a58492928d7f4f0fa06f3209e4d9136f783ff1b3"
+    },
+    {
+      "path": "docs/method-research/scientist-aide.md",
+      "bytes": 7171,
+      "sha256": "91ea7ccdaa063b741d692b674ac530b7c9d7138d77903384001226323c7e01d0"
+    },
+    {
+      "path": "docs/project-understanding.md",
+      "bytes": 6884,
+      "sha256": "a528ca4c1552ab239939e6cc15f04e78fa9944cfe5899123a198123e9c8aa7e6"
+    },
+    {
+      "path": "docs/research-agreement.md",
+      "bytes": 3752,
+      "sha256": "8aefb782dee8cbe9d70c194d33470ad67ec84520721f11655abfc62e953665de"
+    },
+    {
+      "path": "docs/research-context.md",
+      "bytes": 6195,
+      "sha256": "78c69b4e447c4df5af3690b545d3f5c7be21fdb6985804f526079bec2780e473"
+    },
+    {
+      "path": "docs/research-handoff/01-requirements-and-boundaries.md",
+      "bytes": 9943,
+      "sha256": "7a1cdf7e43569498ecfc3bceb775c0add51354a782aff3f3066815ac80263030"
+    },
+    {
+      "path": "docs/research-handoff/02-existing-model-and-environment.md",
+      "bytes": 9829,
+      "sha256": "fc1bd38dcdf4293b1bdb181a4550bb0a74a587b28b51c258b9d336c73a805c59"
+    },
+    {
+      "path": "docs/research-handoff/03-research-source-index.md",
+      "bytes": 19100,
+      "sha256": "8bd3618858dfc8ea948af01de34c76e95ca363536a05b7e0eeea988f59f18ea1"
+    },
+    {
+      "path": "docs/research-handoff/evidence/final.csv",
+      "bytes": 1002,
+      "sha256": "b1b016a1cd617f5b1373a73ca1c92abeae87fb6b1daa085b23dcf8240c23e677"
+    },
+    {
+      "path": "docs/research-handoff/evidence/metadata.json",
+      "bytes": 2236,
+      "sha256": "a263ea61fd4e81825fff6a2c646414d31d03fbdf5e5300439d8241e5950df517"
+    },
+    {
+      "path": "docs/research-handoff/evidence/pfn-env.sh",
+      "bytes": 432,
+      "sha256": "b921f2e474499b15b48837c2f2ed5d165572d9e87ebe89435c3f815470bfce36"
+    },
+    {
+      "path": "docs/research-handoff/evidence/pyproject.toml",
+      "bytes": 654,
+      "sha256": "0877688d3c07f5f11f9b631ba6250ce0c13bab7bdc74f278df73e15e4a2fa76c"
+    },
+    {
+      "path": "docs/research-handoff/evidence/README.md",
+      "bytes": 2604,
+      "sha256": "8d86f21c40f7001d5611d9ed6190a178513a04c5cca4720df1c429a774bc8b20"
+    },
+    {
+      "path": "docs/research-handoff/evidence/reconstructed_initial.csv",
+      "bytes": 1009,
+      "sha256": "52aecf3f0e8efc244ce9df59a2447690b6e951e0cea27c27557db990bb149aa8"
+    },
+    {
+      "path": "docs/research-handoff/evidence/summary.json",
+      "bytes": 1302,
+      "sha256": "0d9f3fd4dbd7915d634e2b717981fb6407ce77dc3f83e90594fe17f56c537510"
+    },
+    {
+      "path": "docs/research-handoff/evidence/tasks.csv",
+      "bytes": 1823,
+      "sha256": "20540dfbfee5fcdcff2e229fca02c3ab7dcfe9faa9ca34f79b6352bf8ca83ffb"
+    },
+    {
+      "path": "docs/research-handoff/README.md",
+      "bytes": 5642,
+      "sha256": "62f16036cd8e197b3a2d7264cbeb28c00bbee3c17ee10f342cf2c2f1ee54a439"
+    },
+    {
+      "path": "docs/research-handoff/validation.md",
+      "bytes": 1616,
+      "sha256": "e39a125e2459dd5ed91dab1bd1f3adb01cf7a9577371106e6dc3a1332bf954c9"
+    },
+    {
+      "path": "docs/training-handoff-agents.md",
+      "bytes": 1285,
+      "sha256": "99d46a9baee71b57aea543e42d6a4315e55b6fe47d5efac3e2dea6e3cf22255a"
+    },
+    {
+      "path": "docs/workspace-setup.md",
+      "bytes": 4503,
+      "sha256": "97624cc4f40ec5ec6f5979021f9956cc18e1d62b04e8307ffdd9e70a5a5b4d21"
+    },
+    {
+      "path": "env.sh",
+      "bytes": 707,
+      "sha256": "bb75bb0b5eae3c5f1f95aeb6d5f1395cde09b170ce0b6bb101def4a432331f3c"
+    },
+    {
+      "path": "environment/connection-check-2026-11-05.txt",
+      "bytes": 1349,
+      "sha256": "33e7df0c928c7d4b67c2dfc8144d7ad99fc1c04a7451c7d8224b1b6ac861b92b"
+    },
+    {
+      "path": "environment/original-environment.txt",
+      "bytes": 1593,
+      "sha256": "cc9ef1618192f60f5aaf3fe7340eabb338857f44f1ef65a7a939e6b82c9dfa29"
+    },
+    {
+      "path": "environment/workspace-check-2026-11-05.json",
+      "bytes": 1658,
+      "sha256": "27faa35d930e3300d70771e1d7bd4c97ff129a42635e7ba1a34f573cc382ae16"
+    },
+    {
+      "path": "evaluate.py",
+      "bytes": 3573,
+      "sha256": "0d7d0053b2eee39e74a8fa6b0cae41db66eb32fb902b5d0aed23fba70d24951c"
+    },
+    {
+      "path": "evaluate_domain.py",
+      "bytes": 8503,
+      "sha256": "054ccffb0dcc16b95212a25ac5f0c245fc3a3aad1d0becb40a5fd512a94d6789"
+    },
+    {
+      "path": "evaluate_memit_mechanism.py",
+      "bytes": 10841,
+      "sha256": "12f5581efc043aca6c6408a6279d496c1c060264b1ab30c972895d8d618f9f06"
+    },
+    {
+      "path": "evaluate_memit_ranking.py",
+      "bytes": 15021,
+      "sha256": "c5bace38145d59ec4557125e0d2e51ff846a00b393d2ab58821e61f1db653ed1"
+    },
+    {
+      "path": "evaluate_memit_real_geometry.py",
+      "bytes": 12635,
+      "sha256": "151e5e8d8eac842418e0077eca61ef34ad97e602b7635faaf829828da9e5235b"
+    },
+    {
+      "path": "evaluate_memit_study.py",
+      "bytes": 4589,
+      "sha256": "d71bed058561ccd7acea93048020a16f2eb7493e6a3161c252f20f22944ab132"
+    },
+    {
+      "path": "handoff.md",
+      "bytes": 45095,
+      "sha256": "363adf298ff1acaa380205b51872d70e5e2617a913f3d39b99e541db8a66d94e"
+    },
+    {
+      "path": "inspect_checkpoint.py",
+      "bytes": 2317,
+      "sha256": "1d31ab83b285e256cba6b3e0e67b9534d708f3cba2d6bea27f0e817114dde327"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "memit_protection.py",
+      "bytes": 6121,
+      "sha256": "e4e44fa5b8253211a31bf0688c7d45ae1a81a864683ebcedff05e62d9df250cc"
+    },
+    {
+      "path": "memit_selection.py",
+      "bytes": 1870,
+      "sha256": "df3fe36dbd660271656fb8ed14e2840015027d2ec1f371e83c5fedcf2c396abe"
+    },
+    {
+      "path": "OPERATIONS.md",
+      "bytes": 3524,
+      "sha256": "d901f28a6c3dff2593004cf042fe0e3fc332c7650aaa75a46e57fad50f30da67"
+    },
+    {
+      "path": "paper/README.md",
+      "bytes": 2941,
+      "sha256": "7748f168e48ee8c32f82ff44e75eeb19f23ce41ac2a47b1d6397df7cf936f985"
+    },
+    {
+      "path": "pfn_core.py",
+      "bytes": 18992,
+      "sha256": "9a2e596390d674de829735def3234b360b487b1454b88f9de4a4fb7779088110"
+    },
+    {
+      "path": "plot_domain_results.py",
+      "bytes": 50622,
+      "sha256": "140192956f288d4c2e90bdc2937c5e422f0408e2edcf229519771a34e680f630"
+    },
+    {
+      "path": "plot_memit_results.py",
+      "bytes": 5610,
+      "sha256": "23cbfafd98cbb9655ab1f8dee7b87ed4afecafccc405dbfe8f93157e769703af"
+    },
+    {
+      "path": "prepare_eval_data.py",
+      "bytes": 1255,
+      "sha256": "e10cb21e29ad70c7ee6ceb66bdc06ec2d29b997717d80c4a6ea6bcb0edb91cba"
+    },
+    {
+      "path": "program.md",
+      "bytes": 1790,
+      "sha256": "1d4e325b1e28a6dec843573da698aa26b0ea1b430949f2b5e4b2ceb9d0c695a6"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 654,
+      "sha256": "0877688d3c07f5f11f9b631ba6250ce0c13bab7bdc74f278df73e15e4a2fa76c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3335,
+      "sha256": "0c18f508e5be618f88b12fca9dfb19b0a93599d99164ec51662b2abff55cdc84"
+    },
+    {
+      "path": "reference/final.csv",
+      "bytes": 1002,
+      "sha256": "b1b016a1cd617f5b1373a73ca1c92abeae87fb6b1daa085b23dcf8240c23e677"
+    },
+    {
+      "path": "reference/metadata.json",
+      "bytes": 2236,
+      "sha256": "a263ea61fd4e81825fff6a2c646414d31d03fbdf5e5300439d8241e5950df517"
+    },
+    {
+      "path": "reference/pretraining-config.json",
+      "bytes": 1141,
+      "sha256": "cb8f31142aebb83466f04860d8673091c73769d774663d9f0dfb87b5274daa7d"
+    },
+    {
+      "path": "reference/results/before-after-all-38.csv",
+      "bytes": 4071,
+      "sha256": "fb31b84fb6f9c5916586af0a99d40e7657aa82c45194866fef2d0b7bf84ae926"
+    },
+    {
+      "path": "reference/results/summary.json",
+      "bytes": 1302,
+      "sha256": "0d9f3fd4dbd7915d634e2b717981fb6407ce77dc3f83e90594fe17f56c537510"
+    },
+    {
+      "path": "reference/results/training-history-80-evaluations.csv",
+      "bytes": 4311,
+      "sha256": "f77feb973188b3a844cb0103dfebdf3b6cfcd912e142ae01c531c87fbf10e0c0"
+    },
+    {
+      "path": "reference/tasks.csv",
+      "bytes": 1823,
+      "sha256": "20540dfbfee5fcdcff2e229fca02c3ab7dcfe9faa9ca34f79b6352bf8ca83ffb"
+    },
+    {
+      "path": "reference/train_prior.py",
+      "bytes": 23842,
+      "sha256": "1d4a880dba8d407fd0428848dceb4431f242d78d13cf37eb1a276cd642bf3d12"
+    },
+    {
+      "path": "related_work/data-exploration-tfinance-vocs-sources.md",
+      "bytes": 10118,
+      "sha256": "6de0b22ee6c34cbfefa253e1644a0648c1848b71414091b30ec679f941b8e4ab"
+    },
+    {
+      "path": "related_work/data-exploration-uci-sources.md",
+      "bytes": 22404,
+      "sha256": "d58216b20b1595d1d3ecf797c3cf0aae8b5b614adb4cd877454b729b085ea79b"
+    },
+    {
+      "path": "related_work/finetuning-and-forgetting.md",
+      "bytes": 15058,
+      "sha256": "ffba5ff46c74b2f77bdac01763d7c904258d55662c2fe51ad00377978d972228"
+    },
+    {
+      "path": "related_work/finetuning-dataset-catalog.csv",
+      "bytes": 32721,
+      "sha256": "c3868fd4b3fcfaa091f0785c8ecd200aa7da7d06d9280372d01f2c5520711c48"
+    },
+    {
+      "path": "related_work/finetuning-dataset-sources.md",
+      "bytes": 20259,
+      "sha256": "5544450963f24ee02c5965a50aa728d2ee0459e3fc9c0b7106182ae56d6f08ce"
+    },
+    {
+      "path": "related_work/pretraining-configs-20261121.csv",
+      "bytes": 21012,
+      "sha256": "8549f33b7c2341df27a28058b0d7f46f73e84b1625ea689f630e207bfccc8161"
+    },
+    {
+      "path": "related_work/README.md",
+      "bytes": 11338,
+      "sha256": "c06d9fc3a70cbc30be49f312abac5425221a46f63922212d15b980de5fb140d0"
+    },
+    {
+      "path": "related_work/synthetic-pretraining-retention.md",
+      "bytes": 4368,
+      "sha256": "812c97b63fb5f07efae25253d6f424902a46a1d505d461586a45d3cc4cd618fb"
+    },
+    {
+      "path": "reusable-workflows/research-project-workflow/assets/project/AGENTS.md",
+      "bytes": 9049,
+      "sha256": "3d802336a949ffb910e3bb1024c0301afd9c067e6fd181d8da8ccb0399a2b5b0"
+    },
+    {
+      "path": "reusable-workflows/research-project-workflow/assets/project/workflow.md",
+      "bytes": 2607,
+      "sha256": "8e7ea890fdef96f2fa6e93a3ef7890f386cb83653b55ce07e535c4229b10fc88"
+    },
+    {
+      "path": "reusable-workflows/research-project-workflow/README.md",
+      "bytes": 5781,
+      "sha256": "384fe6520c50465d818e7d3a6f730a12cd571a797150e4316f88c6da397e13c6"
+    },
+    {
+      "path": "run_memit_backfill.py",
+      "bytes": 3445,
+      "sha256": "487843071b247664818f444782c4f38f33bb8c6242a7ba807fc3c76cb7a24532"
+    },
+    {
+      "path": "run_memit_direction_control.py",
+      "bytes": 15653,
+      "sha256": "816e2c5613a7c96d753ff5b01dbd73b237d9787af37b7d867f0c95ee66e22183"
+    },
+    {
+      "path": "run_memit_study.py",
+      "bytes": 15113,
+      "sha256": "78d599c5cc18f17e74c922cf72e52fa9db4e60b2f30e49ea17d846d2367db0cf"
+    },
+    {
+      "path": "run_stage3.py",
+      "bytes": 9573,
+      "sha256": "a131aac80c87032661127442f4b273def20e84aeb58cdbe2f699d7a039ed20bf"
+    },
+    {
+      "path": "run_stage4.py",
+      "bytes": 34278,
+      "sha256": "861eb6bec852d40bc7e267bc5caf97a46d1f3bd8b841a3a0b1eea0e3f08a7a1a"
+    },
+    {
+      "path": "runs/memit-inputs-20261123/input-verification.json",
+      "bytes": 35276,
+      "sha256": "a948644e7d6a5b5f20b627a65e3b96ad3088a1ac821ad369969b37b79342f20e"
+    },
+    {
+      "path": "runs/memit-study-20261123/evidence-index/restore-summary.txt",
+      "bytes": 1211,
+      "sha256": "4a0ff1a4a2d857cf592e702698d8f9455275f2b4b8655e3cbf4f0a9bd1f8534b"
+    },
+    {
+      "path": "runs/memit-study-20261123/evidence-index/summary.json",
+      "bytes": 773917,
+      "sha256": "2e53ded26539552d6f72298e51e557c04f07cb66a8450271741b2c1880b4dcd6"
+    },
+    {
+      "path": "runs/memit-study-20261123/evidence-index/training.json",
+      "bytes": 3141198,
+      "sha256": "18d3de4a68f7f4f2eacdcdfaa4b46b94e028258d0e4ead94dd550f7af91cd438"
+    },
+    {
+      "path": "runs/memit-study-20261123/evidence-index/weights.json",
+      "bytes": 353224,
+      "sha256": "536ab4f8651bbb98b3191c380295a6c9cc0386bcb4f93c6fcced4c0bd60282ec"
+    },
+    {
+      "path": "runs/memit-study-20261123/runtime-verification.json",
+      "bytes": 1988,
+      "sha256": "323476e09001ed550bf591e6dd7c43da289db16fd21afb7ae1c12fcb15fc598d"
+    },
+    {
+      "path": "runs/memit-study-20261123/verified-archives.json",
+      "bytes": 2403,
+      "sha256": "0d87ac9aa3eb1ccc995a57e9de63cc1aadb06879e69f8d9f7dac63b9328bd6ea"
+    },
+    {
+      "path": "summarize_memit_direction_mechanism.py",
+      "bytes": 12477,
+      "sha256": "5b466082c314f02b3f40baaf98c3246649e1b4889af675a777ac501f9b0709e8"
+    },
+    {
+      "path": "summarize_memit_mechanism.py",
+      "bytes": 18328,
+      "sha256": "1c3f7f92d7cbf0cd54342e01634ccc2b2acfadcbf6b3517e53533685562b72eb"
+    },
+    {
+      "path": "summarize_memit_real_rank.py",
+      "bytes": 11838,
+      "sha256": "c03ddf484dd551a861c057ea4c648cb453f298f052b6b95e8eaa0c03aba747e2"
+    },
+    {
+      "path": "tests/test_compare_evaluations.py",
+      "bytes": 3591,
+      "sha256": "cd847afaa662e180f04d47a38ff174cdf9a92c6c846d3464c1d41e00d5d44c66"
+    },
+    {
+      "path": "tests/test_memit_protection.py",
+      "bytes": 6642,
+      "sha256": "557cac73776fc825e638c8da1672dab9f4378e4dba1924c7f7c9ec685f437b67"
+    },
+    {
+      "path": "tests/test_memit_publish_race.py",
+      "bytes": 6412,
+      "sha256": "fe9a96d97f39663b42f4de343e4da19c7a13e636023f3c6c223359e746fac2b5"
+    },
+    {
+      "path": "tests/test_memit_selection.py",
+      "bytes": 1192,
+      "sha256": "0ba37c707f2e1e6b959238bf9b7fdd2287ca3e02daaacfb27dc86837fe4d52df"
+    },
+    {
+      "path": "tests/test_summarize_memit_direction_mechanism.py",
+      "bytes": 2039,
+      "sha256": "6657c5527def8d2559dcd16e4227dcc48c7c6e6964adccc5b8ac908ac64608cf"
+    },
+    {
+      "path": "tests/test_summarize_memit_mechanism.py",
+      "bytes": 6253,
+      "sha256": "29d65dc5248dd627b0cf699df66fea2cdfb330db7526a2451df76bd985742e58"
+    },
+    {
+      "path": "tests/test_summarize_memit_real_rank.py",
+      "bytes": 3779,
+      "sha256": "2ab16a91aebfaa115f2884ecab2cec8fd9711a3f34c862646361a96a32dccd90"
+    },
+    {
+      "path": "train_domain.py",
+      "bytes": 22083,
+      "sha256": "521b12888b7831ec57bf45e2bb56bcef8b29c1b2fd20960aa959bc1105bbeaf9"
+    },
+    {
+      "path": "train_prior_local.py",
+      "bytes": 28369,
+      "sha256": "6bc690480f1826c125e5691e6e2e605dd83fbaa3d0946971ecbfc9ab2fc55404"
+    },
+    {
+      "path": "TRAINING_HANDOFF.md",
+      "bytes": 9240,
+      "sha256": "b9b14be9f023781cd89f26f8d0af5a0747bc86db0e5a9438d32d6cd3a601874c"
+    },
+    {
+      "path": "uv.lock",
+      "bytes": 137855,
+      "sha256": "0d5116cef8be91ded9e01745641fbaa205176c8bff170c300e31e5d002a48d75"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 3002,
+      "sha256": "426f8de70acd76c9eb69f1658367ad68819ceb9b200ed96ee2e9c0e4fa4c1e04"
+    },
+    {
+      "path": "verify_domain.py",
+      "bytes": 7743,
+      "sha256": "1f9474c210fb428e104bf8da4c2a75e80b0fc10d42420a5444038aec21d8ef03"
+    },
+    {
+      "path": "workflow.md",
+      "bytes": 15483,
+      "sha256": "b8147e2cbb56db64bb5eee63e1a57bcea613f92b32f35db6bd8b7ba1417bf15d"
+    },
+    {
+      "path": "复现/README.md",
+      "bytes": 3606,
+      "sha256": "e389477f99c0606847e47f49a9a29d9ead2b7c8e044999fe3cfd44e7cdf0279b"
+    }
+  ],
+  "data_archive_check": {
+    "path": "runs/memit-inputs-20261123/six-task-inputs.tar.gz",
+    "bytes": 5502437,
+    "sha256": "89e41e32b04157d7986132113704cf0396f3b639256735ea4085c9674fcdd0c6",
+    "archive_hash_matches": true,
+    "member_count": 262,
+    "member_hashes_match_recorded_manifest": true
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "pytorch_mirror": "https://mirrors.aliyun.com/pytorch-wheels",
+  "package_index": "https://pypi.tuna.tsinghua.edu.cn/simple",
+  "artifact_hashes_unchanged": true
+}

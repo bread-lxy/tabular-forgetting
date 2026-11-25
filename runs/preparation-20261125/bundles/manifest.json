@@ -1,0 +1,22 @@
+[
+  {
+    "file": "nanotabpfn-deployment.tar.gz",
+    "bytes": 140973,
+    "sha256": "2bb7b8ff7be7289d6a25596023e29bc00964533d68c2a9661c1371e3416080b5"
+  },
+  {
+    "file": "synthetic-evaluation.tar.gz",
+    "bytes": 351961861,
+    "sha256": "0e9a3d926482da6ce591d4198a5d20508ab95ca73d7461ff253b0d262c2fadcc"
+  },
+  {
+    "file": "real38-evaluation.tar.gz",
+    "bytes": 82183915,
+    "sha256": "97e378dd1873e6e97d9acd71b371c54d062033d2dbaaf6de4172955ceae3d64e"
+  },
+  {
+    "file": "preparation-evidence.tar.gz",
+    "bytes": 581406,
+    "sha256": "05290b0fab22ee76283ddd9e325065a5baf0c898edac29ccd872ae84a10a7366"
+  }
+]

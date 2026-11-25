@@ -1,0 +1,13 @@
+{
+  "ready": true,
+  "config_identity": "d3d7d7a3d1e301b2b553f6b5f0edc2370f605969a11e8c00e80a0fc72db51855",
+  "code_identity": "6df21a0a1136a57726ff384ea8745941eb28adf5ceeb35708750562855ce9b98",
+  "acceptance": "runs/instance-preflight-4/acceptance.json",
+  "validation_identity": "448033caa1c9fb7a842e4c6c6e79c8867efca8815925095d18e931b7c255547b",
+  "test_identity": "3137a432c101aa39c8ea4737dccd32ef128146ad650339aaadd30e09301e970a",
+  "real_manifest_sha256": "bc50eaf4b9fa756cddeef23e0e4c68e94b445470dc61aa94a150a78a29fc162f",
+  "real_tasks": 38,
+  "real_folds": 594,
+  "disk_free_gib": 34.971370697021484,
+  "formal_training_started": false
+}

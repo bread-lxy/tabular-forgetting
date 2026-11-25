@@ -1,0 +1,33 @@
+[
+  {
+    "kind": "training_boundary",
+    "context_rows": 102,
+    "loss": 2.316751003265381,
+    "gradient_norm": 0.6756932735443115,
+    "gradient_clipped": false,
+    "seconds": 0.48291302658617496,
+    "peak_bytes": 6031445504
+  },
+  {
+    "kind": "training_boundary",
+    "context_rows": 921,
+    "loss": 2.313870429992676,
+    "gradient_norm": 0.5987003445625305,
+    "gradient_clipped": false,
+    "seconds": 0.1311293039470911,
+    "peak_bytes": 7588910080
+  },
+  {
+    "kind": "bf16_vs_fp32",
+    "max_absolute_logit_difference": 0.00456605851650238
+  },
+  {
+    "kind": "real_max_features",
+    "features": 1776,
+    "context_rows": 1000,
+    "query_rows": 128,
+    "peak_bytes": 18558736384,
+    "seconds": 9.13922274298966,
+    "chunk_max_difference": 1.9371509552001953e-07
+  }
+]

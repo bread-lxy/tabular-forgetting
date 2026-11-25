@@ -1,0 +1,88 @@
+{
+  "checked_date": "2026-11-24",
+  "timezone": "Asia/Shanghai",
+  "task": "Clarify the preliminary status of the 2026-11-23 MEMIT attempt and reports.",
+  "material_status": "The attempt, implementation, configuration, analysis reports and all manuscript formats are preliminary exploration.",
+  "adoption_status": "Settings, methods, research ideas, evaluation criteria and conclusions require an explicit user decision for the relevant future task.",
+  "stage_status": "Run completion, verification and report generation do not count toward formal experiment-stage progress.",
+  "modified_documents": [
+    {
+      "path": "AGENTS.md",
+      "sha256_after_edit": "34ead4b22e83cbce81958bbea62aabdf3b82aa0c6dd0912ef767df98b5b8fd1a"
+    },
+    {
+      "path": "README.md",
+      "sha256_after_edit": "28f922733bd504b1c3f1985033840b787df9be9cd258b6a65e33d5803f3a274f"
+    },
+    {
+      "path": "handoff.md",
+      "sha256_after_edit": "98c9ddd4e4abb9aac460fb5839ebeb57b2a40092b8ac978bcb6b23f0ce946364"
+    },
+    {
+      "path": "workflow.md",
+      "sha256_after_edit": "6a60d53af75b6c04b3c64d4b2198deda2ada0c7fe7d7184d1908fd69f70feb87"
+    },
+    {
+      "path": "docs/research-agreement.md",
+      "sha256_after_edit": "3a9e27b8cffff35f18283c2364017277e88e8bcf35a2523dd2e122501d69dd3d"
+    },
+    {
+      "path": "docs/experiment-plan.md",
+      "sha256_after_edit": "01382cfe7b9678e4f5e36dc5704d70de218e35b792c02acc8a1d4a2bfafcd4ba"
+    },
+    {
+      "path": "brainstorm.md",
+      "sha256_after_edit": "369880ca2bdc7277cbd56f401db92326744d4ef852a2c48ea8748a8261db6973"
+    },
+    {
+      "path": "experiment/results.md",
+      "sha256_after_edit": "f0a7b38577a6c79ee3d169d350edc587f61852cb664fdc9bd285c3b52f7f8cbc"
+    },
+    {
+      "path": "experiment/evaluation.md",
+      "sha256_after_edit": "24b43926f55be43ce83b8781bc47c88cb71c2dbe75d697affc929c810096e7ce"
+    },
+    {
+      "path": "reference/README.md",
+      "sha256_after_edit": "fba2d5af2ace13aa64319337bbecd88af1a7160fa88c88b5110f63a7dacc8bdb"
+    },
+    {
+      "path": "related_work/README.md",
+      "sha256_after_edit": "c9ac5b5282973ec54eb848c404706e69aaaa92f0a4dd4745e45a0e782be99201"
+    },
+    {
+      "path": "related_work/planning-notes-20261124.md",
+      "sha256_after_edit": "66346ac5414936c7e19a47520077df3b409001f3acdcfc9a4af80aa723375955"
+    },
+    {
+      "path": "environment/README.md",
+      "sha256_after_edit": "0645b5f3d3f663f82da4d5845c413e51f3277c7de9bc2b96c84bd7ba0a772512"
+    }
+  ],
+  "source_alignment_files": [
+    "handoff.md",
+    "experiment/results.md",
+    "experiment/evaluation.md",
+    "brainstorm.md",
+    "paper/README.md",
+    "runs/memit-study-20261123/README.md"
+  ],
+  "markdown_documents_checked": 21,
+  "local_references_checked": 345,
+  "internal_anchors_checked": 45,
+  "external_local_anchors_checked": 6,
+  "missing_targets": [],
+  "missing_anchors": [],
+  "documents_unreachable_from_readme": [],
+  "unchanged_research_decisions_reviewed": [
+    "Six-layer multiclass nanoTabPFN and TabICL v1 mix_scm remain priority candidates.",
+    "The first 5-6 finetuning datasets will be newly selected.",
+    "Independent synthetic tests and historical 38 real tasks remain the main old-capability evaluation targets.",
+    "Current split/repetition decisions and pending metric choice are retained."
+  ],
+  "source_protection_scope": "The old workspace was read only in this task; no historical experiment or manuscript artifacts were edited.",
+  "historical_check_records": "Initialization and planning checks retain their original snapshots.",
+  "model_training_or_evaluation_performed": false,
+  "web_or_remote_verification_performed": false,
+  "all_checks_passed": true
+}

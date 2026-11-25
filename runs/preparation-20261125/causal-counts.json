@@ -1,0 +1,12 @@
+{
+  "validation": {
+    "('tree_scm', False)": 312,
+    "('mlp_scm', True)": 365,
+    "('mlp_scm', False)": 323
+  },
+  "test": {
+    "('tree_scm', False)": 297,
+    "('mlp_scm', False)": 339,
+    "('mlp_scm', True)": 364
+  }
+}

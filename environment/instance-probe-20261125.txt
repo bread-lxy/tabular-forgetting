@@ -1,0 +1,24 @@
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+224
+2500000 100000
+96636764160
+Python 3.12.3
+name, driver_version, memory.total [MiB], memory.used [MiB]
+NVIDIA GeForce RTX 4090, 595.71.05, 24564 MiB, 1 MiB
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/md0         50G   24K   50G   1% /root/autodl-tmp
+total 4
+drwxr-xr-x 3 root root   29 Nov 25 13:07 .
+drwx------ 1 root root 4096 Nov 25 13:15 ..
+drwxr-xr-x 2 root root   75 Nov 25 13:16 .autodl

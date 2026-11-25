@@ -1,0 +1,437 @@
+{
+  "prior_type": "mix_scm",
+  "batch_size": 1,
+  "batch_size_per_gp": 1,
+  "batch_size_per_subgp": 1,
+  "min_features": 2,
+  "max_features": 100,
+  "max_classes": 10,
+  "min_seq_len": null,
+  "max_seq_len": 1024,
+  "log_seq_len": false,
+  "seq_len_per_gp": false,
+  "min_train_size": 0.1,
+  "max_train_size": 0.9,
+  "replay_small": false,
+  "fixed_hp": {
+    "mix_probs": [
+      0.7,
+      0.3
+    ],
+    "tree_model": "xgboost",
+    "tree_depth_lambda": 0.5,
+    "tree_n_estimators_lambda": 0.5,
+    "balanced": false,
+    "multiclass_ordered_prob": 0.0,
+    "cat_prob": 0.2,
+    "max_categories": "inf",
+    "scale_by_max_features": false,
+    "permute_features": true,
+    "permute_labels": true,
+    "mix_probas": {
+      "$ref": "$/fixed_hp/mix_probs"
+    },
+    "max_depth_lambda": 0.5,
+    "n_estimators_lambda": 0.5
+  },
+  "sampled_hp": {
+    "multiclass_type": {
+      "distribution": "meta_choice",
+      "choice_values": [
+        "value",
+        "rank"
+      ]
+    },
+    "mlp_activations": {
+      "distribution": "meta_choice_mixed",
+      "choice_values": [
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "torch.nn.modules.activation.Tanh",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "torch.nn.modules.activation.LeakyReLU",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "torch.nn.modules.activation.ELU",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "torch.nn.modules.linear.Identity",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "torch.nn.modules.activation.SELU",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "torch.nn.modules.activation.SiLU",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "torch.nn.modules.activation.ReLU",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "torch.nn.modules.activation.Softplus",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "torch.nn.modules.activation.ReLU6",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "torch.nn.modules.activation.Hardtanh",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.SignActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.RBFActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.ExpActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.SqrtAbsActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.UnitIntervalIndicator",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.SineActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.SquareActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.AbsActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.RandomFunctionActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.RandomFunctionActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.RandomFunctionActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.RandomFunctionActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.RandomFunctionActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.RandomFunctionActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.RandomFunctionActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.RandomFunctionActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.RandomFunctionActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.StdRandomScaleFactory",
+          "state": {
+            "act_class": "nanopretrain.vendor.tabicl_prior.activations.RandomFunctionActivation",
+            "individual": false
+          }
+        },
+        {
+          "type": "nanopretrain.vendor.tabicl_prior.activations.RandomChoiceFactory",
+          "state": {
+            "act_classes": {
+              "$ref": "$/sampled_hp/mlp_activations/choice_values"
+            }
+          }
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        },
+        {
+          "$ref": "$/sampled_hp/mlp_activations/choice_values/28"
+        }
+      ]
+    },
+    "block_wise_dropout": {
+      "distribution": "meta_choice",
+      "choice_values": [
+        true,
+        false
+      ]
+    },
+    "mlp_dropout_prob": {
+      "distribution": "meta_beta",
+      "scale": 0.9,
+      "min": 0.1,
+      "max": 5.0
+    },
+    "is_causal": {
+      "distribution": "meta_choice",
+      "choice_values": [
+        true,
+        false
+      ]
+    },
+    "num_causes": {
+      "distribution": "meta_trunc_norm_log_scaled",
+      "max_mean": 12,
+      "min_mean": 1,
+      "round": true,
+      "lower_bound": 1
+    },
+    "y_is_effect": {
+      "distribution": "meta_choice",
+      "choice_values": [
+        true,
+        false
+      ]
+    },
+    "in_clique": {
+      "distribution": "meta_choice",
+      "choice_values": [
+        true,
+        false
+      ]
+    },
+    "sort_features": {
+      "distribution": "meta_choice",
+      "choice_values": [
+        true,
+        false
+      ]
+    },
+    "num_layers": {
+      "distribution": "meta_trunc_norm_log_scaled",
+      "max_mean": 6,
+      "min_mean": 1,
+      "round": true,
+      "lower_bound": 2
+    },
+    "hidden_dim": {
+      "distribution": "meta_trunc_norm_log_scaled",
+      "max_mean": 130,
+      "min_mean": 5,
+      "round": true,
+      "lower_bound": 4
+    },
+    "init_std": {
+      "distribution": "meta_trunc_norm_log_scaled",
+      "max_mean": 10.0,
+      "min_mean": 0.01,
+      "round": false,
+      "lower_bound": 0.0
+    },
+    "noise_std": {
+      "distribution": "meta_trunc_norm_log_scaled",
+      "max_mean": 0.3,
+      "min_mean": 0.0001,
+      "round": false,
+      "lower_bound": 0.0
+    },
+    "sampling": {
+      "distribution": "meta_choice",
+      "choice_values": [
+        "normal",
+        "mixed",
+        "uniform"
+      ]
+    },
+    "pre_sample_cause_stats": {
+      "distribution": "meta_choice",
+      "choice_values": [
+        true,
+        false
+      ]
+    },
+    "pre_sample_noise_std": {
+      "distribution": "meta_choice",
+      "choice_values": [
+        true,
+        false
+      ]
+    }
+  },
+  "n_jobs": 1,
+  "num_threads_per_generate": 1,
+  "device": "cpu"
+}

@@ -1,0 +1,22 @@
+{
+  "step": 4,
+  "next_task_id": 4,
+  "history": [
+    {
+      "step": 0,
+      "ce10": 2.2669860124588013
+    },
+    {
+      "step": 2,
+      "ce10": 2.266993224620819
+    },
+    {
+      "step": 4,
+      "ce10": 2.2664162516593933
+    }
+  ],
+  "best_loss": 2.2664162516593933,
+  "best_step": 4,
+  "confirmation_count": 0,
+  "status": "preflight_complete"
+}

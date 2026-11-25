@@ -1,0 +1,98 @@
+schema_version: 1
+seed: 20261125
+model:
+  embedding_size: 192
+  num_attention_heads: 6
+  mlp_hidden_size: 768
+  num_layers: 6
+  num_outputs: 10
+prior:
+  prior_type: mix_scm
+  batch_size: 1
+  batch_size_per_gp: 1
+  batch_size_per_subgp: 1
+  min_features: 2
+  max_features: 100
+  max_classes: 10
+  min_seq_len: null
+  max_seq_len: 1024
+  log_seq_len: false
+  seq_len_per_gp: false
+  min_train_size: 0.1
+  max_train_size: 0.9
+  replay_small: false
+  fixed_hp:
+    mix_probs:
+    - 0.7
+    - 0.3
+    tree_model: xgboost
+    tree_depth_lambda: 0.5
+    tree_n_estimators_lambda: 0.5
+    balanced: false
+    multiclass_ordered_prob: 0.0
+    cat_prob: 0.2
+    max_categories: .inf
+    scale_by_max_features: false
+    permute_features: true
+    permute_labels: true
+  sampled_hp_max_mean:
+    num_causes: 12
+    num_layers: 6
+    hidden_dim: 130
+    init_std: 10.0
+    noise_std: 0.3
+optimizer:
+  name: AdamWScheduleFree
+  lr: 0.0001
+  weight_decay: 0.0
+  warmup_steps: 1000
+  betas:
+  - 0.9
+  - 0.999
+  eps: 1.0e-08
+  r: 0.0
+  weight_lr_power: 2.0
+  foreach: true
+training:
+  microbatch: 1
+  effective_batch: 1
+  accumulation_steps: 1
+  precision: bf16
+  clip_grad_norm: 1.0
+  eval_interval: 2
+  resume_interval: 1
+  retain_resume_states: 2
+evaluation:
+  validation_tables: 4
+  test_tables: 1000
+  precision: fp32
+  primary_metric: ce10
+  query_batch_size: 128
+stopping:
+  window_updates: 100000
+  relative_threshold: 0.005
+  standard_errors: 2.0
+  confirmation_increment: 1000
+  confirmation_rounds_per_check: 1
+generation:
+  workers: 8
+  threads_per_worker: 1
+  prefetch_tables: 64
+real_evaluation:
+  task_manifest: configs/real38.json
+  context_limit: 1000
+  query_batch_size: 128
+  folds: 3
+  small_dataset_threshold: 2500
+  small_dataset_repeats: 10
+  other_repeats: 3
+  numeric_imputation: context_median
+  all_missing_numeric_value: 0.0
+  categorical_unknown_value: -1
+  binary_metric: roc_auc
+  multiclass_metric: log_loss
+runtime:
+  tf32: false
+  torch_compile: false
+  mha_fastpath: false
+  deterministic_algorithms: true

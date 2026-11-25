@@ -1,0 +1,8 @@
+* text=auto eol=lf
+# Preserve the byte identities used by the accepted source/data manifests.
+/configs/real38.json -text whitespace=cr-at-eol
+/src/nanopretrain/vendor/** -text
+/src/nanopretrain/vendor/sources.json whitespace=cr-at-eol
+# Historical command output and unified patches retain their original whitespace.
+/runs/** -whitespace
+*.patch -whitespace

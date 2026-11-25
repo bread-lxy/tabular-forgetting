@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="16" time="116.857" timestamp="2026-11-25T13:04:08.632702+08:00" hostname="LAPTOP-SH6TASGQ"><testcase classname="tests.test_data" name="test_adapter_retains_official_generation[mlp_scm]" time="0.252" /><testcase classname="tests.test_data" name="test_adapter_retains_official_generation[tree_scm]" time="2.108" /><testcase classname="tests.test_data" name="test_parallel_order_and_recreation" time="17.606"><failure message="concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.">tiny_cfg = {'evaluation': {'precision': 'fp32', 'primary_metric': 'ce10', 'query_batch_size': 128, 'test_tables': 2, ...}, 'gener... 3, 'num_layers': 1, ...}, 'optimizer': {'betas': [0.9, 0.999], 'eps': 1e-08, 'foreach': True, 'lr': 0.0001, ...}, ...}
+
+    @pytest.mark.integration
+    def test_parallel_order_and_recreation(tiny_cfg):
+        serial = [generate_table(tiny_cfg, "preflight", i)["metadata"]["sha256"] for i in range(8)]
+        parallel_cfg = deepcopy(tiny_cfg)
+        parallel_cfg["generation"].update(workers=8, prefetch_tables=8)
+        with table_stream(parallel_cfg, "preflight", count=8) as tables:
+&gt;           parallel = [t["metadata"]["sha256"] for t in tables]
+
+tests\test_data.py:37: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\nanopretrain\prior.py:131: in iterator
+    result = pending.popleft().result()
+C:\ProgramData\anaconda3\Lib\concurrent\futures\_base.py:456: in result
+    return self.__get_result()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = None
+
+    def __get_result(self):
+        if self._exception:
+            try:
+&gt;               raise self._exception
+E               concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.
+
+C:\ProgramData\anaconda3\Lib\concurrent\futures\_base.py:401: BrokenProcessPool</failure></testcase><testcase classname="tests.test_data" name="test_fixed_tables_reject_wrong_role_config_or_bytes" time="12.341" /><testcase classname="tests.test_protocol" name="test_official_model_shape_and_context_only_labels" time="0.350" /><testcase classname="tests.test_protocol" name="test_seed_namespaces" time="0.008" /><testcase classname="tests.test_protocol" name="test_six_layer_backward_and_nonfinite_failure" time="6.748" /><testcase classname="tests.test_protocol" name="test_stopping_uses_actual_endpoints" time="0.010" /><testcase classname="tests.test_protocol" name="test_stopping_plateau_and_improvement" time="0.010" /><testcase classname="tests.test_protocol" name="test_stopping_uncertainty_and_extra_tables" time="0.012" /><testcase classname="tests.test_protocol" name="test_schedulefree_modes_and_warmup" time="0.604" /><testcase classname="tests.test_real_data" name="test_context_only_preprocessing_and_empty_columns" time="0.022" /><testcase classname="tests.test_real_data" name="test_context_sampling_and_partition_checks" time="0.003" /><testcase classname="tests.test_real_data" name="test_manifest_scope" time="0.010" /><testcase classname="tests.test_training" name="test_training_resume_matches_uninterrupted" time="46.475" /><testcase classname="tests.test_training" name="test_completed_run_exports_best_and_recovers_export" time="24.721" /></testsuite></testsuites>

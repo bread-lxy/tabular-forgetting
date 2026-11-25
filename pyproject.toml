@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nanotabpfn-pretraining"
+version = "0.1.0"
+description = "Reproducible nanoTabPFN pretraining and fixed evaluation"
+requires-python = ">=3.12,<3.13"
+dependencies = ["torch", "numpy", "scipy", "scikit-learn", "xgboost", "schedulefree", "pyyaml", "pandas", "openml", "joblib"]
+
+[project.scripts]
+nanopretrain = "nanopretrain.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+nanopretrain = ["vendor/**/*.txt", "vendor/**/*.json", "vendor/**/*.patch"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["integration: official generator and training integration", "cuda: requires the target NVIDIA GPU"]

@@ -1,0 +1,3 @@
+...................                                                      [100%]
+- generated xml file: /root/autodl-tmp/nanotabpfn-pretraining-20261125/runs/full-training-preflight/tests.xml -
+19 passed in 42.03s

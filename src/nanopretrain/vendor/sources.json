@@ -1,0 +1,96 @@
+{
+  "nanotabpfn": {
+    "repository": "https://github.com/automl/nanoTabPFN",
+    "commit": "6071eec58a1a3225854480125001d5a62e279f6d",
+    "archive_url": "https://codeload.github.com/automl/nanoTabPFN/tar.gz/6071eec58a1a3225854480125001d5a62e279f6d",
+    "archive_sha256": "7bf27208242d7a09a29176400c77567ed258971d864f34ce77c81b8c8fdfbfa4",
+    "files": [
+      {
+        "file": "LICENSE.txt",
+        "source_path": "LICENSE",
+        "upstream_sha256": "d7f51445ae1554bfac8018c422199df133cd97c5576e18da4cd640d1fe88ff50",
+        "sha256": "d7f51445ae1554bfac8018c422199df133cd97c5576e18da4cd640d1fe88ff50"
+      },
+      {
+        "file": "model.py",
+        "source_path": "model.py",
+        "upstream_sha256": "a295d6779c5ecbd84534c0ae670fa69e3e9b22d095505cedcbe47d6e5dba33cb",
+        "sha256": "a295d6779c5ecbd84534c0ae670fa69e3e9b22d095505cedcbe47d6e5dba33cb"
+      }
+    ]
+  },
+  "tabicl_prior": {
+    "repository": "https://github.com/soda-inria/tabicl",
+    "commit": "c4cd0d02feef7a8440bd7f656aa8f356a6ce0982",
+    "archive_url": "https://codeload.github.com/soda-inria/tabicl/tar.gz/c4cd0d02feef7a8440bd7f656aa8f356a6ce0982",
+    "archive_sha256": "337a7e12aacaae66d68dfdd6bd63ed391090bbc3d2c46b5d4fc3765512741f56",
+    "files": [
+      {
+        "file": "LICENSE.txt",
+        "source_path": "LICENSE",
+        "upstream_sha256": "4f90c5fa25a2b7883d6235c7f0b11f942a37859b9f89ac36157cc485329913b4",
+        "sha256": "4f90c5fa25a2b7883d6235c7f0b11f942a37859b9f89ac36157cc485329913b4"
+      },
+      {
+        "file": "__init__.py",
+        "source_path": "src/tabicl/prior/__init__.py",
+        "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "activations.py",
+        "source_path": "src/tabicl/prior/activations.py",
+        "upstream_sha256": "a0fb88053f642af1fd99669f681513af0446faccaca5141919ed837d8da48e1a",
+        "sha256": "a0fb88053f642af1fd99669f681513af0446faccaca5141919ed837d8da48e1a"
+      },
+      {
+        "file": "dataset.py",
+        "source_path": "src/tabicl/prior/dataset.py",
+        "upstream_sha256": "937cce6857193c521307cf5347217a16d07b0429e416b4726052793ba8a03f6e",
+        "sha256": "937cce6857193c521307cf5347217a16d07b0429e416b4726052793ba8a03f6e"
+      },
+      {
+        "file": "genload.py",
+        "source_path": "src/tabicl/prior/genload.py",
+        "upstream_sha256": "d2082f50d673d21ea88bb9c7caaca24a4983fbc2317d56776275aee8c715bc76",
+        "sha256": "d2082f50d673d21ea88bb9c7caaca24a4983fbc2317d56776275aee8c715bc76"
+      },
+      {
+        "file": "hp_sampling.py",
+        "source_path": "src/tabicl/prior/hp_sampling.py",
+        "upstream_sha256": "6e973dc1f992658fb61d297c66d0259ba416b941a1844dd08bd7cacace05bceb",
+        "sha256": "6e973dc1f992658fb61d297c66d0259ba416b941a1844dd08bd7cacace05bceb"
+      },
+      {
+        "file": "mlp_scm.py",
+        "source_path": "src/tabicl/prior/mlp_scm.py",
+        "upstream_sha256": "ef6ff98455e6a4cfbce2e515c014bb070c2d73eef1dc35d977656f6385697fbb",
+        "sha256": "ef6ff98455e6a4cfbce2e515c014bb070c2d73eef1dc35d977656f6385697fbb"
+      },
+      {
+        "file": "prior_config.py",
+        "source_path": "src/tabicl/prior/prior_config.py",
+        "upstream_sha256": "ebaf27c03f5a2b6ba3dd9ad50399e77028085352211a207e05eefc1497d3175e",
+        "sha256": "ebaf27c03f5a2b6ba3dd9ad50399e77028085352211a207e05eefc1497d3175e"
+      },
+      {
+        "file": "reg2cls.py",
+        "source_path": "src/tabicl/prior/reg2cls.py",
+        "upstream_sha256": "8727fc0fecf3d683a6cae04efa1b1bf6881206e688a2ecfc6b7fba352dda093c",
+        "sha256": "8727fc0fecf3d683a6cae04efa1b1bf6881206e688a2ecfc6b7fba352dda093c"
+      },
+      {
+        "file": "tree_scm.py",
+        "source_path": "src/tabicl/prior/tree_scm.py",
+        "upstream_sha256": "22fff29d21e86d1d9df62a487b09ab05f1aa35e48294cedc20b06636aca41e6b",
+        "sha256": "55b87ae2b73de9bd848dddc93d0b5e90b14872b4744c9765e21c23e7d8dc40b3"
+      },
+      {
+        "file": "utils.py",
+        "source_path": "src/tabicl/prior/utils.py",
+        "upstream_sha256": "b99f93b5b128b8e40030460af82462ccf7918ea05c9a3fecc33efe8f05432f5b",
+        "sha256": "b99f93b5b128b8e40030460af82462ccf7918ea05c9a3fecc33efe8f05432f5b"
+      }
+    ]
+  }
+}

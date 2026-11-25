@@ -1,0 +1,37 @@
+..F.............                                                         [100%]
+================================== FAILURES ===================================
+_____________________ test_parallel_order_and_recreation ______________________
+
+tiny_cfg = {'evaluation': {'precision': 'fp32', 'primary_metric': 'ce10', 'query_batch_size': 128, 'test_tables': 2, ...}, 'gener... 3, 'num_layers': 1, ...}, 'optimizer': {'betas': [0.9, 0.999], 'eps': 1e-08, 'foreach': True, 'lr': 0.0001, ...}, ...}
+
+    @pytest.mark.integration
+    def test_parallel_order_and_recreation(tiny_cfg):
+        serial = [generate_table(tiny_cfg, "preflight", i)["metadata"]["sha256"] for i in range(8)]
+        parallel_cfg = deepcopy(tiny_cfg)
+        parallel_cfg["generation"].update(workers=8, prefetch_tables=8)
+        with table_stream(parallel_cfg, "preflight", count=8) as tables:
+>           parallel = [t["metadata"]["sha256"] for t in tables]
+
+tests\test_data.py:37: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\nanopretrain\prior.py:131: in iterator
+    result = pending.popleft().result()
+C:\ProgramData\anaconda3\Lib\concurrent\futures\_base.py:456: in result
+    return self.__get_result()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = None
+
+    def __get_result(self):
+        if self._exception:
+            try:
+>               raise self._exception
+E               concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.
+
+C:\ProgramData\anaconda3\Lib\concurrent\futures\_base.py:401: BrokenProcessPool
+---------------------------- Captured stderr call -----------------------------
+Traceback (most recent call last):\r\n  File "<string>", line 1, in <module>\r\n  File "C:\\ProgramData\\anaconda3\\Lib\\multiprocessing\\spawn.py", line 122, in spawn_main\r\nTraceback (most recent call last):\r\n  File "<string>", line 1, in <module>\r\n  File "C:\\ProgramData\\anaconda3\\Lib\\multiprocessing\\spawn.py", line 122, in spawn_main\r\n    exitcode = _main(fd, parent_sentinel)\r\n    exitcode = _main(fd, parent_sentinel)\r\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File "C:\\ProgramData\\anaconda3\\Lib\\multiprocessing\\spawn.py", line 132, in _main\r\n  File "C:\\ProgramData\\anaconda3\\Lib\\multiprocessing\\spawn.py", line 132, in _main\r\n    self = reduction.pickle.load(from_parent)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\src\\nanopretrain\\prior.py", line 20, in <module>\r\n    self = reduction.pickle.load(from_parent)\r\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\src\\nanopretrain\\prior.py", line 20, in <module>\r\n    from .vendor.tabicl_prior.dataset import SCMPrior\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\src\\nanopretrain\\vendor\\tabicl_prior\\dataset.py", line 25, in <module>\r\n    from .vendor.tabicl_prior.dataset import SCMPrior\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\src\\nanopretrain\\vendor\\tabicl_prior\\dataset.py", line 25, in <module>\r\n    from scipy.stats import loguniform\r\n    from scipy.stats import loguniform\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\.venv-local\\Lib\\site-packages\\scipy\\stats\\__init__.py", line 626, in <module>\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\.venv-local\\Lib\\site-packages\\scipy\\stats\\__init__.py", line 626, in <module>\r\n    from ._stats_py import *\r\n    from ._stats_py import *\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\.venv-local\\Lib\\site-packages\\scipy\\stats\\_stats_py.py", line 40, in <module>\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\.venv-local\\Lib\\site-packages\\scipy\\stats\\_stats_py.py", line 40, in <module>\r\n    from scipy.spatial import distance_matrix\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\.venv-local\\Lib\\site-packages\\scipy\\spatial\\__init__.py", line 112, in <module>\r\n    from scipy.spatial import distance_matrix\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\.venv-local\\Lib\\site-packages\\scipy\\spatial\\__init__.py", line 112, in <module>\r\n    from ._qhull import *\r\n  File "scipy/spatial/_qhull.pyx", line 1, in init scipy.spatial._qhull\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\.venv-local\\Lib\\site-packages\\scipy\\linalg\\__init__.py", line 215, in <module>\r\n    from ._qhull import *\r\n  File "scipy/spatial/_qhull.pyx", line 1, in init scipy.spatial._qhull\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\.venv-local\\Lib\\site-packages\\scipy\\linalg\\__init__.py", line 215, in <module>\r\n    from ._matfuncs import *\r\n    from ._matfuncs import *\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\.venv-local\\Lib\\site-packages\\scipy\\linalg\\_matfuncs.py", line 22, in <module>\r\n  File "C:\\Users\\lixue\\Documents\\ChatGPT\\nanotabpfn\\.venv-local\\Lib\\site-packages\\scipy\\linalg\\_matfuncs.py", line 21, in <module>\r\n    from ._matfuncs_expm import pick_pade_structure, pade_UV_calc\r\n    from ._matfuncs_schur_sqrtm import recursive_schur_sqrtm\r\nImportError: DLL load failed while importing _matfuncs_expm: \u04b3\ufffd\ufffd\ufffd\u013c\ufffd\u032b\u0421\ufffd\ufffd\ufffd\u07b7\ufffd\ufffd\ufffd\u0272\ufffd\ufffd\ufffd\ufffd\ufffd\r\nImportError: DLL load failed while importing _matfuncs_schur_sqrtm: \u04b3\ufffd\ufffd\ufffd\u013c\ufffd\u032b\u0421\ufffd\ufffd\ufffd\u07b7\ufffd\ufffd\ufffd\u0272\ufffd\ufffd\ufffd\ufffd\ufffd\r
+- generated xml file: C:\Users\lixue\Documents\ChatGPT\nanotabpfn\runs\preparation-20261125\cpu-preflight\tests.xml -
+=========================== short test summary info ===========================
+FAILED tests/test_data.py::test_parallel_order_and_recreation - concurrent.fu...
+1 failed, 15 passed in 116.88s (0:01:56)

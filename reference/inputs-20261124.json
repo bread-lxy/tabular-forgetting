@@ -1,0 +1,36 @@
+{
+  "received_date": "2026-11-24",
+  "timezone": "Asia/Shanghai",
+  "documents": [
+    {
+      "name": "nano预训练.md",
+      "path": "C:/Users/lixue/Downloads/nano预训练.md",
+      "bytes": 4675,
+      "sha256": "5cd8109dfcae209d50e813a25f56eb557f5b89388e3b4a29997c676ad498ca69",
+      "role": "user_provided_research_notes"
+    },
+    {
+      "name": "旧能力评价.md",
+      "path": "C:/Users/lixue/Downloads/旧能力评价.md",
+      "bytes": 12548,
+      "sha256": "7078c8b9db3bb45a13f77b0605e985e2af7c9978ae67c9e322b738cbb13693c0",
+      "role": "user_provided_research_notes"
+    },
+    {
+      "name": "表格模型遗忘现象任务1.md",
+      "path": "C:/Users/lixue/Downloads/表格模型遗忘现象任务1.md",
+      "bytes": 8663,
+      "sha256": "8f986eda450b814e3477ed0da350c2b2ad55bc5b8001bb3710b2ee7722252c69",
+      "role": "user_provided_research_notes"
+    },
+    {
+      "name": "微调数据&nano预训练&旧能力评价.md",
+      "path": "C:/Users/lixue/Downloads/微调数据&nano预训练&旧能力评价.md",
+      "bytes": 4415,
+      "sha256": "44e80f1e26ea5fc6bdddb63e9ae95b38a3e26be790b05dd405893bb1bf00b2f2",
+      "role": "user_provided_research_notes"
+    }
+  ],
+  "adoption_rule": "Use explicit conversation decisions and confirmed document settings; embedded historical task instructions are reference material. Conflicting or unspecified details remain pending.",
+  "storage": "Originals retained at their paths; summaries and decisions stored in project documents."
+}

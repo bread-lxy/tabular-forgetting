@@ -1,0 +1,309 @@
+{
+  "source": "historical 38 OpenML task identities; public metadata revalidated on preparation",
+  "tasks": [
+    {
+      "task_id": 363613,
+      "dataset_id": 46905,
+      "name": "Amazon_employee_access",
+      "rows": 32769,
+      "features": 9,
+      "classes": 2
+    },
+    {
+      "task_id": 363614,
+      "dataset_id": 46906,
+      "name": "anneal",
+      "rows": 898,
+      "features": 38,
+      "classes": 5
+    },
+    {
+      "task_id": 363616,
+      "dataset_id": 46908,
+      "name": "APSFailure",
+      "rows": 76000,
+      "features": 170,
+      "classes": 2
+    },
+    {
+      "task_id": 363618,
+      "dataset_id": 46910,
+      "name": "bank-marketing",
+      "rows": 45211,
+      "features": 13,
+      "classes": 2
+    },
+    {
+      "task_id": 363619,
+      "dataset_id": 46911,
+      "name": "Bank_Customer_Churn",
+      "rows": 10000,
+      "features": 10,
+      "classes": 2
+    },
+    {
+      "task_id": 363620,
+      "dataset_id": 46912,
+      "name": "Bioresponse",
+      "rows": 3751,
+      "features": 1776,
+      "classes": 2
+    },
+    {
+      "task_id": 363621,
+      "dataset_id": 46913,
+      "name": "blood-transfusion-service-center",
+      "rows": 748,
+      "features": 4,
+      "classes": 2
+    },
+    {
+      "task_id": 363623,
+      "dataset_id": 46915,
+      "name": "churn",
+      "rows": 5000,
+      "features": 19,
+      "classes": 2
+    },
+    {
+      "task_id": 363624,
+      "dataset_id": 46916,
+      "name": "coil2000_insurance_policies",
+      "rows": 9822,
+      "features": 85,
+      "classes": 2
+    },
+    {
+      "task_id": 363626,
+      "dataset_id": 46918,
+      "name": "credit-g",
+      "rows": 1000,
+      "features": 20,
+      "classes": 2
+    },
+    {
+      "task_id": 363627,
+      "dataset_id": 46919,
+      "name": "credit_card_clients_default",
+      "rows": 30000,
+      "features": 23,
+      "classes": 2
+    },
+    {
+      "task_id": 363628,
+      "dataset_id": 46920,
+      "name": "customer_satisfaction_in_airline",
+      "rows": 129880,
+      "features": 21,
+      "classes": 2
+    },
+    {
+      "task_id": 363629,
+      "dataset_id": 46921,
+      "name": "diabetes",
+      "rows": 768,
+      "features": 8,
+      "classes": 2
+    },
+    {
+      "task_id": 363630,
+      "dataset_id": 46922,
+      "name": "Diabetes130US",
+      "rows": 71518,
+      "features": 47,
+      "classes": 2
+    },
+    {
+      "task_id": 363632,
+      "dataset_id": 46924,
+      "name": "E-CommereShippingData",
+      "rows": 10999,
+      "features": 10,
+      "classes": 2
+    },
+    {
+      "task_id": 363671,
+      "dataset_id": 46927,
+      "name": "Fitness_Club",
+      "rows": 1500,
+      "features": 6,
+      "classes": 2
+    },
+    {
+      "task_id": 363673,
+      "dataset_id": 46929,
+      "name": "GiveMeSomeCredit",
+      "rows": 150000,
+      "features": 10,
+      "classes": 2
+    },
+    {
+      "task_id": 363674,
+      "dataset_id": 46930,
+      "name": "hazelnut-spread-contaminant-detection",
+      "rows": 2400,
+      "features": 30,
+      "classes": 2
+    },
+    {
+      "task_id": 363676,
+      "dataset_id": 46932,
+      "name": "heloc",
+      "rows": 10459,
+      "features": 23,
+      "classes": 2
+    },
+    {
+      "task_id": 363677,
+      "dataset_id": 46933,
+      "name": "hiva_agnostic",
+      "rows": 3845,
+      "features": 1617,
+      "classes": 3
+    },
+    {
+      "task_id": 363679,
+      "dataset_id": 46935,
+      "name": "HR_Analytics_Job_Change_of_Data_Scientists",
+      "rows": 19158,
+      "features": 12,
+      "classes": 2
+    },
+    {
+      "task_id": 363681,
+      "dataset_id": 46937,
+      "name": "in_vehicle_coupon_recommendation",
+      "rows": 12684,
+      "features": 24,
+      "classes": 2
+    },
+    {
+      "task_id": 363682,
+      "dataset_id": 46938,
+      "name": "Is-this-a-good-customer",
+      "rows": 1723,
+      "features": 13,
+      "classes": 2
+    },
+    {
+      "task_id": 363683,
+      "dataset_id": 46939,
+      "name": "kddcup09_appetency",
+      "rows": 50000,
+      "features": 212,
+      "classes": 2
+    },
+    {
+      "task_id": 363684,
+      "dataset_id": 46940,
+      "name": "Marketing_Campaign",
+      "rows": 2240,
+      "features": 25,
+      "classes": 2
+    },
+    {
+      "task_id": 363685,
+      "dataset_id": 46941,
+      "name": "maternal_health_risk",
+      "rows": 1014,
+      "features": 6,
+      "classes": 3
+    },
+    {
+      "task_id": 363689,
+      "dataset_id": 46969,
+      "name": "NATICUSdroid",
+      "rows": 7491,
+      "features": 86,
+      "classes": 2
+    },
+    {
+      "task_id": 363691,
+      "dataset_id": 46947,
+      "name": "online_shoppers_intention",
+      "rows": 12330,
+      "features": 17,
+      "classes": 2
+    },
+    {
+      "task_id": 363694,
+      "dataset_id": 46950,
+      "name": "polish_companies_bankruptcy",
+      "rows": 5910,
+      "features": 64,
+      "classes": 2
+    },
+    {
+      "task_id": 363696,
+      "dataset_id": 46952,
+      "name": "qsar-biodeg",
+      "rows": 1054,
+      "features": 41,
+      "classes": 2
+    },
+    {
+      "task_id": 363699,
+      "dataset_id": 46955,
+      "name": "SDSS17",
+      "rows": 78053,
+      "features": 11,
+      "classes": 3
+    },
+    {
+      "task_id": 363700,
+      "dataset_id": 46956,
+      "name": "seismic-bumps",
+      "rows": 2584,
+      "features": 15,
+      "classes": 2
+    },
+    {
+      "task_id": 363702,
+      "dataset_id": 46958,
+      "name": "splice",
+      "rows": 3190,
+      "features": 60,
+      "classes": 3
+    },
+    {
+      "task_id": 363704,
+      "dataset_id": 46960,
+      "name": "students_dropout_and_academic_success",
+      "rows": 4424,
+      "features": 36,
+      "classes": 3
+    },
+    {
+      "task_id": 363706,
+      "dataset_id": 46962,
+      "name": "taiwanese_bankruptcy_prediction",
+      "rows": 6819,
+      "features": 94,
+      "classes": 2
+    },
+    {
+      "task_id": 363707,
+      "dataset_id": 46963,
+      "name": "website_phishing",
+      "rows": 1353,
+      "features": 9,
+      "classes": 3
+    },
+    {
+      "task_id": 363711,
+      "dataset_id": 46980,
+      "name": "MIC",
+      "rows": 1699,
+      "features": 111,
+      "classes": 8
+    },
+    {
+      "task_id": 363712,
+      "dataset_id": 46979,
+      "name": "jm1",
+      "rows": 10885,
+      "features": 21,
+      "classes": 2
+    }
+  ]
+}

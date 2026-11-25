@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-24",
+  "timezone": "Asia/Shanghai",
+  "workspace_root": "C:/Users/lixue/Documents/ChatGPT/nanotabpfn",
+  "new_documents": 20,
+  "new_local_references_checked": 289,
+  "new_internal_anchors_checked": 36,
+  "missing_new_targets": [],
+  "missing_new_anchors": [],
+  "web_references_not_revalidated": 10,
+  "source_documents_checked": 40,
+  "source_local_references_checked": 734,
+  "missing_source_targets": [],
+  "protected_source_file_count": 167,
+  "changed_protected_source_files": [],
+  "data_archive_check": {
+    "path": "runs/memit-inputs-20261123/six-task-inputs.tar.gz",
+    "bytes": 5502437,
+    "sha256": "89e41e32b04157d7986132113704cf0396f3b639256735ea4085c9674fcdd0c6",
+    "archive_hash_matches": true,
+    "member_count": 262,
+    "member_hashes_match_recorded_manifest": true
+  },
+  "ignore_rule_checks": [
+    {
+      "path": "runs/example/config.json",
+      "expected_ignored": false,
+      "actual_ignored": false,
+      "passed": true
+    },
+    {
+      "path": "runs/example/summary.json",
+      "expected_ignored": false,
+      "actual_ignored": false,
+      "passed": true
+    },
+    {
+      "path": "runs/example/metrics.csv",
+      "expected_ignored": false,
+      "actual_ignored": false,
+      "passed": true
+    },
+    {
+      "path": "runs/example/model.pth",
+      "expected_ignored": true,
+      "actual_ignored": true,
+      "passed": true
+    },
+    {
+      "path": "runs/example/predictions/output.csv",
+      "expected_ignored": true,
+      "actual_ignored": true,
+      "passed": true
+    },
+    {
+      "path": "DataSet/example/raw/source.csv",
+      "expected_ignored": true,
+      "actual_ignored": true,
+      "passed": true
+    },
+    {
+      "path": "reference/source-check.json",
+      "expected_ignored": false,
+      "actual_ignored": false,
+      "passed": true
+    },
+    {
+      "path": "runs/example/events.jsonl",
+      "expected_ignored": true,
+      "actual_ignored": true,
+      "passed": true
+    }
+  ],
+  "active_document_historical_setting_matches": [],
+  "source_directories_without_catalog_entry": [],
+  "markdown_trailing_whitespace": [],
+  "remote_connections_performed": false,
+  "model_runs_performed": false,
+  "all_automated_checks_passed": true,
+  "documents_unreachable_from_readme": [],
+  "manual_review": {
+    "main_model_and_starting_state": "nanoTabPFN; formal pretraining and adaptation have not started.",
+    "dataset_adoption": "All existing data remains reference material; user will select the formal scope.",
+    "memit_adoption": "Specific method remains open; historical protection implementation is reference material.",
+    "entrypoint_sequence": "AGENTS.md -> handoff.md -> relevant workflow stage -> topic sources.",
+    "history_separation": "Historical model settings and evidence appear in resource/literature/environment records, not as current experiment defaults."
+  },
+  "validation_methods": {
+    "markdown": "markdown-it-py CommonMark parser; standard-library path/URL and HTML parsers; internal explicit anchors checked.",
+    "source_preservation": "SHA-256 comparison of the 167 files recorded before editing.",
+    "data_archive": "Python tarfile and hashlib; archive plus all 262 members compared with the original manifest.",
+    "git_ignore": "git --no-optional-locks check-ignore --no-index with explicit path arguments.",
+    "web_and_remote": "No live verification in this preparation task."
+  },
+  "checked_workspace_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 514,
+      "sha256": "25ae9669593f151d1d7abb807106240910544ea96ac2d7bbf354318492d8d753"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 6013,
+      "sha256": "8e4482de027ae6a796b1069c1d0c69043b707d196391ee2084f375031b5ba44b"
+    },
+    {
+      "path": "brainstorm.md",
+      "bytes": 3232,
+      "sha256": "1b50b885ad87a9b95fe621227fe2c32792c253f8f525e8016401efbc6bbc8c99"
+    },
+    {
+      "path": "checkpoints/README.md",
+      "bytes": 701,
+      "sha256": "0e2bf8a6de86f88f8cebe1d7188413047ebcf6ec0930591398ede06757d2af41"
+    },
+    {
+      "path": "DataSet/README.md",
+      "bytes": 718,
+      "sha256": "506029c17f9864d170086f237bf85e7ad658d17a77de187b6b31d05d26a78973"
+    },
+    {
+      "path": "dataset.md",
+      "bytes": 4236,
+      "sha256": "b381f4d7679bf775cf27dc26d3f35628271edddf0dc75807cc01826b03a20860"
+    },
+    {
+      "path": "docs/execution-agent-requirements.md",
+      "bytes": 2552,
+      "sha256": "ee6c79ea4117c482765437e56f0aaa56f449dba3f9db253e685e3b36abac8be3"
+    },
+    {
+      "path": "docs/experiment-plan.md",
+      "bytes": 4650,
+      "sha256": "2e6836daaefd22a9162ab103fadbc5f2f7c2480f3fcab7dc35e90171b211b709"
+    },
+    {
+      "path": "docs/research-agreement.md",
+      "bytes": 2275,
+      "sha256": "a30c06f571958e1475a18ee0a4db4d8c4ea8d5d52999a70788549df3a855afb0"
+    },
+    {
+      "path": "environment/README.md",
+      "bytes": 2199,
+      "sha256": "bfd8776b37aea090407c8052e329f61cebf626deaf5d54767d715e15676354d4"
+    },
+    {
+      "path": "experiment/evaluation.md",
+      "bytes": 2784,
+      "sha256": "db75bab884596272009212bd3c807ec088b2787d304b95d301a5c900d7de5037"
+    },
+    {
+      "path": "experiment/README.md",
+      "bytes": 658,
+      "sha256": "78b3b9a59d29e374000975b2f73f8832b0cb0416510ee7a9f4f431ef0836f8db"
+    },
+    {
+      "path": "experiment/results.md",
+      "bytes": 1077,
+      "sha256": "f786a0870a91b05d04b311da24c34bf9557bd2f7e4ae3524bcce0d05b66be59e"
+    },
+    {
+      "path": "handoff.md",
+      "bytes": 2651,
+      "sha256": "edd6266913b6417a93f7b9f4a0743b4e42baa8a6b3bd95444337cfd631248dbf"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2150,
+      "sha256": "77ff4f6134bc543186f7aed60483c5d10d7f8171f01694b0462e8394cf142a7f"
+    },
+    {
+      "path": "reference/README.md",
+      "bytes": 25873,
+      "sha256": "e72b35acb172e5a83d7b2a19993c84bbb78189624f43bf44b5c7f3de7e533246"
+    },
+    {
+      "path": "reference/source-check.json",
+      "bytes": 39920,
+      "sha256": "819de29f367298dba78eb9f0fdf424db36dce766a40834369f019752e97b794d"
+    },
+    {
+      "path": "related_work/nanotabpfn-pretraining.md",
+      "bytes": 4211,
+      "sha256": "6f7b65486d680ccf65f82b8601b8d500dd061ad6facb8e8fbeca9173e7b85b3a"
+    },
+    {
+      "path": "related_work/README.md",
+      "bytes": 1565,
+      "sha256": "7fc48da805035395c277a948e107bff1b8c08bf4d0478b64dc4bf415c423e494"
+    },
+    {
+      "path": "runs/README.md",
+      "bytes": 838,
+      "sha256": "289d3387b5dcbad3ae114107a60cde32e4aa6e68c4fba29e279fb95b50f4ed30"
+    },
+    {
+      "path": "workflow.md",
+      "bytes": 5203,
+      "sha256": "80da84eaef68620038e4ac6c1a6f0e7bbbd9a359c4704c9080eea171ea84d505"
+    },
+    {
+      "path": "复现/README.md",
+      "bytes": 1361,
+      "sha256": "fdb42e4ff63392aaa030141703dc51ca1d28cb1617c09f79bd4a95038d73de98"
+    }
+  ]
+}
