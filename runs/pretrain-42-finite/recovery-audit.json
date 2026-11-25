@@ -1,0 +1,89 @@
+{
+  "replayed_updates": 114,
+  "step_start": 34001,
+  "step_end": 34114,
+  "table_hash_loss_gradient_bitwise_equal": true,
+  "repaired_task_update": {
+    "loss": 0.5501847863197327,
+    "gradient_norm": 0.5523900389671326,
+    "gradient_clipped": false,
+    "step": 34115,
+    "data_wait_seconds": 9.221956133842468e-05,
+    "update_seconds": 0.08087209798395634,
+    "table": {
+      "stream": "train",
+      "task_id": 34114,
+      "seeds": [
+        2111848516,
+        1925927755,
+        699160874
+      ],
+      "requested_features": 52,
+      "actual_features": 52,
+      "requested_classes": 2,
+      "actual_classes": 2,
+      "rows": 1024,
+      "context_rows": 859,
+      "branch": "mlp_scm",
+      "is_causal": true,
+      "generation_attempts": 2,
+      "sha256": "4ea6e169d98171ccaec83f7e70959f7561e40535d8df15512198ac0e8abdc3e3",
+      "nonfinite_rejections": 1,
+      "nonfinite_candidates": [
+        {
+          "candidate": 1,
+          "nonfinite_X_values": 22528,
+          "nonfinite_y_values": 0
+        }
+      ],
+      "sampled_parameters": {
+        "mix_probs": [
+          0.7,
+          0.3
+        ],
+        "tree_model": "xgboost",
+        "tree_depth_lambda": 0.5,
+        "tree_n_estimators_lambda": 0.5,
+        "balanced": false,
+        "multiclass_ordered_prob": 0.0,
+        "cat_prob": 0.2,
+        "max_categories": "inf",
+        "scale_by_max_features": false,
+        "permute_features": true,
+        "permute_labels": true,
+        "mix_probas": {
+          "$ref": "$/mix_probs"
+        },
+        "max_depth_lambda": 0.5,
+        "n_estimators_lambda": 0.5,
+        "seq_len": 1024,
+        "train_size": 859,
+        "max_features": 100,
+        "multiclass_type": "rank",
+        "mlp_activations": "nanopretrain.vendor.tabicl_prior.hp_sampling.HpSampler.setup_meta_choice_mixed_sampler.<locals>.sampler.<locals>.sub_sampler",
+        "block_wise_dropout": true,
+        "mlp_dropout_prob": 0.8826713013923967,
+        "is_causal": true,
+        "num_causes": 10,
+        "y_is_effect": false,
+        "in_clique": false,
+        "sort_features": false,
+        "num_layers": 4,
+        "hidden_dim": 35,
+        "init_std": 0.0069833943729962515,
+        "noise_std": 0.002810907915900141,
+        "sampling": "normal",
+        "pre_sample_cause_stats": true,
+        "pre_sample_noise_std": false,
+        "prior_type": "mlp_scm",
+        "num_features": 52,
+        "num_classes": 2,
+        "device": "cpu",
+        "sampled_is_causal": true
+      },
+      "generation_seconds": 1.0916638243943453
+    },
+    "gpu_peak_bytes": 7455450112
+  },
+  "source_checkpoint_sha256": "f9bc63bec2ce2b0e2556fe7e057ce7ef0cf0b5f9dd4f4dcdb00ff09eab1325b0"
+}

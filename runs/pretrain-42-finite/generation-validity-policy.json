@@ -1,0 +1,6 @@
+{
+  "check_order": "upstream class coverage and shuffling, then finite X/y",
+  "invalid_candidate_action": "regenerate under the same sampled parameters",
+  "max_nonfinite_rejections_per_parameter_draw": 10,
+  "limit_action": "raise an error for diagnosis; no parameter resampling"
+}

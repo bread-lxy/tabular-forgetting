@@ -8,4 +8,6 @@ nanoTabPFN 官方来源为 [automl/nanoTabPFN](https://github.com/automl/nanoTab
 
 [prior.py](../src/nanopretrain/prior.py)调用官方采样、生成、转换与有效性检查，处理参数名称映射、种子、记录和并行顺序。测试核对 MLP 与 Tree 两个分支在相同随机状态下与官方生成路径结果一致。
 
+2026-11-25，适配层按用户确认增加有限值检查：官方类别检查之后，含 NaN/Inf 的候选返回原有生成循环，保留已抽取参数并记录重新生成信息。故障来自官方 MLP 指数激活使用 FP32 计算时发生数值溢出；官方激活函数源码保持原内容。修复提交为 `a5a7277323587bbdc769a54b37136563739f3ab3`，实际恢复与数值验证见[实验记录](../experiment/results.md)。
+
 实际结果见[实验记录](../experiment/results.md)，权重位置见[权重目录](../checkpoints/README.md)。当前任务以 [handoff.md](../handoff.md)为准。
