@@ -1,0 +1,112 @@
+[
+  {
+    "module": "layers.3.0.2",
+    "class": "ExpActivation",
+    "input": {
+      "shape": [
+        1024,
+        105
+      ],
+      "nonfinite": 0,
+      "finite_min": -83.14313507080078,
+      "finite_max": 97.46379089355469
+    },
+    "output": {
+      "shape": [
+        1024,
+        105
+      ],
+      "nonfinite": 12,
+      "finite_min": 7.787449184049809e-37,
+      "finite_max": 2.6990739506902967e+38
+    }
+  },
+  {
+    "module": "layers.3.0",
+    "class": "Sequential",
+    "input": {
+      "shape": [
+        1024,
+        105
+      ],
+      "nonfinite": 0,
+      "finite_min": -0.26593390107154846,
+      "finite_max": 0.2531610429286957
+    },
+    "output": {
+      "shape": [
+        1024,
+        105
+      ],
+      "nonfinite": 12,
+      "finite_min": 7.787449184049809e-37,
+      "finite_max": 2.6990739506902967e+38
+    }
+  },
+  {
+    "module": "layers.3.1",
+    "class": "Linear",
+    "input": {
+      "shape": [
+        1024,
+        105
+      ],
+      "nonfinite": 12,
+      "finite_min": 7.787449184049809e-37,
+      "finite_max": 2.6990739506902967e+38
+    },
+    "output": {
+      "shape": [
+        1024,
+        105
+      ],
+      "nonfinite": 1260,
+      "finite_min": -4.695413317462168e+36,
+      "finite_max": 4.1225474332371286e+36
+    }
+  },
+  {
+    "module": "layers.3.2",
+    "class": "GaussianNoise",
+    "input": {
+      "shape": [
+        1024,
+        105
+      ],
+      "nonfinite": 1260,
+      "finite_min": -4.695413317462168e+36,
+      "finite_max": 4.1225474332371286e+36
+    },
+    "output": {
+      "shape": [
+        1024,
+        105
+      ],
+      "nonfinite": 1260,
+      "finite_min": -4.695413317462168e+36,
+      "finite_max": 4.1225474332371286e+36
+    }
+  },
+  {
+    "module": "layers.3",
+    "class": "Sequential",
+    "input": {
+      "shape": [
+        1024,
+        105
+      ],
+      "nonfinite": 0,
+      "finite_min": -0.26593390107154846,
+      "finite_max": 0.2531610429286957
+    },
+    "output": {
+      "shape": [
+        1024,
+        105
+      ],
+      "nonfinite": 1260,
+      "finite_min": -4.695413317462168e+36,
+      "finite_max": 4.1225474332371286e+36
+    }
+  }
+]

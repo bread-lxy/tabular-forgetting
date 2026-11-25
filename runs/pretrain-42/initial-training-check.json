@@ -1,0 +1,26 @@
+{
+  "updates": 3000,
+  "branches": {
+    "mlp_scm": 2064,
+    "tree_scm": 936
+  },
+  "requested_binary_fraction": 0.5666666666666667,
+  "regenerations": 123,
+  "loss_blocks": [
+    {
+      "end": 1000,
+      "mean_loss": 1.2299532939344644,
+      "clipping_fraction": 0.861
+    },
+    {
+      "end": 2000,
+      "mean_loss": 0.9856903527937829,
+      "clipping_fraction": 0.692
+    },
+    {
+      "end": 3000,
+      "mean_loss": 1.0025495310015977,
+      "clipping_fraction": 0.674
+    }
+  ]
+}

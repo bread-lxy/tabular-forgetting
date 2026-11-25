@@ -1,0 +1,9 @@
+{
+  "step": 34114,
+  "traceback": "concurrent.futures.process._RemoteTraceback: \n\"\"\"\nTraceback (most recent call last):\n  File \"/root/miniconda3/lib/python3.12/concurrent/futures/process.py\", line 263, in _process_worker\n    r = call_item.fn(*call_item.args, **call_item.kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/autodl-tmp/nanotabpfn-pretraining-20261125/src/nanopretrain/prior.py\", line 79, in generate_table\n    raise ValueError(f\"Invalid generated values or label encoding: {stream}/{task_id}\")\nValueError: Invalid generated values or label encoding: train/34114\n\"\"\"\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/root/autodl-tmp/nanotabpfn-pretraining-20261125/src/nanopretrain/training.py\", line 229, in run_training\n    table = next(tables)\n            ^^^^^^^^^^^^\n  File \"/root/autodl-tmp/nanotabpfn-pretraining-20261125/src/nanopretrain/prior.py\", line 131, in iterator\n    result = pending.popleft().result()\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/miniconda3/lib/python3.12/concurrent/futures/_base.py\", line 449, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/root/miniconda3/lib/python3.12/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\nValueError: Invalid generated values or label encoding: train/34114\n",
+  "last_complete_checkpoint": {
+    "file": "resume/step-000034000.pt",
+    "sha256": "f9bc63bec2ce2b0e2556fe7e057ce7ef0cf0b5f9dd4f4dcdb00ff09eab1325b0",
+    "step": 34000
+  }
+}

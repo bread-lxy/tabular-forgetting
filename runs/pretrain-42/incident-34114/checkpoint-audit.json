@@ -1,0 +1,10 @@
+{
+  "checkpoint_step": 34000,
+  "next_task_id": 34000,
+  "model_finite": true,
+  "optimizer_finite": true,
+  "valid_logged_updates": 34114,
+  "last_used_task_id": 34113,
+  "failed_task_was_not_used": true,
+  "checkpoint_sha256": "f9bc63bec2ce2b0e2556fe7e057ce7ef0cf0b5f9dd4f4dcdb00ff09eab1325b0"
+}

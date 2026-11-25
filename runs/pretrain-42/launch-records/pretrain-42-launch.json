@@ -1,0 +1,22 @@
+{
+  "pid": 27480,
+  "started_at": "2026-11-25T15:29:18.996477+08:00",
+  "command": [
+    "/root/autodl-tmp/nanotabpfn-pretraining-20261125/.venv/bin/python",
+    "-u",
+    "-m",
+    "nanopretrain.cli",
+    "train",
+    "--run-dir",
+    "runs/pretrain-42",
+    "--eval-data",
+    "DataSet/pretraining",
+    "--acceptance",
+    "runs/full-training-preflight/acceptance.json"
+  ],
+  "revision": {
+    "git_commit": "4ef8c369f201314979463e4f688834d4e5f19579",
+    "git_dirty": false,
+    "source_sha256": "62cd9880d6c6f0edab4447d292aa9db8962a5075c61e14c4aae1d8c1bdb70e0f"
+  }
+}

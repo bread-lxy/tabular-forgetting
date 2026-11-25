@@ -51,8 +51,8 @@ GPU 预检比较同样四次更新的连续执行与第二步后恢复，检查�
 新实例验收通过且进入正式训练阶段后执行：
 
 ```bash
-.venv/bin/python -m nanopretrain.cli train --run-dir runs/pretrain-42 --eval-data DataSet/pretraining --acceptance runs/instance-preflight-4/acceptance.json
-.venv/bin/python -m nanopretrain.cli resume --run-dir runs/pretrain-42 --eval-data DataSet/pretraining --acceptance runs/instance-preflight-4/acceptance.json
+.venv/bin/python -m nanopretrain.cli train --run-dir runs/pretrain-42 --eval-data DataSet/pretraining --acceptance runs/full-training-preflight/acceptance.json
+.venv/bin/python -m nanopretrain.cli resume --run-dir runs/pretrain-42 --eval-data DataSet/pretraining --acceptance runs/full-training-preflight/acceptance.json
 .venv/bin/python -m nanopretrain.cli evaluate --run-dir runs/pretrain-42 --eval-data DataSet/pretraining --real-data DataSet/real38 --output runs/pretrain-42/final-evaluation
 ```
 
@@ -62,7 +62,7 @@ GPU 预检比较同样四次更新的连续执行与第二步后恢复，检查�
 
 ```bash
 mkdir -p runs/launch-logs
-nohup .venv/bin/python -u -m nanopretrain.cli train --run-dir runs/pretrain-42 --eval-data DataSet/pretraining --acceptance runs/instance-preflight-4/acceptance.json >runs/launch-logs/pretrain-42.log 2>&1 < /dev/null &
+nohup .venv/bin/python -u -m nanopretrain.cli train --run-dir runs/pretrain-42 --eval-data DataSet/pretraining --acceptance runs/full-training-preflight/acceptance.json >runs/launch-logs/pretrain-42.log 2>&1 < /dev/null &
 ```
 
 恢复时将 `train` 改为 `resume`，并将日志重定向改为 `>>`，保留既有启动日志。暂停时向训练主进程发送 `SIGTERM`，等待其写完完整恢复状态。主进程和每个生成进程均限制为一个 CPU 计算线程。
@@ -72,6 +72,13 @@ nohup .venv/bin/python -u -m nanopretrain.cli train --run-dir runs/pretrain-42 -
 最终评价入口要求 W0 已经确定，保存合成测试结果及真实任务逐折预测、预处理参数、指标与汇总；中断后会校验并复用已经完成的折。
 
 ## 本地检查与部署材料
+
+2026-11-25 数值有效性修复后的接续验收为 `runs/finite-fix-preflight/acceptance.json`。原运行 `runs/pretrain-42` 因任务 34114 含 NaN 而退出，保留原目录。用户批准从经核验的第 34,000 步恢复，使用以下入口创建独立接续目录，再执行 `resume`；迁移会核对配置、依赖、源文件差异及模型、优化器和随机数状态。
+
+```bash
+.venv/bin/python scripts/continue_after_finite_fix.py --source-run runs/pretrain-42 --run-dir runs/pretrain-42-finite --acceptance runs/finite-fix-preflight/acceptance.json
+.venv/bin/python -u -m nanopretrain.cli resume --run-dir runs/pretrain-42-finite --eval-data DataSet/pretraining --acceptance runs/finite-fix-preflight/acceptance.json
+```
 
 2026-11-25 新实例已连接：`root@connect.westb.seetacloud.com:49115`（本机别名 `nano1`），项目目录 `/root/autodl-tmp/nanotabpfn-pretraining-20261125`。实查 RTX 4090 24GB、驱动 595.71.05、Ubuntu 22.04.5，容器配额 25 个 CPU、90GiB 内存，数据盘约 50GB 可用。资源原始记录见 [实例检查](instance-probe-20261125.txt)。系统自带 TensorBoard 和 Jupyter 服务保持运行；本次环境独立安装在项目目录。
 

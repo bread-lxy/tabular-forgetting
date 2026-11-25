@@ -1,0 +1,24 @@
+{
+  "class_check_rng_preserved": true,
+  "normal_retry_tables_unchanged": [
+    34,
+    46,
+    142,
+    174,
+    299,
+    312,
+    318,
+    362,
+    405,
+    410
+  ],
+  "failed_task": {
+    "task_id": 34114,
+    "attempts": 2,
+    "nonfinite_rejections": 1,
+    "finite_X": true,
+    "sha256": "4ea6e169d98171ccaec83f7e70959f7561e40535d8df15512198ac0e8abdc3e3"
+  },
+  "order": "original class checks and shuffling, then finite-value check",
+  "proposal_only": true
+}

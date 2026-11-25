@@ -46,12 +46,17 @@ def data_identity(cfg):
 
 
 class RecordedPrior(SCMPrior):
+    # Repeated numerical failure is an error, not a reason to change sampled hyperparameters.
+    max_nonfinite_rejections = 10
+
     def generate_dataset(self, params):
         params = dict(params)
         sampled_causal = params["is_causal"]
         if params["prior_type"] == "tree_scm":
             params["is_causal"] = False  # Explicitly matches upstream TreeSCM.
         self.attempts = 0
+        self.nonfinite_rejections = 0
+        self.nonfinite_candidates = []
         self.sampled_parameters = jsonable(params)
         self.sampled_parameters["sampled_is_causal"] = bool(sampled_causal)
         return super().generate_dataset(params)
@@ -59,6 +64,25 @@ class RecordedPrior(SCMPrior):
     def delete_unique_features(self, X, d):
         self.attempts += 1
         return super().delete_unique_features(X, d)
+
+
+    def sanity_check(self, X, y, train_size, **kwargs):
+        # Preserve upstream label checks and their random permutations first.
+        # Thus every previously successful finite table retains its exact RNG path.
+        if not super().sanity_check(X, y, train_size, **kwargs):
+            return False
+        invalid_X, invalid_y = ~torch.isfinite(X), ~torch.isfinite(y)
+        if invalid_X.any() or invalid_y.any():
+            self.nonfinite_rejections += 1
+            self.nonfinite_candidates.append({"candidate": self.attempts,
+                                              "nonfinite_X_values": int(invalid_X.sum()),
+                                              "nonfinite_y_values": int(invalid_y.sum())})
+            if self.nonfinite_rejections >= self.max_nonfinite_rejections:
+                raise FloatingPointError(
+                    f"{self.nonfinite_rejections} non-finite candidates under one parameter draw; "
+                    f"parameters={self.sampled_parameters}")
+            return False  # Upstream loop regenerates with the same sampled params.
+        return True
 
 
 def generate_table(cfg, stream, task_id):
@@ -87,8 +111,12 @@ def generate_table(cfg, stream, task_id):
                     "rows": int(lengths[0]), "context_rows": c,
                     "branch": p["prior_type"], "is_causal": p["is_causal"],
                     "generation_attempts": prior.attempts, "sha256": checksum,
+                    "nonfinite_rejections": prior.nonfinite_rejections,
+                    "nonfinite_candidates": prior.nonfinite_candidates,
                     "sampled_parameters": p, "generation_seconds": time.perf_counter() - started}
         return {"X": X, "y": y, "context_rows": c, "metadata": metadata}
+    except FloatingPointError as error:
+        raise FloatingPointError(f"Generation failed for {stream}/{task_id}, seeds={seeds}: {error}") from error
     finally:
         random.setstate(saved[0])
         np.random.set_state(saved[1])

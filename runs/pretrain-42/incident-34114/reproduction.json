@@ -1,0 +1,74 @@
+{
+  "task_id": 34114,
+  "seeds": [
+    2111848516,
+    1925927755,
+    699160874
+  ],
+  "X_shape": [
+    1024,
+    52
+  ],
+  "finite_X": false,
+  "nonfinite_X_count": 22528,
+  "finite_y": true,
+  "raw_unique_y": [
+    0.0,
+    1.0
+  ],
+  "classes": [
+    0,
+    1
+  ],
+  "counts": [
+    187,
+    837
+  ],
+  "context_rows": 859,
+  "attempts": 1,
+  "sampled_parameters": {
+    "mix_probs": [
+      0.7,
+      0.3
+    ],
+    "tree_model": "xgboost",
+    "tree_depth_lambda": 0.5,
+    "tree_n_estimators_lambda": 0.5,
+    "balanced": false,
+    "multiclass_ordered_prob": 0.0,
+    "cat_prob": 0.2,
+    "max_categories": "inf",
+    "scale_by_max_features": false,
+    "permute_features": true,
+    "permute_labels": true,
+    "mix_probas": {
+      "$ref": "$/mix_probs"
+    },
+    "max_depth_lambda": 0.5,
+    "n_estimators_lambda": 0.5,
+    "seq_len": 1024,
+    "train_size": 859,
+    "max_features": 100,
+    "multiclass_type": "rank",
+    "mlp_activations": "nanopretrain.vendor.tabicl_prior.hp_sampling.HpSampler.setup_meta_choice_mixed_sampler.<locals>.sampler.<locals>.sub_sampler",
+    "block_wise_dropout": true,
+    "mlp_dropout_prob": 0.8826713013923967,
+    "is_causal": true,
+    "num_causes": 10,
+    "y_is_effect": false,
+    "in_clique": false,
+    "sort_features": false,
+    "num_layers": 4,
+    "hidden_dim": 35,
+    "init_std": 0.0069833943729962515,
+    "noise_std": 0.002810907915900141,
+    "sampling": "normal",
+    "pre_sample_cause_stats": true,
+    "pre_sample_noise_std": false,
+    "prior_type": "mlp_scm",
+    "num_features": 52,
+    "num_classes": 2,
+    "device": "cpu",
+    "sampled_is_causal": true
+  }
+}

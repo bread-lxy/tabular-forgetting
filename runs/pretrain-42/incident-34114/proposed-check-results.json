@@ -1,0 +1,61 @@
+{
+  "normal_tables_unchanged": [
+    {
+      "task_id": 0,
+      "sha256": "088673d9109491219df5418e926b6329cbd546d77d1da71a696f387b37a04d8f"
+    },
+    {
+      "task_id": 1,
+      "sha256": "8c3ff43830a1d0f6839a0ff15ab4758755763c6bda6212b331c050019f4ff81c"
+    },
+    {
+      "task_id": 2,
+      "sha256": "1924410680608244488cd44899a62a565e009199e75717766683b37cbb94a4c7"
+    },
+    {
+      "task_id": 15,
+      "sha256": "f7e833aa7ac362497a62492feed3549b782785912d4831cafdb6b8a0fdcd9d27"
+    },
+    {
+      "task_id": 42,
+      "sha256": "705a28027d10246891c12b2fdfe57be990d4f8b32f99a8a03a128e4fcfee92c3"
+    },
+    {
+      "task_id": 99,
+      "sha256": "528e25410d248401f287d19ad8874a92fe588c47af75e997f41f6e79c9f11f10"
+    },
+    {
+      "task_id": 1000,
+      "sha256": "c36b44fea509f4793ec8a2126378afb93b9e73f3700046b9346f6d95cdeb3d35"
+    },
+    {
+      "task_id": 34000,
+      "sha256": "d2bc59a664ccf2255b2d7fb7b3035eadc1118b4fa1e19e86fee6f34e8e4d1088"
+    },
+    {
+      "task_id": 34100,
+      "sha256": "7a8dd26feacbf03138077a03dbe571af924ff35af0ab8ca83184bc01cffc9af3"
+    },
+    {
+      "task_id": 34113,
+      "sha256": "25529223595edbdc4b2ad2e4528e9fa9e914ea8bf5f12a739dff68ebf96b05af"
+    }
+  ],
+  "failed_task": {
+    "task_id": 34114,
+    "attempts": 2,
+    "nonfinite_rejections": 1,
+    "finite_X": true,
+    "classes": [
+      0,
+      1
+    ],
+    "shape": [
+      1024,
+      52
+    ],
+    "context_rows": 859,
+    "sha256": "4ea6e169d98171ccaec83f7e70959f7561e40535d8df15512198ac0e8abdc3e3"
+  },
+  "proposal_only": true
+}
