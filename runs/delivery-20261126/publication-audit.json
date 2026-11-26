@@ -1,0 +1,12 @@
+{
+  "release_url": "https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126",
+  "tag": "nanotabpfn-w0-20261126",
+  "target_commit": "e847c81e231f10a4037e6dfab99c877f6e8d14e7",
+  "tag_ref": "refs/tags/nanotabpfn-w0-20261126",
+  "tag_commit_verified": true,
+  "published_at": "2026-11-26T01:50:39Z",
+  "assets": 10,
+  "all_remote_sizes_match": true,
+  "all_remote_sha256_match": true,
+  "total_bytes": 1984683693
+}

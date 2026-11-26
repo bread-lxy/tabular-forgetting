@@ -6,7 +6,7 @@
 
 ## GitHub 仓库
 
-项目仓库为个人账号下的私有仓库 [bread-lxy/tabular-forgetting](https://github.com/bread-lxy/tabular-forgetting)，用于管理代码、配置和实验记录。[Releases](https://github.com/bread-lxy/tabular-forgetting/releases) 用于后续共享权重、固定数据包和训练结果。仓库设置与提交安排见[研究约定](docs/research-agreement.md)，实际同步状态见[当前进度](handoff.md)，资产发布方式见[工作流程](workflow.md#artifact-sharing)。
+项目仓库为个人账号下的私有仓库 [bread-lxy/tabular-forgetting](https://github.com/bread-lxy/tabular-forgetting)，用于管理代码、配置和实验记录。[正式 W0 Release](https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126) 保存权重、固定数据、完整训练与评价产物；[权重登记](checkpoints/README.md)和[附件清单](runs/delivery-20261126/manifest.json)提供身份与文件哈希。仓库设置与提交安排见[研究约定](docs/research-agreement.md)，实际同步状态见[当前进度](handoff.md)，资产发布方式见[工作流程](workflow.md#artifact-sharing)。
 
 ## 文档导航
 

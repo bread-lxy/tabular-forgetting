@@ -4,9 +4,11 @@
 
 ## 当前任务与状态
 
-用户已确认完整配置，并授权连续完成正式预训练、独立评价、曲线展示、归档及阶段 Git 提交。预训练于 2026-11-26 05:37 完成 500,000 次更新，W0 已导出并核验。独立合成测试及 38 项真实任务的 594 折评价均已完成；最终评价于 09:26:20 结束。最终归档与交付尚未完成。微调和 MEMIT 不在本次任务范围。
+用户已确认完整配置，并授权连续完成正式预训练、独立评价、曲线展示、归档及阶段 Git 提交。本次执行工作已完成，等待主控与用户审阅接受。预训练于 2026-11-26 05:37 完成 500,000 次更新，W0 已导出并核验；独立合成测试及 38 项真实任务的 594 折评价于 09:26:20 完成。全部产物已归档并发布。微调和 MEMIT 不在本次任务范围。
 
 本次运行目录为 `runs/pretrain-42-finite`。50 万步完整恢复状态、W0、全部训练日志、验证记录、2,000 张停止确认表及全部评价产物已取回本地，备份 SHA-256 核验通过。评价输出为该目录下的 `final-evaluation`。训练和评价进程均已结束；接续检查实际产物与发布状态。
+
+私有 [Release：nanotabpfn-w0-20261126](https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126) 已于 09:50:39 发布。共 10 份附件，1,984,683,693 字节；服务器返回的大小和 SHA-256 全部与本地一致。附件位于本地 `runs/delivery-20261126/`，具体内容见[清单](runs/delivery-20261126/manifest.json)、[归档核验](runs/delivery-20261126/packaging-audit.json)和[发布核验](runs/delivery-20261126/publication-audit.json)。Release 标签指向附件清单提交 `e847c81e231f10a4037e6dfab99c877f6e8d14e7`，发布核验记录由后续提交保存。
 
 ## 已完成成果
 
@@ -39,7 +41,7 @@ W0 为固定 1,000 张验证表上十输出交叉熵最低的第 500,000 步，�
 
 在远端项目根目录执行 `.venv/bin/python runs/pretrain-42-finite/operations/monitor_evaluation.py`，读取评价进程、已完成折数、GPU 与日志，并保存到 `evaluation-monitor.jsonl`。启动记录为 `final-evaluation-launch.json`，输出日志为 `runs/launch-logs/pretrain-42-finite-evaluation.log`。发生中断时先检查实际原因；评价入口会校验并复用同一输出目录下已完成的折。
 
-剩余工作：在对话展示完整结果图；将权重、固定数据、完整日志和结果整理为私有 GitHub Release 附件；更新发布记录并提交推送。交付后由主控与用户审阅，不启动后续研究阶段。
+本阶段没有未完成的执行事项。主控与用户审阅配置依据、W0 身份、停止判定、完整评价和附件后，决定是否接受本次共同起点；后续研究由用户另行安排。执行完成与用户接受分别记录。
 
 ## 证据与资料入口
 
@@ -54,4 +56,4 @@ W0 为固定 1,000 张验证表上十输出交叉熵最低的第 500,000 步，�
 
 正式运行保存源码提交 `a5a7277323587bbdc769a54b37136563739f3ab3`，源码身份 `ab1901fc194f0aaa975915108da91a900d5835c4433f53cdb324de5073d904a9`，配置身份 `d3d7d7a3d1e301b2b553f6b5f0edc2370f605969a11e8c00e80a0fc72db51855`。结果与操作脚本不改变训练源码身份。
 
-仓库为私有 [bread-lxy/tabular-forgetting](https://github.com/bread-lxy/tabular-forgetting)，分支 `codex/pretrain-42`。用户已授权各可交付阶段完成后提交并推送。大文件使用 Release 附件；Git 保存源码、配置、清单、核验结果和可读记录。当前尚未完成最终交付或用户接受。
+仓库为私有 [bread-lxy/tabular-forgetting](https://github.com/bread-lxy/tabular-forgetting)，分支 `codex/pretrain-42`。用户已授权各可交付阶段完成后提交并推送。预训练完成提交为 `e88bd1e`，独立评价完成提交为 `588adaa`，附件清单提交为 `e847c81`。大文件使用已发布的 Release 附件；Git 保存源码、配置、清单、核验结果和可读记录。当前为执行完成、等待用户接受。

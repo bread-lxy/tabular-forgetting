@@ -16,6 +16,8 @@ W0 表示按确认规则选定的微调起点；各实验使用同一份权重�
 
 远端完整路径为 `/root/autodl-tmp/nanotabpfn-pretraining-20261125/runs/pretrain-42-finite/`。最终权重、完整恢复状态、逐表日志和停止判定已通过[完成核验](../runs/pretrain-42-finite/completion-audit.json)。恢复状态使用 ScheduleFree 的训练表示，W0 使用评价表示；推理入口 [load_inference](../src/nanopretrain/training.py)会检查权重状态。
 
+权重及完整训练包已发布到私有 [Release](https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126)。本地附件位于 `runs/delivery-20261126/`，服务器返回的 10 份附件 SHA-256 与大小均已核对，见[发布核验](../runs/delivery-20261126/publication-audit.json)。训练包保存 51 份阶段权重和第 499,000、500,000 步两份完整恢复状态。
+
 每份权重记录模型结构、官方与本地代码版本、训练配置、步数、选择规则、保存时的权重状态及 SHA-256 内容校验值。推理权重与包含优化器、随机数和数据读取状态的训练恢复文件分别说明用途。
 
 大型权重通过实际路径管理，说明和校验记录保存在 Git，训练情况进入[实验结果](../experiment/results.md)。
