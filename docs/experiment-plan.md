@@ -1,6 +1,6 @@
 # 表格基础模型的遗忘与保护研究安排
 
-更新日期：2026-11-24。研究目标和已确认条件见[研究约定](research-agreement.md)，当前任务见 [handoff.md](../handoff.md)。具体步骤与配置由用户确定。
+更新日期：2026-11-26。研究目标和已确认条件见[研究约定](research-agreement.md)，当前任务见 [handoff.md](../handoff.md)。具体步骤与配置由用户确定。
 
 ## 研究目标
 
@@ -12,7 +12,7 @@ nanoTabPFN 承担预训练、微调、MEMIT 适配和原理研究。后续使用
 
 nanoTabPFN 的预训练包括配置核实、与用户讨论确定采用条件和实际训练。本次执行范围与进度见 [handoff.md](../handoff.md)。
 
-六层多分类 nanoTabPFN 和 TabICL v1 的 mix_scm 为优先候选。结合[已有调研](../related_work/nanotabpfn-pretraining.md)、官方论文、代码及实际资源，核实模型规模、类别范围、生成器参数、表格尺寸、上下文、批量、优化器、学习率、训练预算、结束条件及权重保存方式。已有配置中的事实、建议和未确定内容分别说明。
+用户已确认六层十输出 nanoTabPFN 和 TabICL v1 的 mix_scm，完整条件见[执行配置](../configs/pretrain.yaml)与[研究约定](research-agreement.md)。配置依据预测任务、数据角色、验证选择及资源实测确定，原则和来源见[预训练调研](../related_work/nanotabpfn-pretraining.md)。具体窗口、阈值、批量和比例作为本项目的实验条件记录，不宣称普遍最优。
 
 配置确认后，按确定的设置进行预训练，监控训练进度与资源，保存生成器完整配置、代码版本、训练记录和权重。用于后续微调的预训练权重记为 W0。实际记录进入[实验结果](../experiment/results.md)和[权重目录](../checkpoints/README.md)。
 

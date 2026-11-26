@@ -1,0 +1,49 @@
+{
+  "W0_sha256": "c7ae1a4e836262cae4e17ca2890ad41463b2542908f4333c9d7ecb4f5c2b2ed0",
+  "synthetic_test_tables": 1000,
+  "tasks": 38,
+  "folds": 594,
+  "query_predictions": 2572316,
+  "task_counts": {
+    "roc_auc": 30,
+    "log_loss": 8
+  },
+  "all_prediction_hashes_verified": true,
+  "all_query_rows_and_features_preserved": true,
+  "context_query_disjoint": true,
+  "probabilities_finite_and_normalized": true,
+  "metrics_recomputed_from_saved_predictions": true,
+  "max_metric_difference": 0.0,
+  "macro_means": {
+    "log_loss": 0.3260952904294353,
+    "roc_auc": 0.8018909476498676
+  },
+  "outside_training_feature_range": [
+    {
+      "task_id": 363616,
+      "name": "APSFailure",
+      "features": 170
+    },
+    {
+      "task_id": 363620,
+      "name": "Bioresponse",
+      "features": 1776
+    },
+    {
+      "task_id": 363677,
+      "name": "hiva_agnostic",
+      "features": 1617
+    },
+    {
+      "task_id": 363683,
+      "name": "kddcup09_appetency",
+      "features": 212
+    },
+    {
+      "task_id": 363711,
+      "name": "MIC",
+      "features": 111
+    }
+  ],
+  "audit_seconds": 3.5764808673411608
+}
