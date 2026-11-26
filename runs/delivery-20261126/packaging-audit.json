@@ -1,0 +1,22 @@
+{
+  "training": {
+    "resume_states": [
+      "runs/pretrain-42-finite/resume/step-000499000.pt",
+      "runs/pretrain-42-finite/resume/step-000500000.pt"
+    ],
+    "snapshots": 51,
+    "stopping_tables": 2000,
+    "W0_hash_verified": true
+  },
+  "original_attempt": {
+    "unmodified_34000_checkpoint_verified": true,
+    "failure_record_present": true
+  },
+  "evaluation": {
+    "prediction_files": 594,
+    "fold_records": 594,
+    "audit_present": true
+  },
+  "asset_count": 8,
+  "total_bytes": 1984680514
+}

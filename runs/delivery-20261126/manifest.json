@@ -1,0 +1,59 @@
+{
+  "artifact_revision": "588adaac5525807b7a7a66305f89d95b91f33a8a",
+  "training_revision": {
+    "git_commit": "a5a7277323587bbdc769a54b37136563739f3ab3",
+    "git_dirty": false,
+    "source_sha256": "ab1901fc194f0aaa975915108da91a900d5835c4433f53cdb324de5073d904a9"
+  },
+  "W0_sha256": "c7ae1a4e836262cae4e17ca2890ad41463b2542908f4333c9d7ecb4f5c2b2ed0",
+  "assets": [
+    {
+      "file": "W0.pt",
+      "bytes": 14907415,
+      "sha256": "c7ae1a4e836262cae4e17ca2890ad41463b2542908f4333c9d7ecb4f5c2b2ed0",
+      "role": "selected inference weights"
+    },
+    {
+      "file": "W0.json",
+      "bytes": 3804,
+      "sha256": "34dcc350fd43ee0f31641a350a3d16c89b365de2d35e294f7858d8142c801bd3",
+      "role": "weight identity and runtime"
+    },
+    {
+      "file": "pretraining-run-20261126.tar.gz",
+      "bytes": 1322649154,
+      "sha256": "0777f81e42e19c08d51dd93d89f0150eec8eba9bffd9aade79d2034d1f527e7b",
+      "role": "complete training: code, configuration, logs, snapshots, two latest resume states and stopping data"
+    },
+    {
+      "file": "initial-attempt-20261125.tar.gz",
+      "bytes": 161688321,
+      "sha256": "648e85a0828519f3f6c25f60e4f1ce0bd4b5cac75479ea89fda3f74ba2b8433a",
+      "role": "original run, finite-value incident and recovery evidence"
+    },
+    {
+      "file": "evaluation-results-20261126.tar.gz",
+      "bytes": 49293863,
+      "sha256": "03cf9302bda9c50968cd1f7d85d985535f2f09d7ac05d00f9c2e68a7d8be9ae8",
+      "role": "independent synthetic test and all 594 real folds, predictions, preprocessing and audit"
+    },
+    {
+      "file": "verification-records-20261126.tar.gz",
+      "bytes": 1992181,
+      "sha256": "6e64578c57b3e543586d245484035ab3d9f80ef62548036605250027fe60de28",
+      "role": "environment, offline data and CPU/GPU acceptance records, including failed checks"
+    },
+    {
+      "file": "synthetic-evaluation.tar.gz",
+      "bytes": 351961861,
+      "sha256": "0e9a3d926482da6ce591d4198a5d20508ab95ca73d7461ff253b0d262c2fadcc",
+      "role": "fixed validation and independent test tables"
+    },
+    {
+      "file": "real38-evaluation.tar.gz",
+      "bytes": 82183915,
+      "sha256": "97e378dd1873e6e97d9acd71b371c54d062033d2dbaaf6de4172955ceae3d64e",
+      "role": "38 public datasets, official splits and saved contexts"
+    }
+  ]
+}
