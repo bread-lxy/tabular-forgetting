@@ -1,6 +1,6 @@
 {
-  "step": 310000,
-  "bytes": 587932455,
-  "sha256": "b0d86f1bf24d01cf24a60a0d5b56db1ad0661e4173384dba93c7c4c68238c165",
-  "seconds": 29.63
+  "step": 500000,
+  "bytes": 1282733391,
+  "sha256": "bb5a3e42edf62a1b9678d7b005f735252d5fc2d9c03b9730bb3e9a2da435afc4",
+  "seconds": 52.81
 }

@@ -1,0 +1,29 @@
+{
+  "completed_updates": 500000,
+  "W0_step": 500000,
+  "W0_sha256": "c7ae1a4e836262cae4e17ca2890ad41463b2542908f4333c9d7ecb4f5c2b2ed0",
+  "config_and_source_verified": true,
+  "minimum_fixed_validation_verified": true,
+  "W0_equals_selected_snapshot": true,
+  "W0_and_resume_optimizer_finite": true,
+  "full_log_sequence_verified": true,
+  "stopping_recomputed": {
+    "eligible": true,
+    "start_step": 400000,
+    "end_step": 500000,
+    "historical_best_relative_improvement": 0.004738666279790328,
+    "paired": {
+      "tables": 3000,
+      "start_mean": 0.7782165256536003,
+      "mean_improvement": 0.00344020042616224,
+      "standard_error": 0.00019344959071737868,
+      "relative_mean_improvement": 0.004420621141748334,
+      "relative_upper_improvement": 0.0049177824955371294
+    },
+    "condition1": true,
+    "condition2": true,
+    "stop": true,
+    "needs_confirmation": false
+  },
+  "resume_sha256": "76dd9a043e75233ac6be156e11b966bc874614bfa584854207295a22522b7fdd"
+}

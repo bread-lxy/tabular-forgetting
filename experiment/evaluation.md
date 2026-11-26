@@ -1,6 +1,6 @@
 # 遗忘评价条件
 
-更新日期：2026-11-25。预训练与 W0 评价条件已确认，详见[研究约定](../docs/research-agreement.md)及[执行配置](../configs/pretrain.yaml)。后续微调设置随相应任务讨论。
+更新日期：2026-11-26。预训练与 W0 评价条件已确认，详见[研究约定](../docs/research-agreement.md)及[执行配置](../configs/pretrain.yaml)。正式 W0 已按下述规则选定，实际核验和结果见[实验记录](results.md)。后续微调设置随相应任务讨论。
 
 ## 评价对象
 

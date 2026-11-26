@@ -32,6 +32,7 @@ scratch/
 /DataSet/*/raw/
 /DataSet/*/prepared/
 /runs/**/predictions/
+/runs/**/final-evaluation/real38/
 /runs/**/logs/
 *.log
 *.jsonl

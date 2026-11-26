@@ -1,0 +1,18 @@
+{
+  "eligible": true,
+  "start_step": 400000,
+  "end_step": 500000,
+  "historical_best_relative_improvement": 0.004738666279790328,
+  "paired": {
+    "tables": 3000,
+    "start_mean": 0.7782165256536003,
+    "mean_improvement": 0.00344020042616224,
+    "standard_error": 0.00019344959071737868,
+    "relative_mean_improvement": 0.004420621141748334,
+    "relative_upper_improvement": 0.0049177824955371294
+  },
+  "condition1": true,
+  "condition2": true,
+  "stop": true,
+  "needs_confirmation": false
+}

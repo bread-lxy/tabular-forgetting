@@ -4,65 +4,52 @@
 
 ## 当前任务与状态
 
-用户已在四组弹窗中再次确认完整预训练配置，并授权连续完成正式预训练、独立评价、曲线展示和归档。正式训练正在本次新实例的 `runs/pretrain-42-finite` 运行，进程号 37854。最近已核实并取回本地的完整状态为第 310,000 步，固定验证最低交叉熵 0.792824，最佳检查点为第 310,000 步。尚未满足已确认停止条件，最终 W0 和独立评价未完成。微调和 MEMIT 不在本次任务范围。
+用户已确认完整配置，并授权连续完成正式预训练、独立评价、曲线展示、归档及阶段 Git 提交。预训练于 2026-11-26 05:37 完成 500,000 次更新，W0 已导出并核验。独立合成测试已完成；38 项真实任务的 594 折评价正在执行，进程号 **71469**，08:55:13 启动。最终归档与交付尚未完成。微调和 MEMIT 不在本次任务范围。
 
-用户已同意：确认异常表没有参与更新、34,000 步模型和优化器正常后，增加有限值检查，保留已抽取参数并重新生成含 NaN/Inf 的候选表，从 34,000 步恢复。两项条件均已核实。修复后的 [GPU 验收](runs/finite-fix-preflight/acceptance.json)已通过，22 项测试通过，连续四次更新与中断恢复的模型和优化器逐位相同。新代码身份为 `ab1901fc194f0aaa975915108da91a900d5835c4433f53cdb324de5073d904a9`。已于 16:59:27（Asia/Shanghai）在 `runs/pretrain-42-finite` 恢复，进程号 37854，原故障目录保留。模型、优化器、随机数及训练进度迁移前后逐位相同。连续 10 个非有限候选触发错误并排查，不重新抽取参数。继续监控至已确认停止条件成立，再执行最终评价。
+本次运行目录为 `runs/pretrain-42-finite`。50 万步完整恢复状态、W0、全部训练日志、验证记录和 2,000 张停止确认表已取回本地，备份 SHA-256 核验通过。最新训练曲线已生成。评价输出为该目录下的 `final-evaluation`。接续先检查评价进程及实际结果，不要重新启动训练或重复启动评价。
 
-恢复后重复执行的第 34,001–34,114 步，表格哈希、损失、梯度与原记录完全相同；任务 `train/34114` 在同组参数下第 2 次生成有效，随后正常完成更新。截至第 310,632 步的接续日志共记录 5 次非有限候选拒绝，全部损失与梯度有限，见 [generation-health.json](runs/pretrain-42-finite/generation-health.json)。
+## 已完成成果
 
-已实现统一配置、固定官方源码、生成器适配、训练、验证停止、断点恢复、最终评价及部署入口。Linux 清单固定 80 个依赖及 SHA-256，新实例已安装。最终通过 18 项测试和完整 GPU 验收，连续四次更新与第二次后恢复的模型和优化器状态逐位相同。固定合成验证和测试各 1,000 张已生成并校验；38 项真实任务的全部数据与官方划分已取得，594 折上下文预处理全部通过。所有数据已部署到新实例。
+W0 为固定 1,000 张验证表上十输出交叉熵最低的第 500,000 步，验证交叉熵 **0.7844616763729136**。其 SHA-256 为 `c7ae1a4e836262cae4e17ca2890ad41463b2542908f4333c9d7ecb4f5c2b2ed0`。W0 与所选检查点逐位一致，最终模型及完整恢复优化器状态有限，全部 500,000 次更新日志完整。详见[权重登记](checkpoints/README.md)、[完成核验](runs/pretrain-42-finite/completion-audit.json)。
 
-用户提供的新实例为 root@connect.westb.seetacloud.com:49115，本机别名 nano1，SSH 公钥认证通过。实际为 RTX 4090 24GB、Ubuntu 22.04.5、Python 3.12.3、容器配额 25 个 CPU 和 90GiB 内存，数据盘总量 50GB、准备完成时可用约 34.97GiB。部署目录为 /root/autodl-tmp/nanotabpfn-pretraining-20261125，独立环境为 .venv。未连接历史服务器。
+最终停止窗口为第 400,000–500,000 步：历史最佳相对改善 **0.473867%**；实际端点逐表配对改善加两个标准误后的相对值为 **0.491778%**，两项均小于 0.5%。第 490,000 和 500,000 步各追加 1,000 张停止确认表，最终第二项判定使用固定验证与停止确认合计 3,000 张表。W0 始终只由原固定验证集选择。停止判定已从保存的逐表损失重新计算并核对一致。
 
-新实例采用默认 8 个生成进程、每进程一个 CPU 线程、预取 64 张表。64 张独立预检表耗时 10.49 秒，包含进程启动；单次更新平均 0.08646 秒。1,776 特征、1,000 行上下文、128 行查询的 FP32 检查通过，张量峰值显存 17.331GiB。完整数据、资源结果及历次预检问题见[准备阶段记录](experiment/results.md)。
+独立合成测试为 1,000 张表，十输出交叉熵 **0.7872751110156533**，实际类别范围内交叉熵 **0.7872467351756058**，逐表平均准确率 **0.6703991175293923**。测试在 W0 确定后首次执行，未用于配置调整、停止或权重选择。
 
-## 已确认条件
+训练共使用 500,000 张有效表、255,940,251 条查询行。19,817 张表需要重新生成，候选拒绝共 21,726 次，其中非有限候选为 7 次，均在相同参数下第二次生成有效。全部损失和梯度有限。恢复时重复执行的 114 次更新核对一致，并从统计中排除，见[完整统计](runs/pretrain-42-finite/training-summary.json)。
 
-- 六层十输出官方 nanoTabPFN，嵌入 192、六个注意力头、前馈 768；随机初始化，预训练一次，默认种子 42，后续共用 W0。
-- 固定 TabICL v1 mix_scm，MLP/Tree 比例 70%/30%；表格 1,024 行、请求 2–100 个特征，上下文比例 0.1–0.9。其余参数全部见配置。
-- 前向与有效批量均为 1，不累积梯度；取消批量 8 比较。
-- AdamWScheduleFree 1.4.1、学习率 1e-4、权重衰减 0、预热 1,000 步、梯度范数裁剪 1.0；训练 BF16 混合精度，评价 FP32。
-- 每 10,000 步验证，以 100,000 步窗口检查历史最佳累计改善和实际端点逐表配对误差，阈值 0.5%。W0 为固定验证最佳检查点；取消固定 250,000 步结束。
-- 固定验证与测试各 1,000 张，停止确认使用额外独立表，仅影响停止判定。
-- 真实 38 项采用官方三折与已确认重复次数、最多 1,000 行上下文、全部查询和特征、上下文拟合预处理；二分类 ROC-AUC、多分类 log loss，在 W0 确定后评价。
-- 首批 5–6 项微调任务仍须重新选择，微调及 MEMIT 设置保持待讨论状态。
+首次启动至 W0 导出历时 14 小时 8 分钟，包含验证及异常排查恢复；唯一更新的日志耗时合计 12.58 小时。监控结果在 01:33、03:09 和 08:53 之间存在返回间隔，原因未确定；W0 导出到最终评价启动相隔 3 小时 18 分钟。远端训练按规则完成，完整日志已核对，不能将监控间隔描述为连续人工监控。见[时间记录](runs/pretrain-42-finite/training-final-metadata.json)、[监控间隔](runs/pretrain-42-finite/monitor-gap-20261126.json)。
 
-完整条件见[研究约定](docs/research-agreement.md)、[执行配置](configs/pretrain.yaml)和[评价规则](experiment/evaluation.md)。
+## 已确认条件与修复依据
 
-## 实现与证据入口
+- 官方 nanoTabPFN：6 层、嵌入 192、6 个注意力头、前馈 768、10 个输出，共 3,717,514 个参数；随机初始化，主种子 42，预训练一次，后续共用 W0。
+- 固定 TabICL v1：MLP/Tree 70%/30%，分组大小均为 1，每表 1,024 行，请求 2–100 个特征，上下文比例均匀抽取 0.1–0.9。完整抽样分布及有效性规则见配置。
+- 前向与有效批量均为 1 张表，无梯度累积。AdamWScheduleFree 1.4.1，学习率 1e-4、权重衰减 0、预热 1,000 步、梯度范数裁剪 1.0；BF16 训练，参数、优化器状态、损失和评价为 FP32。
+- 每 10,000 步验证，100,000 步窗口双条件停止，阈值 0.5%，无固定步数或时间上限。固定验证及测试各 1,000 张；恢复状态每 1,000 步保存，远端保留最近两份，每 10,000 步保留评价权重。
+- 真实 38 项使用官方三折；样本数小于 2,500 时重复 10 次，其余 3 次，共 594 折。上下文最多 1,000 行，保留全部查询和特征，预处理仅从上下文拟合。二分类 ROC-AUC、多分类 log loss；先在任务内汇总，再分别宏平均。
+- 首批微调任务、微调设置及 MEMIT 仍待后续讨论；2026-11-23 的 MEMIT 尝试保留为初步探索材料。
+
+原运行 `runs/pretrain-42` 因任务 `train/34114` 的指数激活溢出而退出。异常表未参与更新，第 34,000 步模型及优化器正常。用户批准保留抽样参数，重新生成非有限候选并从该步恢复。修复通过 22 项 GPU 测试，连续运行与中断恢复状态逐位一致；重复执行的 114 步与原记录的表格哈希、损失和梯度一致。连续 10 个非有限候选会终止并排查，不重新抽取参数。证据见[原故障](runs/pretrain-42/incident-34114/)、[有效性规则](runs/pretrain-42-finite/generation-validity-policy.json)、[来源迁移](runs/pretrain-42-finite/lineage.json)、[实际恢复](runs/pretrain-42-finite/recovery-audit.json)。
+
+## 环境与接续操作
+
+新实例为 `root@connect.westb.seetacloud.com:49115`，本机别名 `nano1`；项目根目录为 `/root/autodl-tmp/nanotabpfn-pretraining-20261125`，解释器为 `.venv/bin/python`。实际为 RTX 4090 24GB、驱动 595.71.05、Ubuntu 22.04.5、Python 3.12.3、25 个 CPU 配额和 90GiB 内存。完整依赖、官方源码、合成数据、真实数据及官方划分均已部署并通过离线验收。未连接历史服务器。
+
+在远端项目根目录执行 `.venv/bin/python runs/pretrain-42-finite/operations/monitor_evaluation.py`，读取评价进程、已完成折数、GPU 与日志，并保存到 `evaluation-monitor.jsonl`。启动记录为 `final-evaluation-launch.json`，输出日志为 `runs/launch-logs/pretrain-42-finite-evaluation.log`。发生中断时先检查实际原因；评价入口会校验并复用同一输出目录下已完成的折。
+
+剩余工作：完成 594 折评价及核验；取回完整预测和指标；在对话展示曲线及结果；将权重、固定数据、完整日志和结果整理为私有 GitHub Release 附件；更新记录并提交推送。交付后由主控与用户审阅，不启动后续研究阶段。
+
+## 证据与资料入口
 
 | 内容 | 入口 |
 |---|---|
-| 配置和任务身份 | [预训练配置](configs/pretrain.yaml)、[38 项清单](configs/real38.json) |
-| 部署和操作命令 | [环境说明](environment/README.md) |
-| 官方来源与补丁 | [实现来源](复现/README.md)、[来源清单](src/nanopretrain/vendor/sources.json) |
-| 训练和评价入口 | [CLI](src/nanopretrain/cli.py) |
-| 数据用途与路径 | [数据说明](dataset.md) |
-| 检查证据 | [最终 GPU 验收](runs/preparation-20261125/instance/runs/instance-preflight-4/acceptance.json)、[新实例数据核验](runs/preparation-20261125/instance/runs/instance-setup/data-audit.json)、[准备状态](runs/preparation-20261125/instance/runs/instance-setup/readiness.json) |
-| 研究背景与协作 | [实验方案](docs/experiment-plan.md)、[工作流程](workflow.md) |
+| 配置与完整生成器快照 | [pretrain.yaml](configs/pretrain.yaml)、[generator.json](runs/pretrain-42-finite/generator.json) |
+| 实际结果与曲线 | [实验记录](experiment/results.md)、[训练曲线](runs/pretrain-42-finite/figures/loss_curve.png)、[验证与停止曲线](runs/pretrain-42-finite/figures/validation_progress.png) |
+| 数据与评价规则 | [dataset.md](dataset.md)、[评价规则](experiment/evaluation.md)、[38 项清单](configs/real38.json) |
+| 官方来源与研究依据 | [实现来源](复现/README.md)、[预训练调研](related_work/nanotabpfn-pretraining.md)、[研究约定](docs/research-agreement.md) |
+| 环境与验收 | [环境](environment/README.md)、[修复 GPU 验收](runs/finite-fix-preflight/acceptance.json)、[CLI](src/nanopretrain/cli.py) |
+| 历史资料与协作 | [资源索引](reference/README.md)、[工作流程](workflow.md)、[执行要求](docs/execution-agent-requirements.md) |
 
-## 本轮交付与接续
+正式运行保存源码提交 `a5a7277323587bbdc769a54b37136563739f3ab3`，源码身份 `ab1901fc194f0aaa975915108da91a900d5835c4433f53cdb324de5073d904a9`，配置身份 `d3d7d7a3d1e301b2b553f6b5f0edc2370f605969a11e8c00e80a0fc72db51855`。结果与操作脚本不改变训练源码身份。
 
-准备阶段已完成。最新验收目录为远端 `runs/full-training-preflight`，19 项测试全部通过，GPU 恢复状态逐位一致。配置身份为 `d3d7d7a3d1e301b2b553f6b5f0edc2370f605969a11e8c00e80a0fc72db51855`，代码身份为 `62cd9880d6c6f0edab4447d292aa9db8962a5075c61e14c4aae1d8c1bdb70e0f`。启动时会自动核对代码、配置、依赖、GPU、显存分配设置与验收记录。本地证据位于 [full-training-preflight](runs/launch-preparation-20261125/instance/runs/full-training-preflight/acceptance.json)。
-
-固定数据位于远端 `DataSet/pretraining` 和 `DataSet/real38`，本地同名目录保留副本。部署包与数据包位于 `runs/preparation-20261125/bundles/`，配套清单记录 SHA-256。完整预检证据已取回 `runs/preparation-20261125/instance/`，各次预检权重仍保留在远端原目录。
-
-正式预训练目录为远端 `runs/pretrain-42`，启动使用 `runs/full-training-preflight/acceptance.json`。启动命令与版本记录已取回本地 [launch.json](runs/pretrain-42/launch.json)。远端输出日志为 `runs/launch-logs/pretrain-42.log`，资源监控为同目录 `monitor.jsonl`；完整恢复状态每 1,000 步保存，固定验证每 10,000 步执行。继续监控至双条件停止成立，再评价并归档；不能把用户暂停或资源中断记作训练完成。
-
-在远端项目根目录执行 `.venv/bin/python runs/pretrain-42/operations/monitor.py` 读取并保存当前状态；`operations/backup.py` 归档已完成恢复状态、源码、配置、验证记录和日志至 `runs/launch-logs/pretrain-42-backup.tar.gz`，同名 JSON 提供步数与 SHA-256。取回后先校验哈希，再解压至本地工作区。训练源码、配置、依赖保持启动身份；不要重复启动 `train`，接续前先检查进程 27480 与实际日志。
-
-当前活动运行使用 `.venv/bin/python runs/pretrain-42-finite/operations/monitor.py` 和同目录 `backup.py`。日志为 `runs/launch-logs/pretrain-42-finite.log`，备份为 `runs/launch-logs/pretrain-42-finite-backup.tar.gz`。验收入口必须使用 `runs/finite-fix-preflight/acceptance.json`，恢复只对当前活动目录执行 `resume`。`lineage.json` 记录原第 34,000 步哈希和迁移核验；`recovery-audit.json` 核对恢复后实际更新。
-
-故障详情位于 [incident-34114](runs/pretrain-42/incident-34114/reproduction.json)：MLP 的 `ExpActivation` 输入最大 97.46379，FP32 指数计算首先出现 12 个非有限值，最终表的 22 个特征列含 NaN，标签编码正常。原异常表未用于参数更新。修复先执行原有类别检查及随机置换，再检查有限值，保留此前正常表的随机数路径；同一组抽样参数下第 2 次生成得到有效表。正常表以及曾因类别覆盖重新生成的表均检查哈希一致。三个新增针对性测试通过；源码、重新生成次数及恢复来源随接续运行保存。原运行 `status.json` 保留最后完整检查点的 `running` 状态，实际失败状态以 `failure.json` 和进程退出为准。
-
-部署验收采用可扩展显存分配、确定性 GPU 计算和固定 cuBLAS 工作空间；具体设置见环境说明。停止确认数据追加后发生中断时，恢复仅使用完整断点已经登记的表数。上述实现保证已确认协议在本实例可执行，所有正式研究条件仍见配置和评价规则。
-
-## GitHub 与历史研究状态
-
-项目为个人私有仓库 [bread-lxy/tabular-forgetting](https://github.com/bread-lxy/tabular-forgetting)。准备阶段已提交并推送至 `codex/pretrain-42`，提交 `4ef8c369f201314979463e4f688834d4e5f19579`，正式运行记录同一提交与源码哈希。用户已授权可交付阶段完成后提交并推送。部署包和固定数据包在本地整理，附来源与 SHA-256；正式训练日志和阶段验证已产生，最终 W0 与独立评价尚未完成或发布。
-
-有限值修复、原运行故障证据与 22 项 GPU 验收已提交并推送，提交为 `a5a7277323587bbdc769a54b37136563739f3ab3`；接续运行记录该提交，启动时工作树干净。
-
-阶段验证、停止判定和生成统计持续保存；最近一次阶段记录覆盖第 310,000 步，见[正式实验记录](experiment/results.md#310000-步停止检查)。[逐表汇总脚本](runs/pretrain-42-finite/operations/summarize_training.py)读取日志并核对重复更新，[验证绘图脚本](runs/pretrain-42-finite/operations/plot_validation.py)读取已保存评价结果。两者不改变训练代码身份。
-
-2026-11-23 的 MEMIT 尝试及配套报告仍为初步探索，未计入本工作区正式实验。读取顺序：[AGENTS.md](AGENTS.md) → 本文件 → [执行要求](docs/execution-agent-requirements.md)及对应主题资料。
+仓库为私有 [bread-lxy/tabular-forgetting](https://github.com/bread-lxy/tabular-forgetting)，分支 `codex/pretrain-42`。用户已授权各可交付阶段完成后提交并推送。大文件使用 Release 附件；Git 保存源码、配置、清单、核验结果和可读记录。当前尚未完成最终交付或用户接受。

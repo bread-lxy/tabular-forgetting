@@ -1,0 +1,14 @@
+{
+  "last_regular_monitor": "2026-11-26T01:33:06.887851+08:00",
+  "next_monitor": "2026-11-26T03:09:36.325784+08:00",
+  "completion_observed": "2026-11-26T08:53:29.109852+08:00",
+  "cause": "Not established; monitoring tool responses were separated by long intervals.",
+  "training_completed": "2026-11-26T05:37:31.389378+08:00",
+  "evaluation_started": "2026-11-26T08:55:13.961946+08:00",
+  "completion_to_evaluation_seconds": 11862.572568,
+  "training_pid_unchanged_at_next_monitor": 37854,
+  "training_failure_file_exists": false,
+  "full_log_sequence_verified_through": 500000,
+  "all_logged_losses_and_gradients_finite": true,
+  "stopping_recomputed_and_satisfied": true
+}

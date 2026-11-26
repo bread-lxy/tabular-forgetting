@@ -1,10 +1,10 @@
 {
   "matplotlib": "3.9.2",
   "numpy": "1.26.4",
-  "committed_updates": 310000,
+  "committed_updates": 500000,
   "train_block_size": 1000,
-  "validation_points": 32,
-  "best_step": 310000,
-  "best_ce10": 0.792824066425208,
-  "status": "running"
+  "validation_points": 51,
+  "best_step": 500000,
+  "best_ce10": 0.7844616763729136,
+  "status": "completed"
 }

@@ -1,0 +1,30 @@
+{
+  "time": "2026-11-26T08:55:13.961946+08:00",
+  "pid": 71469,
+  "command": [
+    "/root/autodl-tmp/nanotabpfn-pretraining-20261125/.venv/bin/python",
+    "-u",
+    "-m",
+    "nanopretrain.cli",
+    "evaluate",
+    "--run-dir",
+    "runs/pretrain-42-finite",
+    "--eval-data",
+    "DataSet/pretraining",
+    "--real-data",
+    "DataSet/real38",
+    "--output",
+    "runs/pretrain-42-finite/final-evaluation"
+  ],
+  "cwd": "/root/autodl-tmp/nanotabpfn-pretraining-20261125",
+  "environment": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "PYTORCH_ALLOC_CONF": "expandable_segments:True",
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "W0_sha256": "c7ae1a4e836262cae4e17ca2890ad41463b2542908f4333c9d7ecb4f5c2b2ed0",
+  "log": "runs/launch-logs/pretrain-42-finite-evaluation.log"
+}

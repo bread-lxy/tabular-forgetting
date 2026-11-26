@@ -100,6 +100,8 @@ python scripts/package_preparation.py --output runs/preparation-20261125/bundles
 
 曲线在本机已有 Python 3.12.7、Matplotlib 3.9.2、NumPy 1.26.4 环境绘制；仅读取结果，不参与模型计算。使用 `scripts/plot_pretraining.py --run-dir runs/pretrain-42 --output runs/pretrain-42/figures`，默认按连续 1,000 次更新汇总训练损失，验证点保持原值。导出 PNG、PDF、CSV 和绘图版本记录；当前正式训练状态与验收目录以交接为准。
 
+2026-11-26，正式训练完成 500,000 次更新并导出 W0。最终评价沿用已验收的 FP32、确定性计算和可扩展显存分配设置，启动命令及实际环境变量保存在 [final-evaluation-launch.json](../runs/pretrain-42-finite/final-evaluation-launch.json)。监控入口为 `runs/pretrain-42-finite/operations/monitor_evaluation.py`；它读取实际评价进程、GPU、折数和日志。正式训练与评价均读取已部署的数据和依赖。
+
 ## 已有资源记录
 
 以下是原工作区保存的历史实查结果，日期表示记录所对应的检查时间。本次准备工作完成本地资料核查。

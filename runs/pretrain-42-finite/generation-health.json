@@ -1,7 +1,7 @@
 {
-  "updates_since_resume": 276632,
-  "last_step": 310632,
-  "nonfinite_rejections": 5,
+  "updates_since_resume": 466000,
+  "last_step": 500000,
+  "nonfinite_rejections": 7,
   "affected_tasks": [
     {
       "step": 34115,
@@ -32,13 +32,25 @@
       "task_id": 307763,
       "rejections": 1,
       "generation_attempts": 2
+    },
+    {
+      "step": 399162,
+      "task_id": 399161,
+      "rejections": 1,
+      "generation_attempts": 2
+    },
+    {
+      "step": 405535,
+      "task_id": 405534,
+      "rejections": 1,
+      "generation_attempts": 2
     }
   ],
   "all_logged_losses_and_gradients_finite": true,
-  "mean_update_seconds": 0.09067052639281935,
-  "mean_data_wait_seconds": 0.00013123578413785084,
+  "mean_update_seconds": 0.09065452582820402,
+  "mean_data_wait_seconds": 0.0001262929286216206,
   "branch_counts": {
-    "tree_scm": 82841,
-    "mlp_scm": 193791
+    "tree_scm": 139666,
+    "mlp_scm": 326334
   }
 }
