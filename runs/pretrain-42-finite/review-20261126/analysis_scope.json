@@ -1,0 +1,11 @@
+{
+  "input": "existing validation/stop/test losses; saved real predictions, labels and splits",
+  "models_loaded": 0,
+  "models_fitted": 0,
+  "inference_calls": 0,
+  "new_experiments": 0,
+  "folds": 594,
+  "tasks": 38,
+  "reference": "constant class probabilities from each existing context; no smoothing, all classes present",
+  "aggregation": "fold mean within each repeat; repeat mean within each task; ranges are descriptive, not confidence intervals"
+}

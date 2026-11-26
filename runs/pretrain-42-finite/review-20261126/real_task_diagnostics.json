@@ -1,0 +1,2008 @@
+[
+  {
+    "task_id": 363613,
+    "name": "Amazon_employee_access",
+    "rows": 32769,
+    "features": 9,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.5845469503932511,
+    "class_counts": [
+      1897,
+      30872
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 9,
+    "repeat_scores": {
+      "0": 0.6039211934171813,
+      "1": 0.5760306836151492,
+      "2": 0.5736889741474228
+    },
+    "repeat_min": 0.5736889741474228,
+    "repeat_max": 0.6039211934171813,
+    "fold_min": 0.5415509158180492,
+    "fold_max": 0.6145825773780457,
+    "fold_median": 0.5881247917808513,
+    "frequency_log_loss": 0.2211222041941351,
+    "log_loss": 0.21972710541819415,
+    "relative_ll_gain": 0.006309175421913449,
+    "accuracy": 0.9421099209618847,
+    "balanced_accuracy": 0.5,
+    "majority_accuracy": 0.9421099209618847,
+    "class_recalls": [
+      0.0,
+      1.0
+    ],
+    "prediction_counts": [
+      0,
+      98307
+    ],
+    "context_minority_min": 58,
+    "context_minority_max": 58,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.9550453394745823
+  },
+  {
+    "task_id": 363614,
+    "name": "anneal",
+    "rows": 898,
+    "features": 38,
+    "classes": 5,
+    "folds": 30,
+    "outside_training_feature_range": false,
+    "metric": "log_loss",
+    "score": 0.0541351889943967,
+    "class_counts": [
+      8,
+      99,
+      684,
+      67,
+      40
+    ],
+    "class_labels": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "U"
+    ],
+    "categorical_features": 32,
+    "repeat_scores": {
+      "0": 0.053317329549801146,
+      "1": 0.06023878869757459,
+      "2": 0.05135035014397584,
+      "3": 0.047970602859431444,
+      "4": 0.06590785172274562,
+      "5": 0.04425544100736028,
+      "6": 0.051823936132817654,
+      "7": 0.07530745103526289,
+      "8": 0.04564331274054101,
+      "9": 0.04553682605445664
+    },
+    "repeat_min": 0.04425544100736028,
+    "repeat_max": 0.07530745103526289,
+    "fold_min": 0.02512546297719869,
+    "fold_max": 0.11427212310574354,
+    "fold_median": 0.04832122697560762,
+    "frequency_log_loss": 0.8249461512416175,
+    "log_loss": 0.05413518899439671,
+    "relative_ll_gain": 0.9343773058242427,
+    "accuracy": 0.9856384243775548,
+    "balanced_accuracy": 0.844402235191709,
+    "majority_accuracy": 0.7616945373467113,
+    "class_recalls": [
+      0.27777777777777773,
+      0.9828282828282828,
+      0.9940058479532162,
+      1.0,
+      0.9673992673992675
+    ],
+    "prediction_counts": [
+      31,
+      1001,
+      6865,
+      672,
+      411
+    ],
+    "context_minority_min": 5,
+    "context_minority_max": 6,
+    "context_rows_min": 598,
+    "context_rows_max": 599,
+    "average_precision": null
+  },
+  {
+    "task_id": 363616,
+    "name": "APSFailure",
+    "rows": 76000,
+    "features": 170,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": true,
+    "metric": "roc_auc",
+    "score": 0.977518535575279,
+    "class_counts": [
+      74625,
+      1375
+    ],
+    "class_labels": [
+      "neg",
+      "pos"
+    ],
+    "categorical_features": 0,
+    "repeat_scores": {
+      "0": 0.9773960921936444,
+      "1": 0.9771488728665828,
+      "2": 0.9780106416656098
+    },
+    "repeat_min": 0.9771488728665828,
+    "repeat_max": 0.9780106416656098,
+    "fold_min": 0.9701119978979867,
+    "fold_max": 0.9830619472910404,
+    "fold_median": 0.9769395448860019,
+    "frequency_log_loss": 0.09051827034534177,
+    "log_loss": 0.04184285439287006,
+    "relative_ll_gain": 0.5377413395855573,
+    "accuracy": 0.9826359615014192,
+    "balanced_accuracy": 0.5401079200945325,
+    "majority_accuracy": 0.9819078950768333,
+    "class_recalls": [
+      0.9992495812395311,
+      0.08096625894953377
+    ],
+    "prediction_counts": [
+      227498,
+      502
+    ],
+    "context_minority_min": 18,
+    "context_minority_max": 18,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.4868096772881669
+  },
+  {
+    "task_id": 363618,
+    "name": "bank-marketing",
+    "rows": 45211,
+    "features": 13,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.719537234760076,
+    "class_counts": [
+      39922,
+      5289
+    ],
+    "class_labels": [
+      "no",
+      "yes"
+    ],
+    "categorical_features": 8,
+    "repeat_scores": {
+      "0": 0.7189456417024213,
+      "1": 0.731644133473535,
+      "2": 0.7080219291042719
+    },
+    "repeat_min": 0.7080219291042719,
+    "repeat_max": 0.731644133473535,
+    "fold_min": 0.6693704467912329,
+    "fold_max": 0.7387449938206472,
+    "fold_median": 0.7259773674106758,
+    "frequency_log_loss": 0.3608740644724542,
+    "log_loss": 0.3197521677971201,
+    "relative_ll_gain": 0.11395082308131044,
+    "accuracy": 0.8919805677051551,
+    "balanced_accuracy": 0.5761804767967834,
+    "majority_accuracy": 0.8830151953025824,
+    "class_recalls": [
+      0.9884358259701975,
+      0.16392512762336925
+    ],
+    "prediction_counts": [
+      131647,
+      3986
+    ],
+    "context_minority_min": 117,
+    "context_minority_max": 117,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.34450103234162643
+  },
+  {
+    "task_id": 363619,
+    "name": "Bank_Customer_Churn",
+    "rows": 10000,
+    "features": 10,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.8431238433239859,
+    "class_counts": [
+      7963,
+      2037
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 4,
+    "repeat_scores": {
+      "0": 0.8374566722893474,
+      "1": 0.8467732981171728,
+      "2": 0.8451415595654374
+    },
+    "repeat_min": 0.8374566722893474,
+    "repeat_max": 0.8467732981171728,
+    "fold_min": 0.8326154535960393,
+    "fold_max": 0.8579552580205164,
+    "fold_median": 0.8428736794323848,
+    "frequency_log_loss": 0.5054894100942996,
+    "log_loss": 0.36022924407865237,
+    "relative_ll_gain": 0.2873653989873869,
+    "accuracy": 0.8521335236903015,
+    "balanced_accuracy": 0.6859424178731229,
+    "majority_accuracy": 0.7962999959264073,
+    "class_recalls": [
+      0.9663865539593041,
+      0.40549828178694153
+    ],
+    "prediction_counts": [
+      26719,
+      3281
+    ],
+    "context_minority_min": 204,
+    "context_minority_max": 204,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.654543767647954
+  },
+  {
+    "task_id": 363620,
+    "name": "Bioresponse",
+    "rows": 3751,
+    "features": 1776,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": true,
+    "metric": "roc_auc",
+    "score": 0.789276840368363,
+    "class_counts": [
+      1717,
+      2034
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 0,
+    "repeat_scores": {
+      "0": 0.7402969059423213,
+      "1": 0.8119172036664971,
+      "2": 0.8156164114962706
+    },
+    "repeat_min": 0.7402969059423213,
+    "repeat_max": 0.8156164114962706,
+    "fold_min": 0.6158486360149706,
+    "fold_max": 0.819642002193084,
+    "fold_median": 0.8105854322668482,
+    "frequency_log_loss": 0.6895719985963233,
+    "log_loss": 0.5572003167214147,
+    "relative_ll_gain": 0.1919620897373463,
+    "accuracy": 0.7099599609201528,
+    "balanced_accuracy": 0.7105925519839248,
+    "majority_accuracy": 0.5422554756195044,
+    "class_recalls": [
+      0.7184646844332707,
+      0.7027204195345786
+    ],
+    "prediction_counts": [
+      5515,
+      5738
+    ],
+    "context_minority_min": 458,
+    "context_minority_max": 458,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.8047276211607207
+  },
+  {
+    "task_id": 363621,
+    "name": "blood-transfusion-service-center",
+    "rows": 748,
+    "features": 4,
+    "classes": 2,
+    "folds": 30,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.7400408613341263,
+    "class_counts": [
+      570,
+      178
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 0,
+    "repeat_scores": {
+      "0": 0.7362910100109029,
+      "1": 0.7492452175636832,
+      "2": 0.7356415402914065,
+      "3": 0.733143522648429,
+      "4": 0.7375785508970165,
+      "5": 0.7507456140350878,
+      "6": 0.7326670135791457,
+      "7": 0.7373961740509465,
+      "8": 0.7459361681038755,
+      "9": 0.7417638021607692
+    },
+    "repeat_min": 0.7326670135791457,
+    "repeat_max": 0.7507456140350878,
+    "fold_min": 0.6675289919714541,
+    "fold_max": 0.8074122807017544,
+    "fold_median": 0.7382619684805234,
+    "frequency_log_loss": 0.5487302350998499,
+    "log_loss": 0.48059657514016524,
+    "relative_ll_gain": 0.12416603934224013,
+    "accuracy": 0.789180187416332,
+    "balanced_accuracy": 0.6255922291604719,
+    "majority_accuracy": 0.7620348058902275,
+    "class_recalls": [
+      0.937719298245614,
+      0.31346516007532954
+    ],
+    "prediction_counts": [
+      6567,
+      913
+    ],
+    "context_minority_min": 118,
+    "context_minority_max": 119,
+    "context_rows_min": 498,
+    "context_rows_max": 499,
+    "average_precision": 0.49990694169181404
+  },
+  {
+    "task_id": 363623,
+    "name": "churn",
+    "rows": 5000,
+    "features": 19,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.9080778085756838,
+    "class_counts": [
+      4293,
+      707
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 4,
+    "repeat_scores": {
+      "0": 0.909768714138003,
+      "1": 0.9059432664434399,
+      "2": 0.9085214451456084
+    },
+    "repeat_min": 0.9059432664434399,
+    "repeat_max": 0.909768714138003,
+    "fold_min": 0.8900129354565324,
+    "fold_max": 0.9176615854741854,
+    "fold_median": 0.9110308220705651,
+    "frequency_log_loss": 0.4074985257475911,
+    "log_loss": 0.21333283803776948,
+    "relative_ll_gain": 0.47648193905390934,
+    "accuracy": 0.9226658869906691,
+    "balanced_accuracy": 0.7942650324316035,
+    "majority_accuracy": 0.858600068701746,
+    "class_recalls": [
+      0.9732898516965602,
+      0.6152402131666467
+    ],
+    "prediction_counts": [
+      13351,
+      1649
+    ],
+    "context_minority_min": 141,
+    "context_minority_max": 142,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.7746200711262446
+  },
+  {
+    "task_id": 363624,
+    "name": "coil2000_insurance_policies",
+    "rows": 9822,
+    "features": 85,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.712189291897035,
+    "class_counts": [
+      9236,
+      586
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 5,
+    "repeat_scores": {
+      "0": 0.7148026742791641,
+      "1": 0.7164014469238427,
+      "2": 0.705363754488098
+    },
+    "repeat_min": 0.705363754488098,
+    "repeat_max": 0.7164014469238427,
+    "fold_min": 0.6754162191192267,
+    "fold_max": 0.7305052422947844,
+    "fold_median": 0.7094928127196297,
+    "frequency_log_loss": 0.22603745762183236,
+    "log_loss": 0.21441841012481302,
+    "relative_ll_gain": 0.05140319493620549,
+    "accuracy": 0.9403380166972104,
+    "balanced_accuracy": 0.5,
+    "majority_accuracy": 0.9403380166972104,
+    "class_recalls": [
+      1.0,
+      0.0
+    ],
+    "prediction_counts": [
+      29466,
+      0
+    ],
+    "context_minority_min": 60,
+    "context_minority_max": 60,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.14041998964097482
+  },
+  {
+    "task_id": 363626,
+    "name": "credit-g",
+    "rows": 1000,
+    "features": 20,
+    "classes": 2,
+    "folds": 30,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.7840440311556192,
+    "class_counts": [
+      300,
+      700
+    ],
+    "class_labels": [
+      "bad",
+      "good"
+    ],
+    "categorical_features": 13,
+    "repeat_scores": {
+      "0": 0.7755160607950308,
+      "1": 0.7774598021593729,
+      "2": 0.7885421786923933,
+      "3": 0.7864810535196801,
+      "4": 0.7873986036217796,
+      "5": 0.7998633579105682,
+      "6": 0.7773589254490542,
+      "7": 0.7833423205311618,
+      "8": 0.7823946908281671,
+      "9": 0.7820833180489832
+    },
+    "repeat_min": 0.7755160607950308,
+    "repeat_max": 0.7998633579105682,
+    "fold_min": 0.7461111111111112,
+    "fold_max": 0.8255128205128205,
+    "fold_median": 0.7839957264957265,
+    "frequency_log_loss": 0.610865345453487,
+    "log_loss": 0.5026732149994653,
+    "relative_ll_gain": 0.17711289608956837,
+    "accuracy": 0.7552963142783502,
+    "balanced_accuracy": 0.6568293655160607,
+    "majority_accuracy": 0.6999994005982029,
+    "class_recalls": [
+      0.4106666666666667,
+      0.902992064365455
+    ],
+    "prediction_counts": [
+      1911,
+      8089
+    ],
+    "context_minority_min": 200,
+    "context_minority_max": 200,
+    "context_rows_min": 666,
+    "context_rows_max": 667,
+    "average_precision": 0.8880655974416676
+  },
+  {
+    "task_id": 363627,
+    "name": "credit_card_clients_default",
+    "rows": 30000,
+    "features": 23,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.7605478814513894,
+    "class_counts": [
+      23364,
+      6636
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 3,
+    "repeat_scores": {
+      "0": 0.7614488124571798,
+      "1": 0.7599314996131667,
+      "2": 0.7602633322838215
+    },
+    "repeat_min": 0.7599314996131667,
+    "repeat_max": 0.7614488124571798,
+    "fold_min": 0.7501139486630798,
+    "fold_max": 0.7701967765124813,
+    "fold_median": 0.7614366320049114,
+    "frequency_log_loss": 0.5284226868822713,
+    "log_loss": 0.44141065309975014,
+    "relative_ll_gain": 0.1646636981010371,
+    "accuracy": 0.8160666666666666,
+    "balanced_accuracy": 0.6439199155354487,
+    "majority_accuracy": 0.7788,
+    "class_recalls": [
+      0.9526479484106601,
+      0.3351918826602371
+    ],
+    "prediction_counts": [
+      80008,
+      9992
+    ],
+    "context_minority_min": 221,
+    "context_minority_max": 221,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.5274284002784885
+  },
+  {
+    "task_id": 363628,
+    "name": "customer_satisfaction_in_airline",
+    "rows": 129880,
+    "features": 21,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.9683834413683772,
+    "class_counts": [
+      58793,
+      71087
+    ],
+    "class_labels": [
+      "dissatisfied",
+      "satisfied"
+    ],
+    "categorical_features": 16,
+    "repeat_scores": {
+      "0": 0.9674310192860882,
+      "1": 0.9676973461719295,
+      "2": 0.9700219586471142
+    },
+    "repeat_min": 0.9674310192860882,
+    "repeat_max": 0.9700219586471142,
+    "fold_min": 0.9653148817911185,
+    "fold_max": 0.9714283914306774,
+    "fold_median": 0.9684211470993214,
+    "frequency_log_loss": 0.6886607474804983,
+    "log_loss": 0.22656766281323182,
+    "relative_ll_gain": 0.6710025021142245,
+    "accuracy": 0.9020865394549856,
+    "balanced_accuracy": 0.9013917205031157,
+    "majority_accuracy": 0.5473283030545796,
+    "class_recalls": [
+      0.8940520482286684,
+      0.9087313927775631
+    ],
+    "prediction_counts": [
+      177156,
+      212484
+    ],
+    "context_minority_min": 453,
+    "context_minority_max": 453,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.9756978026891955
+  },
+  {
+    "task_id": 363629,
+    "name": "diabetes",
+    "rows": 768,
+    "features": 8,
+    "classes": 2,
+    "folds": 30,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.832401519029237,
+    "class_counts": [
+      500,
+      268
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 0,
+    "repeat_scores": {
+      "0": 0.8386620318618512,
+      "1": 0.8275689584686049,
+      "2": 0.8189242455780045,
+      "3": 0.8330055560554358,
+      "4": 0.8318688360685185,
+      "5": 0.838748853390492,
+      "6": 0.8349564847562219,
+      "7": 0.8327990920374854,
+      "8": 0.8334062407801758,
+      "9": 0.8340748912955792
+    },
+    "repeat_min": 0.8189242455780045,
+    "repeat_max": 0.838748853390492,
+    "fold_min": 0.7790495314591701,
+    "fold_max": 0.8837381416941399,
+    "fold_median": 0.8345472270116145,
+    "frequency_log_loss": 0.6468087533552075,
+    "log_loss": 0.4827048078184742,
+    "relative_ll_gain": 0.25371324164287,
+    "accuracy": 0.7641927083333334,
+    "balanced_accuracy": 0.7270512310817498,
+    "majority_accuracy": 0.6510416666666667,
+    "class_recalls": [
+      0.8499867734410697,
+      0.6041156887224303
+    ],
+    "prediction_counts": [
+      5311,
+      2369
+    ],
+    "context_minority_min": 178,
+    "context_minority_max": 179,
+    "context_rows_min": 512,
+    "context_rows_max": 512,
+    "average_precision": 0.7044331242721954
+  },
+  {
+    "task_id": 363630,
+    "name": "Diabetes130US",
+    "rows": 71518,
+    "features": 47,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.5798327456156057,
+    "class_counts": [
+      65225,
+      6293
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 39,
+    "repeat_scores": {
+      "0": 0.576875415007451,
+      "1": 0.5884450137990738,
+      "2": 0.5741778080402923
+    },
+    "repeat_min": 0.5741778080402923,
+    "repeat_max": 0.5884450137990738,
+    "fold_min": 0.5247687500674124,
+    "fold_max": 0.6149642517778743,
+    "fold_median": 0.58280042227559,
+    "frequency_log_loss": 0.2978668739225616,
+    "log_loss": 0.2954522887623132,
+    "relative_ll_gain": 0.008106256088336039,
+    "accuracy": 0.9120081659375492,
+    "balanced_accuracy": 0.5,
+    "majority_accuracy": 0.9120081659375492,
+    "class_recalls": [
+      1.0,
+      0.0
+    ],
+    "prediction_counts": [
+      214554,
+      0
+    ],
+    "context_minority_min": 88,
+    "context_minority_max": 88,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.1161271759531745
+  },
+  {
+    "task_id": 363632,
+    "name": "E-CommereShippingData",
+    "rows": 10999,
+    "features": 10,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.7391569451398047,
+    "class_counts": [
+      4436,
+      6563
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 4,
+    "repeat_scores": {
+      "0": 0.7366386868742113,
+      "1": 0.7415464446745473,
+      "2": 0.7392857038706556
+    },
+    "repeat_min": 0.7366386868742113,
+    "repeat_max": 0.7415464446745473,
+    "fold_min": 0.725628699676897,
+    "fold_max": 0.7586718322202486,
+    "fold_median": 0.7403388021264964,
+    "frequency_log_loss": 0.6743309121397174,
+    "log_loss": 0.5076167499968208,
+    "relative_ll_gain": 0.24722900751190002,
+    "accuracy": 0.6783341159664782,
+    "balanced_accuracy": 0.7142541506700475,
+    "majority_accuracy": 0.5966906098354497,
+    "class_recalls": [
+      0.8999904339091389,
+      0.5285178674309561
+    ],
+    "prediction_counts": [
+      21260,
+      11737
+    ],
+    "context_minority_min": 403,
+    "context_minority_max": 403,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.8522933996273591
+  },
+  {
+    "task_id": 363671,
+    "name": "Fitness_Club",
+    "rows": 1500,
+    "features": 6,
+    "classes": 2,
+    "folds": 30,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.8176997381297086,
+    "class_counts": [
+      1046,
+      454
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 3,
+    "repeat_scores": {
+      "0": 0.8201421756507692,
+      "1": 0.8179709605692427,
+      "2": 0.8194933739831383,
+      "3": 0.816352890955307,
+      "4": 0.8173023829893445,
+      "5": 0.8119314611765853,
+      "6": 0.8220103457432714,
+      "7": 0.8166730056728365,
+      "8": 0.8175645091310445,
+      "9": 0.8175562754255478
+    },
+    "repeat_min": 0.8119314611765853,
+    "repeat_max": 0.8220103457432714,
+    "fold_min": 0.7907740184823241,
+    "fold_max": 0.840110818042088,
+    "fold_median": 0.8178042108733998,
+    "frequency_log_loss": 0.6131094933974965,
+    "log_loss": 0.4693064727751282,
+    "relative_ll_gain": 0.2345470461165029,
+    "accuracy": 0.7741333333333333,
+    "balanced_accuracy": 0.6878955462267394,
+    "majority_accuracy": 0.6973333333333331,
+    "class_recalls": [
+      0.9064028038511783,
+      0.4693882886023004
+    ],
+    "prediction_counts": [
+      11890,
+      3110
+    ],
+    "context_minority_min": 302,
+    "context_minority_max": 303,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.6803541903259698
+  },
+  {
+    "task_id": 363673,
+    "name": "GiveMeSomeCredit",
+    "rows": 150000,
+    "features": 10,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.8105853795520219,
+    "class_counts": [
+      139974,
+      10026
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 0,
+    "repeat_scores": {
+      "0": 0.8161406580620252,
+      "1": 0.8023272929450683,
+      "2": 0.8132881876489724
+    },
+    "repeat_min": 0.8023272929450683,
+    "repeat_max": 0.8161406580620252,
+    "fold_min": 0.7956531084677715,
+    "fold_max": 0.8357605441677435,
+    "fold_median": 0.8082847182519841,
+    "frequency_log_loss": 0.2453874270793375,
+    "log_loss": 0.19918586663705462,
+    "relative_ll_gain": 0.18828006386547758,
+    "accuracy": 0.9344022222222222,
+    "balanced_accuracy": 0.5725359090440754,
+    "majority_accuracy": 0.93316,
+    "class_recalls": [
+      0.9902410447654564,
+      0.15483077332269432
+    ],
+    "prediction_counts": [
+      441245,
+      8755
+    ],
+    "context_minority_min": 67,
+    "context_minority_max": 67,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.3194652788806228
+  },
+  {
+    "task_id": 363674,
+    "name": "hazelnut-spread-contaminant-detection",
+    "rows": 2400,
+    "features": 30,
+    "classes": 2,
+    "folds": 30,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.96047875,
+    "class_counts": [
+      1200,
+      1200
+    ],
+    "class_labels": [
+      "0",
+      "1"
+    ],
+    "categorical_features": 0,
+    "repeat_scores": {
+      "0": 0.9596916666666667,
+      "1": 0.9618145833333335,
+      "2": 0.9609958333333332,
+      "3": 0.9613791666666667,
+      "4": 0.9589208333333333,
+      "5": 0.9629708333333333,
+      "6": 0.9618041666666667,
+      "7": 0.9602,
+      "8": 0.9585875,
+      "9": 0.9584229166666667
+    },
+    "repeat_min": 0.9584229166666667,
+    "repeat_max": 0.9629708333333333,
+    "fold_min": 0.9503124999999999,
+    "fold_max": 0.9722625,
+    "fold_median": 0.960228125,
+    "frequency_log_loss": 0.6931471805599452,
+    "log_loss": 0.24849528637316937,
+    "relative_ll_gain": 0.6414970826651456,
+    "accuracy": 0.897125,
+    "balanced_accuracy": 0.897125,
+    "majority_accuracy": 0.5,
+    "class_recalls": [
+      0.8682500000000001,
+      0.9259999999999999
+    ],
+    "prediction_counts": [
+      11307,
+      12693
+    ],
+    "context_minority_min": 500,
+    "context_minority_max": 500,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.9537874018759809
+  },
+  {
+    "task_id": 363676,
+    "name": "heloc",
+    "rows": 10459,
+    "features": 23,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.785435497033661,
+    "class_counts": [
+      5459,
+      5000
+    ],
+    "class_labels": [
+      "Bad",
+      "Good"
+    ],
+    "categorical_features": 0,
+    "repeat_scores": {
+      "0": 0.7838736057307162,
+      "1": 0.7859415211995883,
+      "2": 0.7864913641706788
+    },
+    "repeat_min": 0.7838736057307162,
+    "repeat_max": 0.7864913641706788,
+    "fold_min": 0.7754491906652772,
+    "fold_max": 0.7955276454329805,
+    "fold_median": 0.787004006565372,
+    "frequency_log_loss": 0.6921839026480656,
+    "log_loss": 0.559978411037146,
+    "relative_ll_gain": 0.19099763965204242,
+    "accuracy": 0.7153010967765253,
+    "balanced_accuracy": 0.7130580134007359,
+    "majority_accuracy": 0.5219428247629381,
+    "class_recalls": [
+      0.7641821070628106,
+      0.6619339197386613
+    ],
+    "prediction_counts": [
+      17586,
+      13791
+    ],
+    "context_minority_min": 478,
+    "context_minority_max": 478,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.7651082915669809
+  },
+  {
+    "task_id": 363677,
+    "name": "hiva_agnostic",
+    "rows": 3845,
+    "features": 1617,
+    "classes": 3,
+    "folds": 9,
+    "outside_training_feature_range": true,
+    "metric": "log_loss",
+    "score": 0.1782439290694827,
+    "class_counts": [
+      42,
+      3710,
+      93
+    ],
+    "class_labels": [
+      "CA",
+      "CI",
+      "CM"
+    ],
+    "categorical_features": 1617,
+    "repeat_scores": {
+      "0": 0.1795957353427846,
+      "1": 0.17718242624158856,
+      "2": 0.1779536256240751
+    },
+    "repeat_min": 0.17718242624158856,
+    "repeat_max": 0.1795957353427846,
+    "fold_min": 0.1740174653089624,
+    "fold_max": 0.18705175848377975,
+    "fold_median": 0.1780211556682979,
+    "frequency_log_loss": 0.17385000154874652,
+    "log_loss": 0.17824392906948275,
+    "relative_ll_gain": -0.025274244932946832,
+    "accuracy": 0.9648894620890222,
+    "balanced_accuracy": 0.3333333333333333,
+    "majority_accuracy": 0.9648894620890222,
+    "class_recalls": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "prediction_counts": [
+      0,
+      11535,
+      0
+    ],
+    "context_minority_min": 11,
+    "context_minority_max": 11,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": null
+  },
+  {
+    "task_id": 363679,
+    "name": "HR_Analytics_Job_Change_of_Data_Scientists",
+    "rows": 19158,
+    "features": 12,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.7877663445060671,
+    "class_counts": [
+      14381,
+      4777
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 10,
+    "repeat_scores": {
+      "0": 0.787117851996296,
+      "1": 0.7843219682796342,
+      "2": 0.7918592132422712
+    },
+    "repeat_min": 0.7843219682796342,
+    "repeat_max": 0.7918592132422712,
+    "fold_min": 0.7754676370083019,
+    "fold_max": 0.798518824829194,
+    "fold_median": 0.7870402130958664,
+    "frequency_log_loss": 0.5616175211560629,
+    "log_loss": 0.4514023320847526,
+    "relative_ll_gain": 0.19624599468413584,
+    "accuracy": 0.7819709781814387,
+    "balanced_accuracy": 0.6735644212383778,
+    "majority_accuracy": 0.7506524689424783,
+    "class_recalls": [
+      0.8898075355164816,
+      0.457321306960274
+    ],
+    "prediction_counts": [
+      46166,
+      11308
+    ],
+    "context_minority_min": 249,
+    "context_minority_max": 249,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.5297097661484148
+  },
+  {
+    "task_id": 363681,
+    "name": "in_vehicle_coupon_recommendation",
+    "rows": 12684,
+    "features": 24,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.7351661005790256,
+    "class_counts": [
+      5474,
+      7210
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 22,
+    "repeat_scores": {
+      "0": 0.727512285138369,
+      "1": 0.7392111090904839,
+      "2": 0.738774907508224
+    },
+    "repeat_min": 0.727512285138369,
+    "repeat_max": 0.7392111090904839,
+    "fold_min": 0.716435235864203,
+    "fold_max": 0.746997759649753,
+    "fold_median": 0.7386226492030825,
+    "frequency_log_loss": 0.6837520387560444,
+    "log_loss": 0.5977919375888107,
+    "relative_ll_gain": 0.12571823745289545,
+    "accuracy": 0.6876905287501315,
+    "balanced_accuracy": 0.6690397857114795,
+    "majority_accuracy": 0.5684326710816777,
+    "class_recalls": [
+      0.5328130257149724,
+      0.8052665457079863
+    ],
+    "prediction_counts": [
+      12962,
+      25090
+    ],
+    "context_minority_min": 432,
+    "context_minority_max": 432,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.7645897342189772
+  },
+  {
+    "task_id": 363682,
+    "name": "Is-this-a-good-customer",
+    "rows": 1723,
+    "features": 13,
+    "classes": 2,
+    "folds": 30,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.7516087121784568,
+    "class_counts": [
+      1527,
+      196
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 8,
+    "repeat_scores": {
+      "0": 0.748509425523178,
+      "1": 0.7514666080481405,
+      "2": 0.7488829659753039,
+      "3": 0.7551111843842689,
+      "4": 0.755501516601713,
+      "5": 0.7445728251229234,
+      "6": 0.7486828386631923,
+      "7": 0.760554158785986,
+      "8": 0.7478415712207461,
+      "9": 0.7549640274591157
+    },
+    "repeat_min": 0.7445728251229234,
+    "repeat_max": 0.760554158785986,
+    "fold_min": 0.7099894211878495,
+    "fold_max": 0.7834668278676138,
+    "fold_median": 0.7512772427310738,
+    "frequency_log_loss": 0.3542982489566544,
+    "log_loss": 0.3139061086660836,
+    "relative_ll_gain": 0.11400603985348079,
+    "accuracy": 0.885955158309347,
+    "balanced_accuracy": 0.5004995092224954,
+    "majority_accuracy": 0.8862455183558048,
+    "class_recalls": [
+      0.9994760969220694,
+      0.001522921522921523
+    ],
+    "prediction_counts": [
+      17219,
+      11
+    ],
+    "context_minority_min": 113,
+    "context_minority_max": 114,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.2856657872178804
+  },
+  {
+    "task_id": 363712,
+    "name": "jm1",
+    "rows": 10885,
+    "features": 21,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.7119021204616699,
+    "class_counts": [
+      8779,
+      2106
+    ],
+    "class_labels": [
+      false,
+      true
+    ],
+    "categorical_features": 0,
+    "repeat_scores": {
+      "0": 0.7107178031339947,
+      "1": 0.7135263668335972,
+      "2": 0.7114621914174178
+    },
+    "repeat_min": 0.7107178031339947,
+    "repeat_max": 0.7135263668335972,
+    "fold_min": 0.6992159886896728,
+    "fold_max": 0.7229702436398713,
+    "fold_median": 0.7115219145454882,
+    "frequency_log_loss": 0.49122666430853396,
+    "log_loss": 0.4470177641316874,
+    "relative_ll_gain": 0.08999694721188711,
+    "accuracy": 0.8097993783792187,
+    "balanced_accuracy": 0.5289203319190312,
+    "majority_accuracy": 0.806522734446847,
+    "class_recalls": [
+      0.9870904264211586,
+      0.07075023741690409
+    ],
+    "prediction_counts": [
+      31868,
+      787
+    ],
+    "context_minority_min": 193,
+    "context_minority_max": 193,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.39174572381249967
+  },
+  {
+    "task_id": 363683,
+    "name": "kddcup09_appetency",
+    "rows": 50000,
+    "features": 212,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": true,
+    "metric": "roc_auc",
+    "score": 0.5209714035271458,
+    "class_counts": [
+      49110,
+      890
+    ],
+    "class_labels": [
+      "-1",
+      "1"
+    ],
+    "categorical_features": 38,
+    "repeat_scores": {
+      "0": 0.5803845477435378,
+      "1": 0.4911569878684519,
+      "2": 0.49137267496944753
+    },
+    "repeat_min": 0.4911569878684519,
+    "repeat_max": 0.5803845477435378,
+    "fold_min": 0.4643362322310092,
+    "fold_max": 0.7475778966615864,
+    "fold_median": 0.49322290302742344,
+    "frequency_log_loss": 0.08935007548333934,
+    "log_loss": 0.09434017511894667,
+    "relative_ll_gain": -0.055848857526010764,
+    "accuracy": 0.9822000007857757,
+    "balanced_accuracy": 0.5,
+    "majority_accuracy": 0.9822000007857757,
+    "class_recalls": [
+      1.0,
+      0.0
+    ],
+    "prediction_counts": [
+      150000,
+      0
+    ],
+    "context_minority_min": 18,
+    "context_minority_max": 18,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.024699871172825696
+  },
+  {
+    "task_id": 363684,
+    "name": "Marketing_Campaign",
+    "rows": 2240,
+    "features": 25,
+    "classes": 2,
+    "folds": 30,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.8797304174306106,
+    "class_counts": [
+      1906,
+      334
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 9,
+    "repeat_scores": {
+      "0": 0.8803377318252522,
+      "1": 0.8804670361088426,
+      "2": 0.8905965110429529,
+      "3": 0.8780945537138897,
+      "4": 0.8692940120012621,
+      "5": 0.8695791594330072,
+      "6": 0.8789272252121383,
+      "7": 0.8858490871434713,
+      "8": 0.8816497974405418,
+      "9": 0.8825090603847476
+    },
+    "repeat_min": 0.8692940120012621,
+    "repeat_max": 0.8905965110429529,
+    "fold_min": 0.8503444881889763,
+    "fold_max": 0.9082854508051358,
+    "fold_median": 0.8795753300470281,
+    "frequency_log_loss": 0.4211570069284214,
+    "log_loss": 0.28410404851209536,
+    "relative_ll_gain": 0.3254201073748706,
+    "accuracy": 0.8823221393168744,
+    "balanced_accuracy": 0.7141726436174697,
+    "majority_accuracy": 0.8508929970701992,
+    "class_recalls": [
+      0.9537769689166211,
+      0.4745683183183183
+    ],
+    "prediction_counts": [
+      19934,
+      2466
+    ],
+    "context_minority_min": 149,
+    "context_minority_max": 149,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.6119213136360381
+  },
+  {
+    "task_id": 363685,
+    "name": "maternal_health_risk",
+    "rows": 1014,
+    "features": 6,
+    "classes": 3,
+    "folds": 30,
+    "outside_training_feature_range": false,
+    "metric": "log_loss",
+    "score": 0.611083603067928,
+    "class_counts": [
+      272,
+      406,
+      336
+    ],
+    "class_labels": [
+      "high risk",
+      "low risk",
+      "mid risk"
+    ],
+    "categorical_features": 0,
+    "repeat_scores": {
+      "0": 0.5967531112572347,
+      "1": 0.618761659542158,
+      "2": 0.6164725311863563,
+      "3": 0.6232351176360903,
+      "4": 0.6199382127933085,
+      "5": 0.5959154705294959,
+      "6": 0.6084178404028271,
+      "7": 0.5931685650825859,
+      "8": 0.621315708190772,
+      "9": 0.6168578140584505
+    },
+    "repeat_min": 0.5931685650825859,
+    "repeat_max": 0.6232351176360903,
+    "fold_min": 0.5395173841752453,
+    "fold_max": 0.6865052262087712,
+    "fold_median": 0.6118696942140495,
+    "frequency_log_loss": 1.0854656568990948,
+    "log_loss": 0.611083603067928,
+    "relative_ll_gain": 0.4370309192336479,
+    "accuracy": 0.7056213017751478,
+    "balanced_accuracy": 0.7016042266859259,
+    "majority_accuracy": 0.4003944773175542,
+    "class_recalls": [
+      0.8374236874236877,
+      0.8834604212055196,
+      0.38392857142857145
+    ],
+    "prediction_counts": [
+      2717,
+      5489,
+      1934
+    ],
+    "context_minority_min": 181,
+    "context_minority_max": 182,
+    "context_rows_min": 676,
+    "context_rows_max": 676,
+    "average_precision": null
+  },
+  {
+    "task_id": 363711,
+    "name": "MIC",
+    "rows": 1699,
+    "features": 111,
+    "classes": 8,
+    "folds": 30,
+    "outside_training_feature_range": true,
+    "metric": "log_loss",
+    "score": 0.5558013369728838,
+    "class_counts": [
+      1428,
+      27,
+      110,
+      54,
+      23,
+      18,
+      12,
+      27
+    ],
+    "class_labels": [
+      "alive",
+      "asystole",
+      "cardiogenic_shock",
+      "myocardial_rupture",
+      "progress_congestive_heart_failure",
+      "pulmonary_edema",
+      "thromboembolism",
+      "ventricular_fibrillation"
+    ],
+    "categorical_features": 94,
+    "repeat_scores": {
+      "0": 0.6480053445359948,
+      "1": 0.6395162007225829,
+      "2": 0.45946246767699406,
+      "3": 0.6441145865860372,
+      "4": 0.4619963345370432,
+      "5": 0.6468177382429436,
+      "6": 0.4684122363009622,
+      "7": 0.653040317655485,
+      "8": 0.4699931388103966,
+      "9": 0.46665500466039783
+    },
+    "repeat_min": 0.45946246767699406,
+    "repeat_max": 0.653040317655485,
+    "fold_min": 0.4353497452353354,
+    "fold_max": 1.009922215197296,
+    "fold_median": 0.4662446812982768,
+    "frequency_log_loss": 0.7059907193933664,
+    "log_loss": 0.5558013369728837,
+    "relative_ll_gain": 0.21273563277083207,
+    "accuracy": 0.8790428826942372,
+    "balanced_accuracy": 0.21449188158746982,
+    "majority_accuracy": 0.8404949904753595,
+    "class_recalls": [
+      0.9955182072829133,
+      0.029629629629629634,
+      0.6357607607607609,
+      0.0,
+      0.04761904761904761,
+      0.0,
+      0.0,
+      0.007407407407407407
+    ],
+    "prediction_counts": [
+      15806,
+      25,
+      1100,
+      0,
+      46,
+      1,
+      0,
+      12
+    ],
+    "context_minority_min": 7,
+    "context_minority_max": 7,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": null
+  },
+  {
+    "task_id": 363689,
+    "name": "NATICUSdroid",
+    "rows": 7491,
+    "features": 86,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.9778979640692204,
+    "class_counts": [
+      4867,
+      2624
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 86,
+    "repeat_scores": {
+      "0": 0.977031769874858,
+      "1": 0.9778756044923599,
+      "2": 0.9787865178404433
+    },
+    "repeat_min": 0.977031769874858,
+    "repeat_max": 0.9787865178404433,
+    "fold_min": 0.9744918090540778,
+    "fold_max": 0.9823716751805531,
+    "fold_median": 0.9779654875354423,
+    "frequency_log_loss": 0.6476243101463763,
+    "log_loss": 0.18315061068098168,
+    "relative_ll_gain": 0.7171962080305696,
+    "accuracy": 0.9309393494415521,
+    "balanced_accuracy": 0.9224968471360464,
+    "majority_accuracy": 0.6497129889200374,
+    "class_recalls": [
+      0.9506882204425915,
+      0.8943054738295013
+    ],
+    "prediction_counts": [
+      14713,
+      7760
+    ],
+    "context_minority_min": 350,
+    "context_minority_max": 350,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.9628703185848785
+  },
+  {
+    "task_id": 363691,
+    "name": "online_shoppers_intention",
+    "rows": 12330,
+    "features": 17,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.9141619616542492,
+    "class_counts": [
+      10422,
+      1908
+    ],
+    "class_labels": [
+      false,
+      true
+    ],
+    "categorical_features": 6,
+    "repeat_scores": {
+      "0": 0.9128677060741127,
+      "1": 0.9150901908034407,
+      "2": 0.9145279880851946
+    },
+    "repeat_min": 0.9128677060741127,
+    "repeat_max": 0.9150901908034407,
+    "fold_min": 0.9040446008624715,
+    "fold_max": 0.922477125673919,
+    "fold_median": 0.9160954874123317,
+    "frequency_log_loss": 0.4308516736781316,
+    "log_loss": 0.25104715840952396,
+    "relative_ll_gain": 0.4173234694289034,
+    "accuracy": 0.8939983779399837,
+    "balanced_accuracy": 0.7629643811047987,
+    "majority_accuracy": 0.8452554744525548,
+    "class_recalls": [
+      0.9527282031599822,
+      0.5732005590496158
+    ],
+    "prediction_counts": [
+      32231,
+      4759
+    ],
+    "context_minority_min": 155,
+    "context_minority_max": 155,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.7028643026567373
+  },
+  {
+    "task_id": 363694,
+    "name": "polish_companies_bankruptcy",
+    "rows": 5910,
+    "features": 64,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.8393743172608202,
+    "class_counts": [
+      5500,
+      410
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 0,
+    "repeat_scores": {
+      "0": 0.8356648504572237,
+      "1": 0.8431100893728303,
+      "2": 0.8393480119524067
+    },
+    "repeat_min": 0.8356648504572237,
+    "repeat_max": 0.8431100893728303,
+    "fold_min": 0.8227507854779171,
+    "fold_max": 0.8598564038849797,
+    "fold_median": 0.8354368464943229,
+    "frequency_log_loss": 0.25201998682135174,
+    "log_loss": 0.19412938503842306,
+    "relative_ll_gain": 0.22970639159649398,
+    "accuracy": 0.9312464749012972,
+    "balanced_accuracy": 0.5503473838710534,
+    "majority_accuracy": 0.9306260575296109,
+    "class_recalls": [
+      0.9926071287935831,
+      0.10808763894852345
+    ],
+    "prediction_counts": [
+      17475,
+      255
+    ],
+    "context_minority_min": 69,
+    "context_minority_max": 70,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.3657904125530418
+  },
+  {
+    "task_id": 363696,
+    "name": "qsar-biodeg",
+    "rows": 1054,
+    "features": 41,
+    "classes": 2,
+    "folds": 30,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.9318770746823498,
+    "class_counts": [
+      699,
+      355
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 5,
+    "repeat_scores": {
+      "0": 0.9355230853525668,
+      "1": 0.93343706872434,
+      "2": 0.933710925266302,
+      "3": 0.9298268081510629,
+      "4": 0.9307474062586408,
+      "5": 0.9326471841373488,
+      "6": 0.9331843015812566,
+      "7": 0.9308260585095316,
+      "8": 0.9314276667239239,
+      "9": 0.9274402421185247
+    },
+    "repeat_min": 0.9274402421185247,
+    "repeat_max": 0.9355230853525668,
+    "fold_min": 0.9117261948061394,
+    "fold_max": 0.9560631410489561,
+    "fold_median": 0.9304575543755002,
+    "frequency_log_loss": 0.6388997209463535,
+    "log_loss": 0.3115589579285534,
+    "relative_ll_gain": 0.5123507684945223,
+    "accuracy": 0.8709684990934992,
+    "balanced_accuracy": 0.8457447196526097,
+    "majority_accuracy": 0.6631890486057153,
+    "class_recalls": [
+      0.923032904148784,
+      0.7684565351564356
+    ],
+    "prediction_counts": [
+      7274,
+      3266
+    ],
+    "context_minority_min": 236,
+    "context_minority_max": 237,
+    "context_rows_min": 702,
+    "context_rows_max": 703,
+    "average_precision": 0.8927105683332798
+  },
+  {
+    "task_id": 363699,
+    "name": "SDSS17",
+    "rows": 78053,
+    "features": 11,
+    "classes": 3,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "log_loss",
+    "score": 0.12085408035416,
+    "class_counts": [
+      47613,
+      13994,
+      16446
+    ],
+    "class_labels": [
+      "GALAXY",
+      "QSO",
+      "STAR"
+    ],
+    "categorical_features": 2,
+    "repeat_scores": {
+      "0": 0.11518118862358691,
+      "1": 0.12837388705239752,
+      "2": 0.11900716538649574
+    },
+    "repeat_min": 0.11518118862358691,
+    "repeat_max": 0.12837388705239752,
+    "fold_min": 0.1129316986905961,
+    "fold_max": 0.13573776858777947,
+    "fold_median": 0.12047819209143225,
+    "frequency_log_loss": 0.9377995158757247,
+    "log_loss": 0.12085408035416007,
+    "relative_ll_gain": 0.8711301527583905,
+    "accuracy": 0.9667405479140557,
+    "balanced_accuracy": 0.9601421496437768,
+    "majority_accuracy": 0.6100085841111914,
+    "class_recalls": [
+      0.9726195226793801,
+      0.9086987337836698,
+      0.99910819246828
+    ],
+    "prediction_counts": [
+      142763,
+      40218,
+      51178
+    ],
+    "context_minority_min": 179,
+    "context_minority_max": 179,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": null
+  },
+  {
+    "task_id": 363700,
+    "name": "seismic-bumps",
+    "rows": 2584,
+    "features": 15,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.7665204794533226,
+    "class_counts": [
+      2414,
+      170
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 4,
+    "repeat_scores": {
+      "0": 0.7704795352874424,
+      "1": 0.7542214756579758,
+      "2": 0.7748604274145495
+    },
+    "repeat_min": 0.7542214756579758,
+    "repeat_max": 0.7748604274145495,
+    "fold_min": 0.7271318844374618,
+    "fold_max": 0.80817260542661,
+    "fold_median": 0.7723007768176661,
+    "frequency_log_loss": 0.24260887099961256,
+    "log_loss": 0.21349687170986578,
+    "relative_ll_gain": 0.11999560926934638,
+    "accuracy": 0.9340817571251616,
+    "balanced_accuracy": 0.49993098688750864,
+    "majority_accuracy": 0.9342106563259865,
+    "class_recalls": [
+      0.9998619737750174,
+      0.0
+    ],
+    "prediction_counts": [
+      7751,
+      1
+    ],
+    "context_minority_min": 66,
+    "context_minority_max": 66,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.21691694052177005
+  },
+  {
+    "task_id": 363702,
+    "name": "splice",
+    "rows": 3190,
+    "features": 60,
+    "classes": 3,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "log_loss",
+    "score": 0.1891381878573365,
+    "class_counts": [
+      767,
+      768,
+      1655
+    ],
+    "class_labels": [
+      "EI",
+      "IE",
+      "N"
+    ],
+    "categorical_features": 60,
+    "repeat_scores": {
+      "0": 0.1881930778382915,
+      "1": 0.18900117505069622,
+      "2": 0.19022031068302195
+    },
+    "repeat_min": 0.1881930778382915,
+    "repeat_max": 0.19022031068302195,
+    "fold_min": 0.1569866380188752,
+    "fold_max": 0.21767009325920894,
+    "fold_median": 0.18759180492450697,
+    "frequency_log_loss": 1.0259776247698917,
+    "log_loss": 0.18913818785733658,
+    "relative_ll_gain": 0.8156507673354408,
+    "accuracy": 0.9323927174474286,
+    "balanced_accuracy": 0.9365377496436965,
+    "majority_accuracy": 0.5188087811249668,
+    "class_recalls": [
+      0.9578414351851853,
+      0.9301215277777778,
+      0.921650285968127
+    ],
+    "prediction_counts": [
+      2370,
+      2542,
+      4658
+    ],
+    "context_minority_min": 240,
+    "context_minority_max": 241,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": null
+  },
+  {
+    "task_id": 363704,
+    "name": "students_dropout_and_academic_success",
+    "rows": 4424,
+    "features": 36,
+    "classes": 3,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "log_loss",
+    "score": 0.5841491357970245,
+    "class_counts": [
+      1421,
+      794,
+      2209
+    ],
+    "class_labels": [
+      "Dropout",
+      "Enrolled",
+      "Graduate"
+    ],
+    "categorical_features": 17,
+    "repeat_scores": {
+      "0": 0.5815037650954399,
+      "1": 0.5883740324029882,
+      "2": 0.5825696098926455
+    },
+    "repeat_min": 0.5815037650954399,
+    "repeat_max": 0.5883740324029882,
+    "fold_min": 0.5628543803462419,
+    "fold_max": 0.613593298147374,
+    "fold_median": 0.5817987474732681,
+    "frequency_log_loss": 1.019856031561118,
+    "log_loss": 0.5841491357970247,
+    "relative_ll_gain": 0.4272239240445991,
+    "accuracy": 0.7632610956516851,
+    "balanced_accuracy": 0.6667797313843491,
+    "majority_accuracy": 0.49932198279276446,
+    "class_recalls": [
+      0.7623631070790329,
+      0.31191633314274825,
+      0.9260597539312658
+    ],
+    "prediction_counts": [
+      4083,
+      1414,
+      7775
+    ],
+    "context_minority_min": 179,
+    "context_minority_max": 180,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": null
+  },
+  {
+    "task_id": 363706,
+    "name": "taiwanese_bankruptcy_prediction",
+    "rows": 6819,
+    "features": 94,
+    "classes": 2,
+    "folds": 9,
+    "outside_training_feature_range": false,
+    "metric": "roc_auc",
+    "score": 0.9268742389898644,
+    "class_counts": [
+      6599,
+      220
+    ],
+    "class_labels": [
+      "No",
+      "Yes"
+    ],
+    "categorical_features": 0,
+    "repeat_scores": {
+      "0": 0.9268055216339617,
+      "1": 0.9265029252008077,
+      "2": 0.9273142701348237
+    },
+    "repeat_min": 0.9265029252008077,
+    "repeat_max": 0.9273142701348237,
+    "fold_min": 0.9157971067930141,
+    "fold_max": 0.9374968866749689,
+    "fold_median": 0.9269987546699876,
+    "frequency_log_loss": 0.14252306860611835,
+    "log_loss": 0.09257651580553394,
+    "relative_ll_gain": 0.3504453930796173,
+    "accuracy": 0.968079386029232,
+    "balanced_accuracy": 0.5206654125536464,
+    "majority_accuracy": 0.9677372048687491,
+    "class_recalls": [
+      0.9989391183320243,
+      0.04239170677526841
+    ],
+    "prediction_counts": [
+      20408,
+      49
+    ],
+    "context_minority_min": 32,
+    "context_minority_max": 32,
+    "context_rows_min": 1000,
+    "context_rows_max": 1000,
+    "average_precision": 0.3304008247312061
+  },
+  {
+    "task_id": 363707,
+    "name": "website_phishing",
+    "rows": 1353,
+    "features": 9,
+    "classes": 3,
+    "folds": 30,
+    "outside_training_feature_range": false,
+    "metric": "log_loss",
+    "score": 0.3153568613222702,
+    "class_counts": [
+      548,
+      702,
+      103
+    ],
+    "class_labels": [
+      "Legitimate",
+      "Phishy",
+      "Suspicious"
+    ],
+    "categorical_features": 9,
+    "repeat_scores": {
+      "0": 0.31599689711323603,
+      "1": 0.3085912642218816,
+      "2": 0.32231923475523466,
+      "3": 0.31864140673346775,
+      "4": 0.3081251328693384,
+      "5": 0.3175173771558687,
+      "6": 0.321169042380719,
+      "7": 0.3179709078403394,
+      "8": 0.31095936612142405,
+      "9": 0.3122779840311924
+    },
+    "repeat_min": 0.3081251328693384,
+    "repeat_max": 0.32231923475523466,
+    "fold_min": 0.28629280742422564,
+    "fold_max": 0.3588561613566789,
+    "fold_median": 0.3133107553619744,
+    "frequency_log_loss": 0.9025683605517546,
+    "log_loss": 0.3153568613222702,
+    "relative_ll_gain": 0.6506005804042505,
+    "accuracy": 0.8730968218773096,
+    "balanced_accuracy": 0.7127129945902045,
+    "majority_accuracy": 0.5188470066518847,
+    "class_recalls": [
+      0.9308342841129725,
+      0.9129629629629629,
+      0.2943417366946779
+    ],
+    "prediction_counts": [
+      6008,
+      7145,
+      377
+    ],
+    "context_minority_min": 68,
+    "context_minority_max": 69,
+    "context_rows_min": 902,
+    "context_rows_max": 902,
+    "average_precision": null
+  }
+]

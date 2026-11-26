@@ -1,0 +1,85 @@
+{
+  "counts": {
+    "folds": 594,
+    "numeric_statistics_reference_to_categorical": 528,
+    "folds_with_category_array_references": 411,
+    "affected_folds": 594
+  },
+  "examples": [
+    {
+      "file": "runs\\pretrain-42-finite\\final-evaluation\\real38\\363613\\repeat-00-fold-0.json",
+      "numeric_statistics": "not affected",
+      "category_reference_examples": [
+        [
+          1,
+          {
+            "$ref": "$/categories/0"
+          }
+        ],
+        [
+          2,
+          {
+            "$ref": "$/categories/0"
+          }
+        ],
+        [
+          3,
+          {
+            "$ref": "$/categories/0"
+          }
+        ]
+      ]
+    },
+    {
+      "file": "runs\\pretrain-42-finite\\final-evaluation\\real38\\363613\\repeat-00-fold-1.json",
+      "numeric_statistics": "not affected",
+      "category_reference_examples": [
+        [
+          1,
+          {
+            "$ref": "$/categories/0"
+          }
+        ],
+        [
+          2,
+          {
+            "$ref": "$/categories/0"
+          }
+        ],
+        [
+          3,
+          {
+            "$ref": "$/categories/0"
+          }
+        ]
+      ]
+    },
+    {
+      "file": "runs\\pretrain-42-finite\\final-evaluation\\real38\\363613\\repeat-00-fold-2.json",
+      "numeric_statistics": "not affected",
+      "category_reference_examples": [
+        [
+          1,
+          {
+            "$ref": "$/categories/0"
+          }
+        ],
+        [
+          2,
+          {
+            "$ref": "$/categories/0"
+          }
+        ],
+        [
+          3,
+          {
+            "$ref": "$/categories/0"
+          }
+        ]
+      ]
+    }
+  ],
+  "finding": "Array-to-list temporaries are tracked by id in common.jsonable; reused object ids can emit invalid references.",
+  "effect": "Evaluation calculates and saves predictions before serializing preprocessing metadata. This defect concerns saved metadata.",
+  "repair_status": "Not repaired in this analysis-only review. Raw data, official/context row ids and source remain available."
+}
