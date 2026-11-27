@@ -3,7 +3,8 @@ import pandas as pd
 import pytest
 
 from nanopretrain.common import ROOT, read_json, write_json
-from nanopretrain.real_data import ContextPreprocessor, feature_schema, select_context, validate_split
+from nanopretrain.real_data import (ContextPreprocessor, feature_schema, select_context,
+                                   validate_preprocessing_metadata, validate_split)
 
 
 def test_context_only_preprocessing_and_empty_columns(tmp_path):
@@ -19,7 +20,25 @@ def test_context_only_preprocessing_and_empty_columns(tmp_path):
     np.testing.assert_array_equal(result[:, 2], [-1, -1])
     assert preprocessing.numeric_imputer.statistics_[0] == 2
     write_json(tmp_path / "preprocessor.json", preprocessing.metadata())
-    assert read_json(tmp_path / "preprocessor.json")["categories"][0][-1] == "nan"
+    saved = read_json(tmp_path / "preprocessor.json")
+    assert saved["categorical"] == [False, False, True]
+    assert saved["numeric_statistics"] == [2.0, 0.0]
+    assert saved["categories"] == [["a", "b", "nan"]]
+    assert saved["category_missing_indices"] == [[2]]
+    np.testing.assert_array_equal(preprocessing.transform(query), result)
+
+
+def test_metadata_distinguishes_literal_nan_and_rejects_broken_references():
+    context = pd.DataFrame({"number": [1., 2., 3.], "first": ["nan", "other", np.nan],
+                            "second": ["x", "y", "z"]})
+    preprocessing = ContextPreprocessor([False, True, True]).fit(context)
+    metadata = preprocessing.metadata()
+    assert metadata["categories"] == [["nan", "other", "nan"], ["x", "y", "z"]]
+    assert metadata["category_missing_indices"] == [[2], []]
+    validate_preprocessing_metadata(metadata)
+    metadata["numeric_statistics"] = {"$ref": "$/categorical"}
+    with pytest.raises(ValueError, match="numeric preprocessing statistics"):
+        validate_preprocessing_metadata(metadata)
 
 
 def test_context_sampling_and_partition_checks():

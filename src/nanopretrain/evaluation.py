@@ -11,7 +11,7 @@ import torch
 from .common import digest, file_hash, read_json, write_json
 from .data import FixedTables
 from .model import evaluate_tables, make_model, predict_logits
-from .real_data import ContextPreprocessor, real_identity, verify_real_task
+from .real_data import ContextPreprocessor, real_identity, validate_preprocessing_metadata, verify_real_task
 from .training import load_inference
 
 
@@ -55,6 +55,7 @@ def evaluate_final(cfg, run_dir, evaluation_root, real_root, output_dir, device=
             result_path = target_dir / f"{name}.json"
             if result_path.exists():
                 result = read_json(result_path)
+                validate_preprocessing_metadata(result["preprocessing"])
                 if result["split_sha256"] != split["sha256"]:
                     raise ValueError("Existing fold result refers to different rows")
                 if file_hash(target_dir / f"{name}-predictions.npz") != result["predictions_sha256"]:

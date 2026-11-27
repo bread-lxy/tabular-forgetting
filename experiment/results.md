@@ -178,6 +178,30 @@
 
 方法解释参考 [Google Research 训练步数说明](https://github.com/google-research/tuning_playbook#determining-the-number-of-steps-for-each-training-run)、[ScheduleFree 参数平均与评价状态](https://github.com/facebookresearch/schedule_free)、[Cawley 与 Talbot 的模型选择偏差研究](https://www.jmlr.org/papers/v11/cawley10a.html)、[Bengio 与 Grandvalet 的交叉验证方差研究](https://jmlr.org/papers/v5/grandvalet04a.html)。这些来源用于说明判断范围，未被当作本次阈值或配置最优的证明。
 
+## 2026-11-27 预处理参数记录修复
+
+用户授权先修复参数记录，核实对预测、指标和 W0 的影响，再排查 Bioresponse；禁止重新训练或改变配置，补充实验须弹窗确认。本次序列化修复与参数重建不调用模型推断。
+
+`common.jsonable` 原实现只记录已经遇到的对象地址，数组转换产生的临时列表可能释放并复用地址，导致后续数组被错误写成 `$ref`。修复在一次序列化期间同时保存对象及其路径，防止地址重用；真实共享对象和循环引用仍可记录。参数记录新增结构检查以及 `category_missing_indices`，用于区分缺失类别和字面字符串 `"nan"`。评价入口复用已有折前检查记录版本与结构，避免继续使用不完整参数记录。相关源码为 [common.py](../src/nanopretrain/common.py)、[real_data.py](../src/nanopretrain/real_data.py)及[evaluation.py](../src/nanopretrain/evaluation.py)。
+
+修复前新增检查复现两处错误（2 项失败、6 项通过）；修复后 9 项相关测试全部通过。检查覆盖不同数组的值、真实循环引用、配置身份、上下文预处理、缺失与未知类别。未执行包含训练的测试或新的模型评价，实际记录见 [tests.json](../runs/preprocessing-repair-20261127/tests.json)。
+
+在本地执行 `.venv-local/Scripts/python.exe scripts/rebuild_preprocessing_records.py --output runs/preprocessing-repair-20261127`，读取原始数据、已保存的上下文与查询行号、归档旧源码和现有预测。全部准备核验通过后执行同一命令追加 `--apply`，仅替换正式折结果中的 `preprocessing` 字段。原记录逐文件备份，修复前后哈希及来源保存在[清单](../runs/preprocessing-repair-20261127/manifest.json)。
+
+| 核验内容 | 实际结果 |
+|---|---|
+| 参数记录 | 全部 38 项、594 折重建并应用；原记录完整保留 |
+| 模型输入 | 在同一本地依赖环境中，归档旧源码与修复源码重建的上下文、查询输入逐位相同；保存逐折输入哈希 |
+| 已有预测 | 594 个预测文件、2,572,316 条逐折预测全部核对原哈希、行号与标签；文件保持不变 |
+| 指标 | 全部从原预测重新计算，最大差异 0；二分类宏平均 0.8018909476498676、多分类宏平均 0.3260952904294353 均不变 |
+| W0 | 文件 SHA-256 仍为 `c7ae1a4e836262cae4e17ca2890ad41463b2542908f4333c9d7ecb4f5c2b2ed0`，没有加载、更新或重新保存权重 |
+| 配置与数据身份 | 原训练配置身份、生成器完整快照、合成与真实数据身份全部一致 |
+| 历史产物 | 原训练源码归档、W0 登记和已有评价汇总等受保护文件全部保持原哈希 |
+
+这些证据与原评价代码顺序一致：模型使用预处理后的数组完成预测并保存，随后才将参数写入 JSON。因此，本次记录错误没有改变已保存的预测、指标或 W0。该结论针对参数记录缺陷；不替代对 Bioresponse 预测异常的独立排查。完整核验为 [audit.json](../runs/preprocessing-repair-20261127/audit.json)。正式折 JSON 为修复后的记录，已发布的旧归档通过单独修正附件更新，保留历史文件。
+
+全部原始资料、权重、预测和源码均在本地，并已经归档至私有 GitHub Release。原 SSH 连接当前关闭，不影响本地修复；本轮不要求用户重新开启实例。Bioresponse 的已有输入检查发现：异常折上下文的 D193 是值约 0.043 的非零常量列，其他八折没有非零常量列。结合官方 `std + 1e-20` 的归一化公式，浮点舍入误差放大是待验证的具体机制。用户已经确认本地数值对照，授权仅覆盖已有输入的归一化运算，不加载 W0、不重新预测、不训练、不修改正式配置或结果；对照已在独立目录启动，原模型归一化实现保持不变。
+
 ## 实验登记内容
 
 每次实际实验登记目标、开始与结束状态、运行标识和路径、官方代码及本地版本、实际配置、输入与划分、随机种子、选择依据、权重、预测、指标和分析。运行失败或中止时保留原因、已完成范围与实际产物。

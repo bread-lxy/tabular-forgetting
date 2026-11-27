@@ -79,10 +79,45 @@ class ContextPreprocessor:
         return result
 
     def metadata(self):
-        return jsonable({"columns": self.columns, "categorical": self.categorical,
-                         "numeric_statistics": getattr(self.numeric_imputer, "statistics_", []),
-                         "categories": getattr(self.category_encoder, "categories_", []),
-                         "unknown_and_missing_category": -1})
+        categories = getattr(self.category_encoder, "categories_", [])
+        result = jsonable({"schema_version": 2, "columns": self.columns,
+                           "categorical": self.categorical,
+                           "numeric_statistics": getattr(self.numeric_imputer, "statistics_", []),
+                           "categories": categories,
+                           # Distinguish missing np.nan from a literal category named "nan".
+                           "category_missing_indices": [np.flatnonzero(pd.isna(values)).tolist()
+                                                        for values in categories],
+                           "unknown_and_missing_category": -1})
+        validate_preprocessing_metadata(result)
+        return result
+
+
+def validate_preprocessing_metadata(metadata):
+    """Reject incomplete parameter records before writing or reusing a fold."""
+    if metadata.get("schema_version") != 2:
+        raise ValueError("Preprocessing metadata must be rebuilt with schema_version=2")
+    columns, categorical = metadata["columns"], metadata["categorical"]
+    if (not isinstance(columns, list) or not all(isinstance(x, str) for x in columns)
+            or len(set(columns)) != len(columns) or not isinstance(categorical, list)
+            or len(categorical) != len(columns) or not all(type(x) is bool for x in categorical)):
+        raise ValueError("Invalid preprocessing column schema")
+    statistics = metadata["numeric_statistics"]
+    if (not isinstance(statistics, list) or len(statistics) != categorical.count(False)
+            or not all(type(x) in (int, float) and np.isfinite(x) for x in statistics)):
+        raise ValueError("Invalid numeric preprocessing statistics")
+    categories, missing = metadata["categories"], metadata["category_missing_indices"]
+    if (not isinstance(categories, list) or not isinstance(missing, list)
+            or len(categories) != sum(categorical) or len(missing) != len(categories)):
+        raise ValueError("Invalid categorical preprocessing parameters")
+    for values, indices in zip(categories, missing):
+        if (not isinstance(values, list) or not values
+                or not all(type(x) in (str, int, float, bool) for x in values)
+                or not isinstance(indices, list) or len(indices) != len(set(indices))
+                or not all(type(i) is int and 0 <= i < len(values) and values[i] == "nan"
+                           for i in indices)):
+            raise ValueError("Invalid category values or missing-category indices")
+    if metadata["unknown_and_missing_category"] != -1:
+        raise ValueError("Unexpected missing/unknown category encoding")
 
 
 def real_identity(cfg):

@@ -39,8 +39,10 @@ def jsonable(value, _seen=None, _path="$"):
     # Upstream RandomChoiceFactory holds a reference to its own activation list.
     # Preserve that graph in metadata without recursing indefinitely.
     if id(value) in _seen:
-        return {"$ref": _seen[id(value)]}
-    _seen[id(value)] = _path
+        return {"$ref": _seen[id(value)][1]}
+    # Keep the object alive until this serialization finishes. Array.tolist()
+    # creates temporary lists whose ids could otherwise be reused by later arrays.
+    _seen[id(value)] = (value, _path)
     if isinstance(value, dict):
         return {str(k): jsonable(v, _seen, f"{_path}/{k}") for k, v in value.items()}
     if isinstance(value, (list, tuple)):

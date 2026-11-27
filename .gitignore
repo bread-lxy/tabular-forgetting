@@ -38,6 +38,8 @@ scratch/
 *.jsonl
 /DataSet/pretraining/
 /DataSet/real38/
+/runs/preprocessing-repair-*/originals/
+/runs/preprocessing-repair-*/corrected/
 
 # Local credentials and editor / document temporary files
 .env

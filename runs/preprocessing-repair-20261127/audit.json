@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "status": "applied_and_verified",
+  "run": "runs/pretrain-42-finite",
+  "W0_sha256": "c7ae1a4e836262cae4e17ca2890ad41463b2542908f4333c9d7ecb4f5c2b2ed0",
+  "config_identity": "d3d7d7a3d1e301b2b553f6b5f0edc2370f605969a11e8c00e80a0fc72db51855",
+  "generator_snapshot_equal": true,
+  "synthetic_data_identity": "13f1b50f0f081e4960a07aaaf3a560ec532c7e7f33947c1360f928893c173e3b",
+  "real_data_identity": "f5c125950ff1b9174b40155fa55209f3c497ffe655b329907ec24151eb6bb49b",
+  "repair_source_identity": "b71b3d4d0c685872fa687115b431e3825e930a00437a84a07970a5002b56acdb",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.9.1"
+  },
+  "model_inference_calls": 0,
+  "training_updates": 0,
+  "folds": 594,
+  "query_predictions": 2572316,
+  "max_metric_difference": 0.0,
+  "old_and_new_transformed_inputs_equal": true,
+  "macro_means": {
+    "log_loss": 0.3260952904294353,
+    "roc_auc": 0.8018909476498676
+  },
+  "repair_manifest": "runs/preprocessing-repair-20261127/manifest.json",
+  "repair_manifest_sha256": "838d66f8c0bbcdb56031bfd4c720d025a41bc4282a680375e93c3e5e23251777",
+  "all_prediction_files_unchanged": true,
+  "all_original_nonpreprocessing_fields_unchanged": true,
+  "all_protected_files_unchanged": true,
+  "original_records_retained": true
+}

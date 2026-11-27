@@ -1,0 +1,18 @@
+{
+  "command": ".venv-local/Scripts/python.exe -m pytest tests/test_provenance.py tests/test_real_data.py -q --tb=short",
+  "before_fix": {
+    "passed": 6,
+    "failed": 2,
+    "pytest_seconds": 18.9,
+    "failed_tests": [
+      "test_array_metadata_preserves_distinct_values",
+      "test_context_only_preprocessing_and_empty_columns"
+    ]
+  },
+  "after_fix": {
+    "passed": 9,
+    "failed": 0,
+    "pytest_seconds": 5.78
+  },
+  "scope": "Serialization and preprocessing unit tests only; no training or model inference."
+}
