@@ -55,6 +55,8 @@ W0 为固定 1,000 张验证表上十输出交叉熵最低的第 500,000 步，�
 
 参数修正包和两份清单已添加至原 Release，三份新增附件的服务器大小与 SHA-256 全部核对一致，下载说明已更新。完整原附件保留；新用户解压原归档后再应用 `preprocessing-correction-20261127.tar.gz`。发布证据见[publication-audit.json](runs/delivery-metadata-20261127/publication-audit.json)。
 
+参数记录修复提交为 `bf95f62`，常量列修复及 CPU 核验提交为 `d08ec15`，均已推送。Release 说明已明确原成绩属于原实现、推断对照延期，并链接修复代码；回读核验见[发布记录](runs/normalization-fix-20261127/publication-audit.json)。
+
 ## 证据与资料入口
 
 | 内容 | 入口 |
