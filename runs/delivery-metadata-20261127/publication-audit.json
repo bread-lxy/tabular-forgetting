@@ -1,0 +1,26 @@
+{
+  "release": "https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126",
+  "all_sizes_and_hashes_verified": true,
+  "assets": [
+    {
+      "file": "preprocessing-correction-20261127.tar.gz",
+      "bytes": 1886358,
+      "sha256": "b19e1310c129fb59c001bf2e9f39d2ed2242ef9fcafed0ad7fab867037587807",
+      "asset_id": 800696113
+    },
+    {
+      "file": "metadata-correction-manifest-20261127.json",
+      "bytes": 279646,
+      "sha256": "24e1de5958d27013a4a4dd2f53dfd976fd99973412a7b8f06c27bca58e37b742",
+      "asset_id": 800696141
+    },
+    {
+      "file": "metadata-correction-SHA256SUMS-20261127.txt",
+      "bytes": 218,
+      "sha256": "3ab821fb6ac428d6d32cd815e98fd250acfc35de4870bb0952bb965a16cc486c",
+      "asset_id": 800696110
+    }
+  ],
+  "release_notes_verified": true,
+  "release_asset_count": 13
+}

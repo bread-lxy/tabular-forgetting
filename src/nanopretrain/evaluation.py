@@ -15,6 +15,12 @@ from .real_data import ContextPreprocessor, real_identity, validate_preprocessin
 from .training import load_inference
 
 
+def prediction_code_identity():
+    base = Path(__file__).parent
+    return digest({name: file_hash(base / name) for name in
+                   ("evaluation.py", "model.py", "real_data.py", "vendor/nanotabpfn/model.py")})
+
+
 def evaluate_final(cfg, run_dir, evaluation_root, real_root, output_dir, device="cuda"):
     run, output = Path(run_dir), Path(output_dir)
     if read_json(run / "status.json")["status"] != "completed":
@@ -25,10 +31,12 @@ def evaluate_final(cfg, run_dir, evaluation_root, real_root, output_dir, device=
     if record["identity"]["preflight"]:
         raise ValueError("Disposable preflight weights cannot be evaluated as W0")
     output.mkdir(parents=True, exist_ok=True)
-    result_identity = {"W0_sha256": record["sha256"], "config": digest(cfg)}
+    result_identity = {"W0_sha256": record["sha256"], "config": digest(cfg),
+                       "prediction_code": prediction_code_identity()}
     identity_file = output / "identity.json"
     if identity_file.exists() and read_json(identity_file) != result_identity:
-        raise ValueError("Evaluation directory belongs to a different model or protocol")
+        raise ValueError("Existing evaluation uses different weights, configuration, or prediction code; "
+                         "use a new output directory")
     write_json(identity_file, result_identity)
     model = make_model(cfg, device)
     load_inference(model, run / "W0.pt")

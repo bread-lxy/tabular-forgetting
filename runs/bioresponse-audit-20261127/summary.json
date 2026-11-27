@@ -1,0 +1,55 @@
+{
+  "device": "cpu",
+  "torch_version": "2.9.1+cpu",
+  "source_model_sha256": "a295d6779c5ecbd84534c0ae670fa69e3e9b22d095505cedcbe47d6e5dba33cb",
+  "model_loaded": false,
+  "model_predictions": 0,
+  "training_updates": 0,
+  "scope": "FP32 normalization arithmetic only; diagnostic correction is not installed in model code",
+  "folds": 594,
+  "affected_folds": 6,
+  "affected_tasks": [
+    363620,
+    363711
+  ],
+  "nonconstant_columns_bitwise_equal": true,
+  "seconds": 59.951569500000915,
+  "affected": [
+    {
+      "task_id": 363620,
+      "repeat": 0,
+      "fold": 0,
+      "columns": 1
+    },
+    {
+      "task_id": 363711,
+      "repeat": 0,
+      "fold": 2,
+      "columns": 1
+    },
+    {
+      "task_id": 363711,
+      "repeat": 1,
+      "fold": 1,
+      "columns": 1
+    },
+    {
+      "task_id": 363711,
+      "repeat": 3,
+      "fold": 1,
+      "columns": 1
+    },
+    {
+      "task_id": 363711,
+      "repeat": 5,
+      "fold": 1,
+      "columns": 1
+    },
+    {
+      "task_id": 363711,
+      "repeat": 7,
+      "fold": 1,
+      "columns": 1
+    }
+  ]
+}

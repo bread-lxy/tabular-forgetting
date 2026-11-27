@@ -102,6 +102,8 @@ python scripts/package_preparation.py --output runs/preparation-20261125/bundles
 
 2026-11-26，正式训练完成 500,000 次更新并导出 W0。最终评价沿用已验收的 FP32、确定性计算和可扩展显存分配设置，启动命令及实际环境变量保存在 [final-evaluation-launch.json](../runs/pretrain-42-finite/final-evaluation-launch.json)。监控入口为 `runs/pretrain-42-finite/operations/monitor_evaluation.py`；它读取实际评价进程、GPU、折数和日志。正式训练与评价均读取已部署的数据和依赖。
 
+2026-11-27，原实例连接不可用。用户明确禁止使用本机 GPU，要求先完成本地可验证的修复。本次继续使用 `.venv-local` 的 PyTorch `2.9.1+cpu`，没有安装或变更依赖。常量列归一化修复通过 14 项 CPU 测试及 594 折数值检查，没有读取 W0 权重到模型、执行预测或训练；[核验记录](../runs/normalization-fix-20261127/audit.json)。既有 GPU 验收仅对应原实现，修复实现尚未进行 GPU 验收和 W0 推断对照。
+
 ## 已有资源记录
 
 以下是原工作区保存的历史实查结果，日期表示记录所对应的检查时间。本次准备工作完成本地资料核查。

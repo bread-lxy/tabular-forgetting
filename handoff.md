@@ -8,6 +8,8 @@
 
 用户最新要求为修复预处理参数记录、核实预测/指标/W0 是否受影响、更新产物及交接，再排查 Bioresponse 异常折。禁止重新训练或改变配置，补充实验先弹窗确认。参数记录修复已完成本地应用和核验：594 折新旧预处理输入逐位一致，原预测文件哈希不变，指标复算最大差异 0，W0 哈希不变；详见[修复记录](experiment/results.md#2026-11-27-预处理参数记录修复)及[核验](runs/preprocessing-repair-20261127/audit.json)。全部历史资料、权重和预测均已保存在本地及私有 GitHub Release，不依赖远端实例才能开展修复。
 
+最新决定：远端目前不可用，用户明确禁止使用本机 GPU，要求先完成可以修复和验证的部分。常量列归一化修复已安装在本地适配层，14 项 CPU 测试及全部 594 折归一化检查通过；没有加载 W0、重新预测或训练。8 折 W0 推断对照延期，当前没有执行授权；待用户另行决定和提供合适资源。当前交付为参数记录修复、数值修复及 CPU 证据，预测效果验证尚未完成。
+
 本次运行目录为 `runs/pretrain-42-finite`。50 万步完整恢复状态、W0、全部训练日志、验证记录、2,000 张停止确认表及全部评价产物已取回本地，备份 SHA-256 核验通过。评价输出为该目录下的 `final-evaluation`。训练和评价进程均已结束；接续检查实际产物与发布状态。
 
 私有 [Release：nanotabpfn-w0-20261126](https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126) 已于 09:50:39 发布。共 10 份附件，1,984,683,693 字节；服务器返回的大小和 SHA-256 全部与本地一致。附件位于本地 `runs/delivery-20261126/`，具体内容见[清单](runs/delivery-20261126/manifest.json)、[归档核验](runs/delivery-20261126/packaging-audit.json)和[发布核验](runs/delivery-20261126/publication-audit.json)。Release 标签指向附件清单提交 `e847c81e231f10a4037e6dfab99c877f6e8d14e7`，发布核验记录由后续提交保存。
@@ -39,15 +41,19 @@ W0 为固定 1,000 张验证表上十输出交叉熵最低的第 500,000 步，�
 
 ## 环境与接续操作
 
-新实例为 `root@connect.westb.seetacloud.com:49115`，本机别名 `nano1`；项目根目录为 `/root/autodl-tmp/nanotabpfn-pretraining-20261125`，解释器为 `.venv/bin/python`。实际为 RTX 4090 24GB、驱动 595.71.05、Ubuntu 22.04.5、Python 3.12.3、25 个 CPU 配额和 90GiB 内存。完整依赖、官方源码、合成数据、真实数据及官方划分均已部署并通过离线验收。未连接历史服务器。
-
-在远端项目根目录执行 `.venv/bin/python runs/pretrain-42-finite/operations/monitor_evaluation.py`，读取评价进程、已完成折数、GPU 与日志，并保存到 `evaluation-monitor.jsonl`。启动记录为 `final-evaluation-launch.json`，输出日志为 `runs/launch-logs/pretrain-42-finite-evaluation.log`。发生中断时先检查实际原因；评价入口会校验并复用同一输出目录下已完成的折。
+正式训练所用实例为 `root@connect.westb.seetacloud.com:49115`，本机别名 `nano1`；项目根目录为 `/root/autodl-tmp/nanotabpfn-pretraining-20261125`。其历史验收为 RTX 4090 24GB、Ubuntu 22.04.5、Python 3.12.3，完整配置与环境记录保留。当前连接不可用，本轮按用户决定不再连接远端或使用本机 GPU。本地 `.venv-local` 的 PyTorch 为 `2.9.1+cpu`。原 GPU 验收对应原源码，本次修复尚无 GPU 验收。
 
 原训练和最终预测已经完成。当前审阅建议为：W0 可用于本配置下的受控微调与遗忘比较，但不能宣称所有任务均已充分学习或训练已达到最优；用户尚未接受这个建议。最终停止依据计算正确，收益仍在持续减小；最后 100,000 步的全局改善为 0.474%，MLP 因果分支仍改善 0.852%。hiva_agnostic 差于上下文类别频率参照，kddcup09_appetency 多数折接近随机排序，Amazon 与 Diabetes130US 的排序能力弱，Bioresponse 有单折明显异常，MIC 的多个少数类别没有默认分类召回。完整任务保留，不据此擅自筛选或开始新实验。
 
 参数记录问题已经修复：`common.jsonable` 在一次序列化期间保留所登记对象，避免临时列表地址重用；参数记录采用 `schema_version=2` 并验证结构。全部 594 折仅更新 `preprocessing` 字段，原记录保留于 `runs/preprocessing-repair-20261127/originals/`，修复记录与文件哈希见[清单](runs/preprocessing-repair-20261127/manifest.json)。相关 9 项测试通过，没有训练或重新预测。已发布旧归档需配合本次修正附件使用，保留原始版本。
 
-Bioresponse 排查发现异常折独有一列非零常量 D193（1,000 个上下文值均约 0.043），其余八折无非零常量列；官方均值/标准差归一化可能放大浮点舍入误差。用户已弹窗确认本地数值对照，授权不涉及加载 W0、重新预测、训练或配置变更。数值对照已在 `runs/bioresponse-audit-20261127/` 启动，原模型归一化实现保持不变。原 SSH 当前关闭；用户已指出可使用本地与 GitHub 资料，目前不要求重新开启实例。
+用户批准的本地数值诊断已完成全部 594 折：Bioresponse 异常折 D193 的 FP32 均值误差被 `1e-20` 除数放大，1,000 行常量上下文被归一化为 -100，准确常量统计应得到 0。MIC 的 5 个最差折也出现同类错误（KFK_BLOOD，中位数填补后为 1.4 或 1.8，错误归一化为 +100）。CPU 范围内共 6 折复现，所有非常量列在修正前后逐位一致。详见[数值诊断](experiment/results.md#2026-11-27-bioresponse-归一化数值诊断)及[实际结果](runs/bioresponse-audit-20261127/summary.json)。该错误与异常预测对应，恢复预测效果的程度尚未测量。
+
+按用户最新要求，已在 [model.py](src/nanopretrain/model.py) 增加常量列的准确均值和零标准差处理，保留原 epsilon、截断范围、全部特征及线性层参数。官方 vendor 文件原样保留，参数名称、数量、初始数值和随机数状态均与官方构造一致。实际修复通过 [14 项测试](runs/normalization-fix-20261127/tests.xml)及[594 折检查](runs/normalization-fix-20261127/audit.json)，原权重、预测与汇总文件哈希均不变；修复源码身份为 `aaf2c3f9eb73c4a6e92edff8899eba3c89e1cc17111a0947e94465eb86f3a529`。评价入口新增预测源码身份检查，拒绝在原结果目录中混入修复后计算。
+
+延期的 8 折对照为 6 个异常折及两个正常折，保持原数据、划分、全部特征、FP32 与查询批量 128。入口 [verify_w0_predictions.py](runs/bioresponse-audit-20261127/verify_w0_predictions.py)仅准备、未执行；范围和延期状态见[inference-plan.json](runs/bioresponse-audit-20261127/inference-plan.json)。后续若采用修复后的推断，W0 与后续权重必须使用同一归一化实现进行比较；不能直接用原 W0 成绩计算遗忘量。重新评价的范围仍需用户决定。
+
+参数修正包和两份清单已添加至原 Release，三份新增附件的服务器大小与 SHA-256 全部核对一致，下载说明已更新。完整原附件保留；新用户解压原归档后再应用 `preprocessing-correction-20261127.tar.gz`。发布证据见[publication-audit.json](runs/delivery-metadata-20261127/publication-audit.json)。
 
 ## 证据与资料入口
 

@@ -8,10 +8,36 @@ from .common import configure_torch, seed_cpu, task_seeds
 from .vendor.nanotabpfn.model import NanoTabPFNModel
 
 
+def normalize_features(x, context_rows):
+    """Official normalization with exact statistics for constant context columns."""
+    x = x.unsqueeze(-1)
+    context = x[:, :context_rows]
+    mean = torch.mean(context, dim=1, keepdims=True)
+    std = torch.std(context, dim=1, keepdims=True) + 1e-20
+    constant = context.amin(dim=1, keepdim=True) == context.amax(dim=1, keepdim=True)
+    # A constant's mean is its value and its standard deviation is exactly zero.
+    # Avoid amplifying reduction-rounding error by the original tiny epsilon.
+    mean = torch.where(constant, context[:, :1], mean)
+    std = torch.where(constant, torch.full_like(std, 1e-20), std)
+    return torch.clip((x - mean) / std, min=-100, max=100)
+
+
+class ConstantSafeFeatureEncoder(torch.nn.Module):
+    """Reuse the official learned linear layer without changing its state keys."""
+    def __init__(self, linear_layer):
+        super().__init__()
+        self.linear_layer = linear_layer
+
+    def forward(self, x, train_test_split_index):
+        return self.linear_layer(normalize_features(x, train_test_split_index))
+
+
 def make_model(cfg, device="cpu"):
     configure_torch()
     seed_cpu(task_seeds(cfg["seed"], "model"))
-    return NanoTabPFNModel(**cfg["model"]).float().to(device)
+    model = NanoTabPFNModel(**cfg["model"])
+    model.feature_encoder = ConstantSafeFeatureEncoder(model.feature_encoder.linear_layer)
+    return model.float().to(device)
 
 
 def make_optimizer(model, cfg):

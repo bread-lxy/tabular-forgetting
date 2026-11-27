@@ -1,0 +1,74 @@
+{
+  "status": "deferred_remote_unavailable_local_gpu_prohibited",
+  "user_decision": "Complete CPU-verifiable repairs now; do not use the local GPU. W0 inference remains unapproved and unexecuted.",
+  "inference_executed": false,
+  "W0_sha256": "c7ae1a4e836262cae4e17ca2890ad41463b2542908f4333c9d7ecb4f5c2b2ed0",
+  "folds": [
+    [
+      363620,
+      0,
+      0
+    ],
+    [
+      363620,
+      0,
+      1
+    ],
+    [
+      363711,
+      0,
+      0
+    ],
+    [
+      363711,
+      0,
+      2
+    ],
+    [
+      363711,
+      1,
+      1
+    ],
+    [
+      363711,
+      3,
+      1
+    ],
+    [
+      363711,
+      5,
+      1
+    ],
+    [
+      363711,
+      7,
+      1
+    ]
+  ],
+  "variants": [
+    "original_official_forward",
+    "exact_constant_statistics_only"
+  ],
+  "precision": "fp32",
+  "query_batch_size": 128,
+  "training_updates": 0,
+  "formal_artifacts_overwritten": false,
+  "candidate_status": "constant-column correction installed in the local adapter and verified on CPU; effect on W0 predictions remains unmeasured",
+  "cpu_verification": "runs/normalization-fix-20261127/audit.json",
+  "resource_evidence": {
+    "local_gpu": "RTX 4060 Laptop GPU",
+    "local_gpu_total_MiB": 8188,
+    "local_system_memory_bytes": 16780480512,
+    "local_free_memory_KiB_observed": 2286208,
+    "original_max_dimension_gpu_acceptance_GiB": 17.331,
+    "proposed_gpu_memory_GiB": 24
+  },
+  "checks": [
+    "Reproduce stored original predictions and record numerical differences",
+    "Compare original and corrected predictions on identical rows",
+    "Keep all features and context/query membership",
+    "Verify W0 and parameter tensors unchanged",
+    "Inspect paired normal-fold controls",
+    "Record CUDA normalization arithmetic as well as resulting probabilities"
+  ]
+}
