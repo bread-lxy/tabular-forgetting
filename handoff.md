@@ -44,6 +44,8 @@
 
 当前代码的 `make_model` 已使用常量列修复，原正式预测使用修复前代码。后续 W0 与微调权重必须使用同一预测实现、相同评价上下文和查询记录；不得直接将原 W0 成绩与修复后微调成绩作差来解释遗忘。与用户确认延期的 8 折推断对照及后续基线评价范围后，再在获准环境执行并独立保存。使用同一 W0 重新评价不更新权重；重新预训练才会产生新的 W0，两者须明确区分。
 
+2026-12-04 按用户要求完成[官方论文结果核对](related_work/nanotabpfn-pretraining.md#2026-12-04-官方论文结果核对)。原文只评价抽样到 200 行的 diabetes、blood-transfusion-service-center、Amazon_employee_access 三项，官方末段 AUC 约为 0.82–0.83、0.67–0.68、0.55–0.56；本项目原 W0 为 0.832402、0.740041、0.584547。模型、上下文、划分、预处理和汇总方式不同，尚不能宣称完成官方性能复现。官方论文的“20 次重复”与固定代码的固定五折、多模型种子也有区别。该核对仅读取原文和已有结果，没有新增实验或推断授权。
+
 本次运行目录为 `runs/pretrain-42-finite`。50 万步完整恢复状态、W0、全部训练日志、验证记录、2,000 张停止确认表及全部评价产物已取回本地，备份 SHA-256 核验通过。评价输出为该目录下的 `final-evaluation`。训练和评价进程均已结束；接续检查实际产物与发布状态。
 
 私有 [Release：nanotabpfn-w0-20261126](https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126) 于 2026-11-26 初次发布 10 份附件，1,984,683,693 字节；服务器返回的大小和 SHA-256 全部与本地一致。2026-11-27 追加参数记录修正包及两份清单，共 13 份附件，发布核验已保存。本地原附件为 `runs/delivery-20261126/`，修正附件为 `runs/delivery-metadata-20261127/`；具体见[原清单](runs/delivery-20261126/manifest.json)、[原发布核验](runs/delivery-20261126/publication-audit.json)和[修正发布核验](runs/delivery-metadata-20261127/publication-audit.json)。仅从 Git 克隆无法取得被忽略的大文件；本地缺失时从 Release 恢复，解压原归档后应用参数修正包并核对哈希。Release 标签指向原附件清单提交 `e847c81e231f10a4037e6dfab99c877f6e8d14e7`，最新修复代码位于 `codex/pretrain-42` 分支。
