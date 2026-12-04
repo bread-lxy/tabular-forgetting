@@ -1,0 +1,8 @@
+{
+  "file": "input-data.tar.gz",
+  "bytes": 296934183,
+  "sha256": "6cb9c8ac3cd5a9e0f2f86886011fff877b934f2fa50abf3532735e52cc0a3531",
+  "files": 1715,
+  "W0_weights_included": false,
+  "train_or_validation_tables_included": false
+}

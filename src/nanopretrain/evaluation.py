@@ -9,10 +9,8 @@ from sklearn.metrics import log_loss, roc_auc_score
 import torch
 
 from .common import digest, file_hash, read_json, write_json
-from .data import FixedTables
 from .model import evaluate_tables, make_model, predict_logits
 from .real_data import ContextPreprocessor, real_identity, validate_preprocessing_metadata, verify_real_task
-from .training import load_inference
 
 
 def prediction_code_identity():
@@ -22,6 +20,9 @@ def prediction_code_identity():
 
 
 def evaluate_final(cfg, run_dir, evaluation_root, real_root, output_dir, device="cuda"):
+    from .data import FixedTables
+    from .training import load_inference
+
     run, output = Path(run_dir), Path(output_dir)
     if read_json(run / "status.json")["status"] != "completed":
         raise ValueError("Final testing requires completion and a selected W0")
@@ -45,6 +46,17 @@ def evaluate_final(cfg, run_dir, evaluation_root, real_root, output_dir, device=
         result = evaluate_tables(model, test, device)
         result["data_identity"] = test.manifest["identity"]
         write_json(output / "synthetic_test.json", result)
+    return evaluate_real_model(cfg, model, real_root, output, device)
+
+
+def evaluate_real_model(cfg, model, real_root, output_dir, device="cuda"):
+    """Evaluate an already loaded model with the unchanged fixed real-task protocol.
+
+    The caller must verify the output directory's model/configuration identity
+    before resuming existing folds. This function never loads or updates W0.
+    """
+    output = Path(output_dir)
+    output.mkdir(parents=True, exist_ok=True)
     real_root = Path(real_root)
     suite = read_json(real_root / "manifest.json")
     if not suite["complete"] or suite["protocol_identity"] != real_identity(cfg):

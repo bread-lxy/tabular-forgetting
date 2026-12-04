@@ -1,0 +1,7 @@
+{
+  "real_evaluation_body_unchanged_from_pre_refactor_commit": "c046bfb",
+  "archived_original_difference": "Existing preprocessing metadata validation on resuming completed folds only",
+  "related_cpu_tests_passed": 10,
+  "W0_inference_performed": false,
+  "local_gpu_inference_performed": false
+}
