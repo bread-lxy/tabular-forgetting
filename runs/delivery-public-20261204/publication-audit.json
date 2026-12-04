@@ -1,0 +1,33 @@
+{
+  "release": "https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126",
+  "results_commit": "6b62a941cfa95989f958d7115c9d254edf6a00be",
+  "all_sizes_and_hashes_verified": true,
+  "assets": [
+    {
+      "file": "public-checkpoint-evaluation-20261204.tar.gz",
+      "bytes": 111071139,
+      "sha256": "db25918c026e86ef8a2c7bc6a5d57a9c9804959bfe84d6b79e0edf6f938bdf01",
+      "asset_id": "RA_kwDOV5mGG84xl5JR",
+      "url": "https://github.com/bread-lxy/tabular-forgetting/releases/download/nanotabpfn-w0-20261126/public-checkpoint-evaluation-20261204.tar.gz"
+    },
+    {
+      "file": "public-evaluation-manifest-20261204.json",
+      "bytes": 539362,
+      "sha256": "5d0896424cfcc60109ced673751cc38a9f3a0f0e5c5859464d210042aee73f69",
+      "asset_id": "RA_kwDOV5mGG84xl5JX",
+      "url": "https://github.com/bread-lxy/tabular-forgetting/releases/download/nanotabpfn-w0-20261126/public-evaluation-manifest-20261204.json"
+    },
+    {
+      "file": "public-evaluation-SHA256SUMS-20261204.txt",
+      "bytes": 220,
+      "sha256": "652b924cc977284cf82ddc0f19e874917b9da4cfdeab7b3e55a4bb0061460fc2",
+      "asset_id": "RA_kwDOV5mGG84xl5JJ",
+      "url": "https://github.com/bread-lxy/tabular-forgetting/releases/download/nanotabpfn-w0-20261126/public-evaluation-SHA256SUMS-20261204.txt"
+    }
+  ],
+  "original_13_assets_unchanged": true,
+  "release_asset_count": 16,
+  "release_notes_verified": true,
+  "committed_delivery_files_checked": 44,
+  "committed_delivery_file_bytes_match_archive_manifest": true
+}

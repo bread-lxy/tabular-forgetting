@@ -310,6 +310,8 @@ python scripts/plot_public_comparison.py --comparison runs/public-evaluation-202
 
 全部原始预测、公开权重、配置身份、源码、日志及环境位于 `runs/public-evaluation-20261204/public-reference-20261204/`；[逐任务结果](../runs/public-evaluation-20261204/comparison/task_comparison.csv)、[逐折结果](../runs/public-evaluation-20261204/comparison/fold_metrics.csv)、[类别召回](../runs/public-evaluation-20261204/comparison/task_class_recall.csv)、[已知异常折分组](../runs/public-evaluation-20261204/comparison/known_issue_fold_comparison.csv)、[二分类概率检查](../runs/public-evaluation-20261204/comparison/binary_probability_diagnostics.csv)及[汇总](../runs/public-evaluation-20261204/comparison/summary.json)保存至 `comparison/`。全量图为[二分类 AUC](../runs/public-evaluation-20261204/comparison/binary_comparison.png)及[多分类 log loss](../runs/public-evaluation-20261204/comparison/multiclass_comparison.png)，同目录含 PDF。
 
+完成结果提交 `6b62a941cfa95989f958d7115c9d254edf6a00be` 已推送。完整归档 `public-checkpoint-evaluation-20261204.tar.gz` 为 111,071,139 字节，SHA-256 为 `db25918c026e86ef8a2c7bc6a5d57a9c9804959bfe84d6b79e0edf6f938bdf01`，2,251 个归档文件逐个校验通过。归档和两份清单已经追加至原私有 Release，三份服务器附件的大小与哈希全部匹配，原 13 份附件保持不变；[发布核验](../runs/delivery-public-20261204/publication-audit.json)。
+
 ## 实验登记内容
 
 每次实际实验登记目标、开始与结束状态、运行标识和路径、官方代码及本地版本、实际配置、输入与划分、随机种子、选择依据、权重、预测、指标和分析。运行失败或中止时保留原因、已完成范围与实际产物。
