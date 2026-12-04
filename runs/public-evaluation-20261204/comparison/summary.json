@@ -1,0 +1,76 @@
+{
+  "real": {
+    "binary": {
+      "tasks": 30,
+      "W0_wins": 20,
+      "public_wins": 10,
+      "ties": 0,
+      "W0": {
+        "roc_auc": 0.8018909476498676,
+        "log_loss": 0.32583375972329365,
+        "accuracy": 0.8579734072368694,
+        "balanced_accuracy": 0.6545029301077643
+      },
+      "public": {
+        "roc_auc": 0.7983164653892628,
+        "log_loss": 0.3917443694348151,
+        "accuracy": 0.8271231484865785,
+        "balanced_accuracy": 0.6499846350040694
+      }
+    },
+    "multiclass": {
+      "tasks": 8,
+      "W0_wins": 5,
+      "public_wins": 3,
+      "ties": 0,
+      "W0": {
+        "log_loss": 0.3260952904294353,
+        "accuracy": 0.8838354067283052,
+        "balanced_accuracy": 0.6712505377575582
+      },
+      "public": {
+        "log_loss": 0.3427161615180303,
+        "accuracy": 0.8840586064923117,
+        "balanced_accuracy": 0.6770968717228416
+      }
+    }
+  },
+  "synthetic": {
+    "ce10": {
+      "public": 0.8068289089784958,
+      "W0_saved": 0.7872751110156533,
+      "public_minus_W0": 0.01955379796284251,
+      "paired_difference_standard_error": 0.002307148898973778
+    },
+    "ce_actual_classes": {
+      "public": 0.8067925738352351,
+      "W0_saved": 0.7872467351756058,
+      "public_minus_W0": 0.019545838659629226,
+      "paired_difference_standard_error": 0.002307245276320013
+    },
+    "accuracy": {
+      "public": 0.6663809988796711,
+      "W0_saved": 0.6703991175293923,
+      "public_minus_W0": -0.004018118649721146,
+      "paired_difference_standard_error": 0.000633222296571828
+    }
+  },
+  "W0_inference_performed": false,
+  "known_normalization_issue_retained": true,
+  "descriptive_mean_difference_diagnostics": {
+    "binary": {
+      "task_id": 363683,
+      "share_of_summed_public_minus_W0_log_loss": 0.914766671655982,
+      "other_tasks": 29,
+      "other_tasks_W0_log_loss": 0.3338162971234436,
+      "other_tasks_public_log_loss": 0.33962779433609513
+    },
+    "multiclass": {
+      "task_id": 363711,
+      "share_of_summed_public_minus_W0_log_loss": 0.9107655150594897,
+      "other_tasks": 7,
+      "other_tasks_W0_log_loss": 0.2932801409232284,
+      "other_tasks_public_log_loss": 0.2949751750613466
+    }
+  }
+}

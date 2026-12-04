@@ -2,6 +2,16 @@
 
 本地工作区为 C:/Users/lixue/Documents/ChatGPT/nanotabpfn。正式实验的运行环境在对应任务开始时核查和登记。
 
+## 公开权重评价实例（2026-12-04）
+
+用户确认公开权重全量评价使用 `root@connect.bjb1.seetacloud.com:36910`，独立目录 `/root/autodl-tmp/nanotabpfn-public-20261204`。实际为 RTX 4090 24GB、驱动 580.105.08、Ubuntu 22.04.5、Python 3.12.3；数据盘初始可用约 50GB。未重新连接原预训练实例，也未重新运行 W0。
+
+独立 `.venv` 安装与原评价一致的 PyTorch `2.9.1+cu126`、NumPy `2.3.5`、SciPy `1.16.3`、scikit-learn `1.6.1`、pandas `2.3.3`、PyArrow `26.0.1`。依赖版本受原完整清单约束，实际推断依赖和哈希见 [requirements-inference-linux.lock](requirements-inference-linux.lock)，安装入口为 [prepare_public_evaluation.sh](../scripts/prepare_public_evaluation.sh)。公开镜像仅用于下载相同哈希的文件；40 项已安装依赖通过兼容性检查，来源记录见 [inference-install-transport.json](../runs/public-evaluation-20261204/deployment/inference-install-transport.json)。
+
+公开权重 GPU 验收覆盖 11 张合成表和 1,776 特征、1,000 行上下文、128 查询行的实际 Bioresponse 输入，结果有限；峰值张量显存 17.258GiB，缓存保留峰值 21.268GiB。验收证据见 [summary.json](../runs/public-evaluation-20261204/public-preflight-20261204/summary.json)。全量评价已经完成 1,000 张合成测试表及 38 项、594 折，耗时 1,768.803 秒（29 分 28.8 秒），峰值张量显存 17.258GiB、缓存保留峰值 21.271GiB；耗时不含部署和数据传输。全量运行入口、范围和启动时间见 [launch.json](../runs/public-evaluation-20261204/launch.json)，结果见[实际汇总](../runs/public-evaluation-20261204/public-reference-20261204/summary.json)。评价及监控进程已结束，完整产物已经取回本地并核对归档 SHA-256。
+
+本机实际为 RTX 4060 Laptop 8GB。用户曾允许轻量本机推断，后明确选择全量远端评价；本机仅检查硬件及准备文件，CUDA 下载已停止，临时环境与未完成下载已清理，没有本机模型预测。
+
 ## 本次新实例部署
 
 2026-11-25 已在用户指定的新实例完成独立安装和 GPU 验收。实际为 RTX 4090 24GB、Ubuntu 22.04.5、25 个 CPU、90GiB 内存；50GB 数据盘完成部署与预检后剩余约 34.97GiB。未连接旧服务器。完整验收和准备状态见[GPU 验收记录](../runs/preparation-20261125/instance/runs/instance-preflight-4/acceptance.json)与[最终准备检查](../runs/preparation-20261125/instance/runs/instance-setup/readiness.json)。

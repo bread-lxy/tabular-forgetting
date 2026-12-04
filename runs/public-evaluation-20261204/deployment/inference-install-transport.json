@@ -1,0 +1,6 @@
+{
+  "pytorch_mirror": "https://mirrors.aliyun.com/pytorch-wheels",
+  "package_index": "https://pypi.tuna.tsinghua.edu.cn/simple",
+  "torch_sha256": "67e9b1054f435d33af6fa67343f93d73dc2d37013623672d6ffb24ce39b666c2",
+  "original_versions_constraint": "environment/requirements-linux.lock"
+}

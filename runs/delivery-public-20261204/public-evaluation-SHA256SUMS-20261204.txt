@@ -1,0 +1,2 @@
+db25918c026e86ef8a2c7bc6a5d57a9c9804959bfe84d6b79e0edf6f938bdf01  public-checkpoint-evaluation-20261204.tar.gz
+5d0896424cfcc60109ced673751cc38a9f3a0f0e5c5859464d210042aee73f69  public-evaluation-manifest-20261204.json

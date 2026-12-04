@@ -1,0 +1,19 @@
+{
+  "remote": "root@connect.bjb1.seetacloud.com:36910",
+  "root": "/root/autodl-tmp/nanotabpfn-public-20261204",
+  "pid": 3187,
+  "launched_at": "2026-12-04T19:25:13+08:00",
+  "source_commit": "9a18a0cdb622b5b23c48dcd140e28920af131704",
+  "command": ".venv/bin/python -u scripts/evaluate_public_checkpoint.py --checkpoint inputs/public-checkpoint.pth --output runs/public-reference-20261204",
+  "scope": {
+    "synthetic_test_tables": 1000,
+    "real_tasks": 38,
+    "real_folds": 594
+  },
+  "public_checkpoint_sha256": "0458de6d75f3e02c72735e6e61d4cd9a0141041a4d09ce2f7a695b2d8d6eb0fc",
+  "W0_inference_performed": false,
+  "normalization": "original evaluation matching saved W0",
+  "precision": "FP32",
+  "real_query_batch_size": 128,
+  "monitor_interval_seconds": 30
+}

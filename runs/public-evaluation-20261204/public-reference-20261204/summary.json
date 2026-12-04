@@ -1,0 +1,232 @@
+{
+  "status": "completed",
+  "tables": 1000,
+  "seconds_this_invocation": 1768.8025526367128,
+  "synthetic_comparison": {
+    "ce10": {
+      "public": 0.8068289089784958,
+      "W0_saved": 0.7872751110156533,
+      "public_minus_W0": 0.01955379796284251,
+      "paired_difference_standard_error": 0.002307148898973778
+    },
+    "ce_actual_classes": {
+      "public": 0.8067925738352351,
+      "W0_saved": 0.7872467351756058,
+      "public_minus_W0": 0.019545838659629226,
+      "paired_difference_standard_error": 0.002307245276320013
+    },
+    "accuracy": {
+      "public": 0.6663809988796711,
+      "W0_saved": 0.6703991175293923,
+      "public_minus_W0": -0.004018118649721146,
+      "paired_difference_standard_error": 0.000633222296571828
+    }
+  },
+  "real_evaluation": {
+    "fold_evaluations": 594,
+    "per_task": [
+      {
+        "metric": "log_loss",
+        "task_id": 363614,
+        "score": 0.05473154738340149
+      },
+      {
+        "metric": "log_loss",
+        "task_id": 363677,
+        "score": 0.1786945812662577
+      },
+      {
+        "metric": "log_loss",
+        "task_id": 363685,
+        "score": 0.6026950252030518
+      },
+      {
+        "metric": "log_loss",
+        "task_id": 363699,
+        "score": 0.14179135435129805
+      },
+      {
+        "metric": "log_loss",
+        "task_id": 363702,
+        "score": 0.17860434554732416
+      },
+      {
+        "metric": "log_loss",
+        "task_id": 363704,
+        "score": 0.6006806746363955
+      },
+      {
+        "metric": "log_loss",
+        "task_id": 363707,
+        "score": 0.30762869704169715
+      },
+      {
+        "metric": "log_loss",
+        "task_id": 363711,
+        "score": 0.6769030667148164
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363613,
+        "score": 0.5736626927122209
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363616,
+        "score": 0.9764006100997663
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363618,
+        "score": 0.7288707938094013
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363619,
+        "score": 0.844030746066745
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363620,
+        "score": 0.7758504510848176
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363621,
+        "score": 0.7374008573694122
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363623,
+        "score": 0.9012737884003252
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363624,
+        "score": 0.6878019479476435
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363626,
+        "score": 0.7745465866989472
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363627,
+        "score": 0.7613909964263965
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363628,
+        "score": 0.9637141654684166
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363629,
+        "score": 0.8350580045630502
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363630,
+        "score": 0.5533162569176234
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363632,
+        "score": 0.7357815590794532
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363671,
+        "score": 0.8197027226597345
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363673,
+        "score": 0.8205731025861972
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363674,
+        "score": 0.95442625
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363676,
+        "score": 0.787615271788957
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363679,
+        "score": 0.7876069463889217
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363681,
+        "score": 0.7179040282230439
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363682,
+        "score": 0.7495949062943169
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363683,
+        "score": 0.534436032556748
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363684,
+        "score": 0.8717135507060852
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363689,
+        "score": 0.9765571431834571
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363691,
+        "score": 0.9167907792216674
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363694,
+        "score": 0.8351913673427949
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363696,
+        "score": 0.9289909853517315
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363700,
+        "score": 0.76273853287876
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363706,
+        "score": 0.9236083901770983
+      },
+      {
+        "metric": "roc_auc",
+        "task_id": 363712,
+        "score": 0.7129444956741532
+      }
+    ],
+    "macro_means": {
+      "log_loss": 0.3427161615180303,
+      "roc_auc": 0.7983164653892629
+    }
+  },
+  "peak_allocated_GiB": 17.257943153381348,
+  "peak_reserved_GiB": 21.271484375,
+  "protected_inputs_unchanged": true,
+  "input_sha256": {
+    "/root/autodl-tmp/nanotabpfn-public-20261204/runs/pretrain-42-finite/final-evaluation/synthetic_test.json": "12048a8f177f69a101f84596c31f0ff20af6002d42ee82fbb6fd59017e035af0",
+    "/root/autodl-tmp/nanotabpfn-public-20261204/runs/pretrain-42-finite/W0.json": "34dcc350fd43ee0f31641a350a3d16c89b365de2d35e294f7858d8142c801bd3",
+    "/root/autodl-tmp/nanotabpfn-public-20261204/inputs/public-checkpoint.pth": "0458de6d75f3e02c72735e6e61d4cd9a0141041a4d09ce2f7a695b2d8d6eb0fc"
+  }
+}

@@ -5,4 +5,7 @@
 /src/nanopretrain/vendor/sources.json whitespace=cr-at-eol
 # Historical command output and unified patches retain their original whitespace.
 /runs/** -whitespace
+# Keep delivered evaluation checksums identical after Git checkout.
+/runs/public-evaluation-20261204/** -text
+/runs/delivery-public-20261204/** -text
 *.patch -whitespace
