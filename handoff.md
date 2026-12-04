@@ -1,18 +1,52 @@
 # nanoTabPFN 研究进度交接
 
-更新日期：2026-11-27，Asia/Shanghai。
+更新日期：2026-12-04，Asia/Shanghai。
 
 ## 当前任务与状态
 
-用户已确认完整配置，并授权连续完成正式预训练、独立评价、曲线展示、归档及阶段 Git 提交。本次执行工作已完成，等待主控与用户审阅接受。预训练于 2026-11-26 05:37 完成 500,000 次更新，W0 已导出并核验；独立合成测试及 38 项真实任务的 594 折评价于 09:26:20 完成。全部产物已归档并发布。微调和 MEMIT 不在本次任务范围。
+2026-12-04，用户决定另开对话开展下一步微调实验，本对话只负责准备交接。新对话从本文件接续，先审阅现有 W0、评价和修复记录，再与用户确认微调方案及计算环境；尚未确定的配置不能直接进入实验。本次交接未启动训练或评价，微调和 MEMIT 尚未实施。
 
-用户最新要求为修复预处理参数记录、核实预测/指标/W0 是否受影响、更新产物及交接，再排查 Bioresponse 异常折。禁止重新训练或改变配置，补充实验先弹窗确认。参数记录修复已完成本地应用和核验：594 折新旧预处理输入逐位一致，原预测文件哈希不变，指标复算最大差异 0，W0 哈希不变；详见[修复记录](experiment/results.md#2026-11-27-预处理参数记录修复)及[核验](runs/preprocessing-repair-20261127/audit.json)。全部历史资料、权重和预测均已保存在本地及私有 GitHub Release，不依赖远端实例才能开展修复。
+正式预训练于 2026-11-26 完成 500,000 次更新，独立合成测试及 38 项真实任务的 594 折评价已经完成、归档及发布。参数记录修复也已完成：594 折新旧预处理输入逐位一致，原预测文件哈希不变，指标复算最大差异 0，W0 哈希不变；详见[修复记录](experiment/results.md#2026-11-27-预处理参数记录修复)及[核验](runs/preprocessing-repair-20261127/audit.json)。全部资料、权重和预测均在本地及私有 GitHub Release，无需找回旧服务器文件。
 
-最新决定：远端目前不可用，用户明确禁止使用本机 GPU，要求先完成可以修复和验证的部分。常量列归一化修复已安装在本地适配层，14 项 CPU 测试及全部 594 折归一化检查通过；没有加载 W0、重新预测或训练。8 折 W0 推断对照延期，当前没有执行授权；待用户另行决定和提供合适资源。当前交付为参数记录修复、数值修复及 CPU 证据，预测效果验证尚未完成。
+保留的执行限制：用户在 2026-11-27 明确禁止使用本机 GPU；当时远端不可用，此后未重新核实连接。常量列归一化修复已安装在本地适配层，14 项 CPU 测试及全部 594 折归一化检查通过，未加载 W0、重新预测或训练。8 折 W0 推断对照延期，尚未获执行授权。进入微调准备不自动授权该对照、重新预训练或使用本机 GPU。
+
+## 微调对话的接续任务
+
+目标是使用已有 nanoTabPFN W0，研究真实任务微调后的新任务学习及原有上下文学习能力变化。既定研究安排包括单任务微调和不同任务的连续微调；本次具体执行范围、顺序和配置须与用户确认。MEMIT 的正式方法实验仍属后续阶段。
+
+新对话按以下顺序读取资料，无需依赖原对话记录：
+
+1. [AGENTS.md](AGENTS.md)、[执行要求](docs/execution-agent-requirements.md)、本文件和[工作流程](workflow.md)的“微调与遗忘”“主控与执行对话”部分。
+2. [研究约定](docs/research-agreement.md)、[实验方案](docs/experiment-plan.md)、[数据说明](dataset.md)、[评价规则](experiment/evaluation.md)。这些文件区分已确认条件和待讨论事项。
+3. [实验结果](experiment/results.md)中的预训练完成、逐任务分析和 2026-11-27 修复记录；实际逐任务结果、诊断与曲线入口见下表及后文。阅读 [W0 登记](checkpoints/README.md)、[环境记录](environment/README.md)，检查本地实际文件。
+4. 实现入口 [model.py](src/nanopretrain/model.py)、[training.py](src/nanopretrain/training.py)、[evaluation.py](src/nanopretrain/evaluation.py)、[real_data.py](src/nanopretrain/real_data.py)及[官方来源](复现/README.md)。现有本工作区实现主要覆盖预训练与评价，微调入口不能假定已经实现。历史微调资料按 [reference/README.md](reference/README.md) 指向读取，其设置不自动采用。
+
+| 接续输入 | 本地位置 |
+|---|---|
+| 共同起点及权重身份 | `runs/pretrain-42-finite/` 下的 `W0.pt`、`W0.json` |
+| 实际训练配置、完整生成器配置、执行源码 | `runs/pretrain-42-finite/` 下的 `config.yaml`、`generator.json`、`source.tar.gz`、`source_manifest.json` |
+| 原 W0 逐任务、逐折成绩与预测 | `runs/pretrain-42-finite/final-evaluation/` 下的 `real38_tasks.csv`、`real38_folds.csv`、`real38/<task_id>/` |
+| 已有曲线与效果分析 | `runs/pretrain-42-finite/` 下的 `figures/`、`review-20261126/`，详细解释见 `experiment/results.md` |
+| 固定旧能力评价输入 | `DataSet/pretraining/test/`、`DataSet/real38/`；验证表单独位于 `DataSet/pretraining/validation/` |
+| 参数记录修复与数值修复证据 | `runs/preprocessing-repair-20261127/`、`runs/bioresponse-audit-20261127/`、`runs/normalization-fix-20261127/` |
+
+先向用户简要说明已经审阅的结果、W0 当前状态和待决定事项，再通过弹窗讨论关键选择。重点包括：重新选择的 5–6 项微调任务及其与旧评价任务的同源关系；用于参数更新、验证选择、最终测试的划分与每次前向的上下文/查询划分；更新哪些参数、优化器、学习率、有效批量、训练量和停止规则；单任务与连续微调的范围、任务顺序及重复种子；W0 基线验证和重新评价范围；远端资源。候选名单和预训练超参数均不能自动成为微调设置。依据需要说明任务目标、统计与计算含义及相关研究证据，不能只以“某篇文章或旧实验这样设置”为理由。
+
+用户确认后，在明确范围内连续完成实现、检查、运行、评价与保存，不逐条询问常规操作。确认之前可以继续读取、审阅和准备不依赖选择的材料；补充推断实验、训练和新的研究条件须先确认。不得为了制造遗忘结论选择性删除原本表现较差的旧任务。
+
+新工作修改相应的 `src/`、`scripts/`、`tests/`、`configs/` 及主要记录文件；新数据和运行使用独立的 `DataSet/`、`runs/` 子目录。保留原 W0、预训练配置、训练源码快照、原预测和修复证据。交付按照“操作 → 实际命令或关键代码 → 简短解释 → 实际结果”展示，直接给出训练曲线、新任务与旧任务的逐任务结果，保存配置、代码版本、划分、日志、权重和预测，更新对应记录与本文件。用户已授权可交付阶段完成后提交并推送；完成约定阶段后交回用户与主控审阅。
+
+## W0 使用与归一化验证
+
+现有 W0 保留为后续共同起点；目前没有证据要求因本次数值修复重新预训练。2026-12-04 本地重新核对文件 SHA-256，与下文登记一致。参数记录错误已证实不影响原预测和训练；第 34,000 步附近的 NaN/Inf 故障已证明未污染恢复检查点，相关证据见后文。
+
+常量列归一化是单独的数值问题。已发现的 6 个异常折来自真实任务 CPU 诊断，不能据此声称 500,000 张训练表全部没有遇到同类情况。生成器清理整表常量列，但不排除仅在上下文中恒定的列；训练期间的发生率尚未核实。权重文件保持不变，也不等于训练过程完全不受此类问题影响。现阶段结论为保留 W0、验证修复后的实际表现，不擅自重新预训练。
+
+当前代码的 `make_model` 已使用常量列修复，原正式预测使用修复前代码。后续 W0 与微调权重必须使用同一预测实现、相同评价上下文和查询记录；不得直接将原 W0 成绩与修复后微调成绩作差来解释遗忘。与用户确认延期的 8 折推断对照及后续基线评价范围后，再在获准环境执行并独立保存。使用同一 W0 重新评价不更新权重；重新预训练才会产生新的 W0，两者须明确区分。
 
 本次运行目录为 `runs/pretrain-42-finite`。50 万步完整恢复状态、W0、全部训练日志、验证记录、2,000 张停止确认表及全部评价产物已取回本地，备份 SHA-256 核验通过。评价输出为该目录下的 `final-evaluation`。训练和评价进程均已结束；接续检查实际产物与发布状态。
 
-私有 [Release：nanotabpfn-w0-20261126](https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126) 已于 09:50:39 发布。共 10 份附件，1,984,683,693 字节；服务器返回的大小和 SHA-256 全部与本地一致。附件位于本地 `runs/delivery-20261126/`，具体内容见[清单](runs/delivery-20261126/manifest.json)、[归档核验](runs/delivery-20261126/packaging-audit.json)和[发布核验](runs/delivery-20261126/publication-audit.json)。Release 标签指向附件清单提交 `e847c81e231f10a4037e6dfab99c877f6e8d14e7`，发布核验记录由后续提交保存。
+私有 [Release：nanotabpfn-w0-20261126](https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126) 于 2026-11-26 初次发布 10 份附件，1,984,683,693 字节；服务器返回的大小和 SHA-256 全部与本地一致。2026-11-27 追加参数记录修正包及两份清单，共 13 份附件，发布核验已保存。本地原附件为 `runs/delivery-20261126/`，修正附件为 `runs/delivery-metadata-20261127/`；具体见[原清单](runs/delivery-20261126/manifest.json)、[原发布核验](runs/delivery-20261126/publication-audit.json)和[修正发布核验](runs/delivery-metadata-20261127/publication-audit.json)。仅从 Git 克隆无法取得被忽略的大文件；本地缺失时从 Release 恢复，解压原归档后应用参数修正包并核对哈希。Release 标签指向原附件清单提交 `e847c81e231f10a4037e6dfab99c877f6e8d14e7`，最新修复代码位于 `codex/pretrain-42` 分支。
 
 ## 已完成成果
 
@@ -41,9 +75,9 @@ W0 为固定 1,000 张验证表上十输出交叉熵最低的第 500,000 步，�
 
 ## 环境与接续操作
 
-正式训练所用实例为 `root@connect.westb.seetacloud.com:49115`，本机别名 `nano1`；项目根目录为 `/root/autodl-tmp/nanotabpfn-pretraining-20261125`。其历史验收为 RTX 4090 24GB、Ubuntu 22.04.5、Python 3.12.3，完整配置与环境记录保留。当前连接不可用，本轮按用户决定不再连接远端或使用本机 GPU。本地 `.venv-local` 的 PyTorch 为 `2.9.1+cpu`。原 GPU 验收对应原源码，本次修复尚无 GPU 验收。
+正式训练所用实例为 `root@connect.westb.seetacloud.com:49115`，本机别名 `nano1`；项目根目录为 `/root/autodl-tmp/nanotabpfn-pretraining-20261125`。其历史验收为 RTX 4090 24GB、Ubuntu 22.04.5、Python 3.12.3，完整配置与环境记录保留。2026-11-27 连接不可用，本次交接未重试。新对话须向用户确认可用远端，不能默认旧实例仍在运行；本机 GPU 禁用要求持续有效。本地 `.venv-local` 的 PyTorch 为 `2.9.1+cpu`。原 GPU 验收对应原源码，本次修复尚无 GPU 验收。
 
-原训练和最终预测已经完成。当前审阅建议为：W0 可用于本配置下的受控微调与遗忘比较，但不能宣称所有任务均已充分学习或训练已达到最优；用户尚未接受这个建议。最终停止依据计算正确，收益仍在持续减小；最后 100,000 步的全局改善为 0.474%，MLP 因果分支仍改善 0.852%。hiva_agnostic 差于上下文类别频率参照，kddcup09_appetency 多数折接近随机排序，Amazon 与 Diabetes130US 的排序能力弱，Bioresponse 有单折明显异常，MIC 的多个少数类别没有默认分类召回。完整任务保留，不据此擅自筛选或开始新实验。
+已有审阅支持继续评估 W0 作为受控微调与遗忘比较的起点，不能据此宣称所有任务均已充分学习或训练达到最优。用户现已安排下一步微调对话，具体方案仍待确认。最终停止依据计算正确；最后 100,000 步的全局改善为 0.474%，MLP 因果分支仍改善 0.852%。hiva_agnostic 差于上下文类别频率参照，kddcup09_appetency 多数折接近随机排序，Amazon 与 Diabetes130US 的排序能力弱，Bioresponse 有单折明显异常，MIC 的多个少数类别没有默认分类召回。Bioresponse/MIC 的原成绩需要结合归一化故障解释；完整任务保留，不能只看宏平均判断可靠性。
 
 参数记录问题已经修复：`common.jsonable` 在一次序列化期间保留所登记对象，避免临时列表地址重用；参数记录采用 `schema_version=2` 并验证结构。全部 594 折仅更新 `preprocessing` 字段，原记录保留于 `runs/preprocessing-repair-20261127/originals/`，修复记录与文件哈希见[清单](runs/preprocessing-repair-20261127/manifest.json)。相关 9 项测试通过，没有训练或重新预测。已发布旧归档需配合本次修正附件使用，保留原始版本。
 
@@ -70,4 +104,4 @@ W0 为固定 1,000 张验证表上十输出交叉熵最低的第 500,000 步，�
 
 正式运行保存源码提交 `a5a7277323587bbdc769a54b37136563739f3ab3`，源码身份 `ab1901fc194f0aaa975915108da91a900d5835c4433f53cdb324de5073d904a9`，配置身份 `d3d7d7a3d1e301b2b553f6b5f0edc2370f605969a11e8c00e80a0fc72db51855`。结果与操作脚本不改变训练源码身份。
 
-仓库为私有 [bread-lxy/tabular-forgetting](https://github.com/bread-lxy/tabular-forgetting)，分支 `codex/pretrain-42`。用户已授权各可交付阶段完成后提交并推送。预训练完成提交为 `e88bd1e`，独立评价完成提交为 `588adaa`，附件清单提交为 `e847c81`。大文件使用已发布的 Release 附件；Git 保存源码、配置、清单、核验结果和可读记录。当前为执行完成、等待用户接受。
+仓库为私有 [bread-lxy/tabular-forgetting](https://github.com/bread-lxy/tabular-forgetting)，当前分支 `codex/pretrain-42`。用户已授权各可交付阶段完成后提交并推送。预训练完成提交为 `e88bd1e`，独立评价完成提交为 `588adaa`，附件清单提交为 `e847c81`，修复和发布记录提交为 `bf95f62`、`d08ec15`、`87193e8`。大文件使用已发布的 Release 附件；Git 保存源码、配置、清单、核验结果和可读记录。当前交接已准备，下一对话从“微调对话的接续任务”开始；微调实验尚未启动。
