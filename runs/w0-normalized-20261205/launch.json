@@ -1,0 +1,9 @@
+{
+  "started_at": "2026-12-05T01:30:47.813368+00:00",
+  "command": [
+    "scripts/evaluate_fixed_baseline.py",
+    "--output",
+    "runs/w0-normalized-20261205"
+  ],
+  "training_updates": 0
+}

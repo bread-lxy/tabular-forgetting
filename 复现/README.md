@@ -12,4 +12,6 @@ nanoTabPFN 官方来源为 [automl/nanoTabPFN](https://github.com/automl/nanoTab
 
 2026-11-27，本地 [model.py](../src/nanopretrain/model.py) 增加精确常量上下文列的归一化修复：均值使用列内实际常量，标准差取零，保留官方 epsilon 和截断；非常量列计算不变。适配层复用官方特征编码器的线性层，官方 vendor 文件及参数名称保持不变。修复经过 14 项 CPU 测试及 594 折数值检查；原 W0 与正式预测保留，尚未执行修复后的 W0 推断。完整证据和授权范围见[修复记录](../experiment/results.md#2026-11-27-常量列归一化修复)。
 
+2026-12-05，常量列修复后的 W0 已完成全量 GPU 预测：1,000 张合成表与 38 项、594 折均完成，W0 权重未更新。源码快照的 57 个文件与提交 `f772456` 全部一致，官方 vendor 继续保持原版本。新基线、原结果比较与核验见[修复后的 W0 基线](../experiment/results.md#2026-12-05-修复后的-w0-基线)。
+
 实际结果见[实验记录](../experiment/results.md)，权重位置见[权重目录](../checkpoints/README.md)。当前任务以 [handoff.md](../handoff.md)为准。

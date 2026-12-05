@@ -1,0 +1,199 @@
+{
+  "fold_evaluations": 594,
+  "per_task": [
+    {
+      "metric": "log_loss",
+      "task_id": 363614,
+      "score": 0.05413518899439671
+    },
+    {
+      "metric": "log_loss",
+      "task_id": 363677,
+      "score": 0.17824392906948275
+    },
+    {
+      "metric": "log_loss",
+      "task_id": 363685,
+      "score": 0.611083603067928
+    },
+    {
+      "metric": "log_loss",
+      "task_id": 363699,
+      "score": 0.12085408035416005
+    },
+    {
+      "metric": "log_loss",
+      "task_id": 363702,
+      "score": 0.18913818785733658
+    },
+    {
+      "metric": "log_loss",
+      "task_id": 363704,
+      "score": 0.5841491357970245
+    },
+    {
+      "metric": "log_loss",
+      "task_id": 363707,
+      "score": 0.3153568613222702
+    },
+    {
+      "metric": "log_loss",
+      "task_id": 363711,
+      "score": 0.46546960523064185
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363613,
+      "score": 0.5845469503932511
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363616,
+      "score": 0.977518535575279
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363618,
+      "score": 0.719537234760076
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363619,
+      "score": 0.8431238433239859
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363620,
+      "score": 0.812914700069328
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363621,
+      "score": 0.7400408613341263
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363623,
+      "score": 0.9080778085756838
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363624,
+      "score": 0.712189291897035
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363626,
+      "score": 0.7840440311556192
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363627,
+      "score": 0.7605478814513894
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363628,
+      "score": 0.9683834413683773
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363629,
+      "score": 0.832401519029237
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363630,
+      "score": 0.5798327456156057
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363632,
+      "score": 0.7391569451398047
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363671,
+      "score": 0.8176997381297086
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363673,
+      "score": 0.8105853795520219
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363674,
+      "score": 0.96047875
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363676,
+      "score": 0.785435497033661
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363679,
+      "score": 0.7877663445060671
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363681,
+      "score": 0.7351661005790256
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363682,
+      "score": 0.7516087121784568
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363683,
+      "score": 0.7063161800910391
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363684,
+      "score": 0.8797304174306106
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363689,
+      "score": 0.9778979640692205
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363691,
+      "score": 0.9141619616542492
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363694,
+      "score": 0.8393743172608202
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363696,
+      "score": 0.9318770746823498
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363700,
+      "score": 0.7665204794533226
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363706,
+      "score": 0.9268742389898644
+    },
+    {
+      "metric": "roc_auc",
+      "task_id": 363712,
+      "score": 0.7119021204616699
+    }
+  ],
+  "macro_means": {
+    "log_loss": 0.31480382396165507,
+    "roc_auc": 0.8088570355253629
+  }
+}

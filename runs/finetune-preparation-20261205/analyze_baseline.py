@@ -70,11 +70,15 @@ def main():
     assert len(rows) == 594 and len(tasks) == 38
     folds = pd.DataFrame(rows)
     folds.to_csv(output/'fold_comparison.csv',index=False)
+    changed_folds = folds.loc[folds.max_probability_change > 0].copy()
+    changed_folds.to_csv(output/'changed_folds.csv',index=False)
     metric_columns = [c for c in folds.columns if c.startswith(('original_','corrected_'))]
     scores = folds.groupby(['task_id','repeat'])[metric_columns].mean().groupby('task_id').mean()
     result = tasks.merge(scores,on='task_id')
     result['corrected_score'] = np.where(result.classes==2,result.corrected_roc_auc,result.corrected_log_loss)
     result['score_change'] = result.corrected_score-result.score
+    original_scores = np.where(result.classes==2,result.original_roc_auc,result.original_log_loss)
+    assert np.allclose(original_scores,result.score,rtol=0,atol=1e-12)
     result.to_csv(output/'task_comparison.csv',index=False)
     baseline_tasks = result[tasks.columns].copy()
     baseline_tasks['score'] = result.corrected_score
@@ -124,7 +128,13 @@ def main():
              'all_prediction_hashes_verified':True,'W0_sha256':w0_hash,
              'max_real_metric_recalculation_error':max_metric_error,
              'max_synthetic_metric_recalculation_error':max_synthetic_error,
-             'real_macro_means':real_means,'analysis_script_sha256':sha256(Path(__file__)),
+             'real_macro_means':real_means,
+             'changed_prediction_folds':len(changed_folds),
+             'changed_prediction_tasks':int(changed_folds.task_id.nunique()),
+             'changed_folds_by_task':changed_folds.groupby('name').size().to_dict(),
+             'synthetic_table_metrics_identical':all(synthetic['table_'+k] == old_synthetic['table_'+k]
+                 for k in ('ce10','ce_actual_classes','accuracy')),
+             'analysis_script_sha256':sha256(Path(__file__)),
              'fold_prediction_identities':identities}
     (output/'audit.json').write_text(json.dumps(audit,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({k:v for k,v in audit.items() if k!='fold_prediction_identities'},indent=2))

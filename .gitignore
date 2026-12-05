@@ -34,6 +34,8 @@ scratch/
 /runs/**/predictions/
 /runs/**/final-evaluation/real38/
 /runs/public-evaluation-*/public-reference-*/real-evaluation/real38/
+/runs/w0-normalized-*/real38/
+/runs/w0-normalized-*/synthetic-predictions/
 /runs/**/logs/
 *.log
 *.jsonl

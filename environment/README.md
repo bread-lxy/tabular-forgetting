@@ -10,6 +10,8 @@
 
 本次远端环境按已有 `requirements-linux.lock` 创建独立 `.venv`，复用原公开下载缓存，核对依赖版本与安装文件哈希。Python 为 3.12.3，PyTorch 为 `2.9.1+cu126`；81 个包通过兼容性检查，1,709 个本次评价输入文件的 SHA-256 全部匹配，14 项相关 CPU 测试通过（4.27 秒）。证据为[远端环境](../runs/finetune-preparation-20261205/remote-environment.json)与[测试记录](../runs/finetune-preparation-20261205/tests.xml)。依赖安装不构成对微调优化器及超参数的采用。用户已确认本次完成修复后的 W0 全量基线，取消单独八折推断对照；微调训练及其配置另行讨论。
 
+修复后的 W0 全量评价已于 10:00:07（Asia/Shanghai）完成，覆盖 1,000 张合成测试表和 594 折真实任务；耗时 29 分 19.5 秒，峰值张量显存 17.258GiB、缓存保留峰值 21.271GiB。本次验证了修复实现的完整推断路径。评价及监控进程已结束，GPU 无计算进程，数据盘剩余约 26.78GiB；[资源状态](../runs/finetune-preparation-20261205/remote-readiness.json)。该目录的环境、W0 副本和数据保留供后续微调准备使用。
+
 ## 公开权重评价实例（2026-12-04）
 
 用户确认公开权重全量评价使用 `root@connect.bjb1.seetacloud.com:36910`，独立目录 `/root/autodl-tmp/nanotabpfn-public-20261204`。实际为 RTX 4090 24GB、驱动 580.105.08、Ubuntu 22.04.5、Python 3.12.3；数据盘初始可用约 50GB。未重新连接原预训练实例，也未重新运行 W0。

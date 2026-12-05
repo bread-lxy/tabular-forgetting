@@ -320,7 +320,28 @@ python scripts/plot_public_comparison.py --comparison runs/public-evaluation-202
 
 运行位置为 `root@connect.bjb1.seetacloud.com:36910` 的 `/root/autodl-tmp/nanotabpfn-finetune-20261205`，RTX 4090 24GB。独立环境采用原完整固定依赖；81 个包兼容，输入文件校验通过，14 项相关 CPU 测试通过。实际启动命令为 `.venv/bin/python -u scripts/evaluate_fixed_baseline.py --output runs/w0-normalized-20261205`，启动时间为 09:30（Asia/Shanghai）。新增入口复用当前 `make_model`、`load_inference`、`predict_logits` 与 `evaluate_real_model`，记录配置、源码、环境、逐表原始输出与逐折概率。预测精度、数据、上下文和查询设置沿用原评价。
 
-当前运行正在执行。准备证据见 [finetune-preparation-20261205](../runs/finetune-preparation-20261205/)，完成后在本节记录实际结果、与旧成绩的差异及核验；归一化实现变化造成的成绩差异不解释为遗忘。
+评价于 10:00:07（Asia/Shanghai）完成，实际计算耗时 1,759.533 秒（29 分 19.5 秒），峰值张量显存 17.258GiB、缓存保留峰值 21.271GiB。全部 1,000 张合成表及 594 折完成，W0 哈希保持不变，训练更新次数为零。运行结束后 GPU 无计算进程，独立项目所在数据盘剩余约 26.78GiB。准备证据见 [finetune-preparation-20261205](../runs/finetune-preparation-20261205/)，运行汇总见 [summary.json](../runs/w0-normalized-20261205/summary.json)。
+
+| 数据与指标 | 原归一化下的 W0 | 修复归一化后的 W0 |
+|---|---:|---:|
+| 1,000 张合成表，十输出交叉熵 | 0.787275 | 0.787275 |
+| 合成表，实际类别交叉熵 | 0.787247 | 0.787247 |
+| 合成表，逐表平均准确率 | 0.670399 | 0.670399 |
+| 30 项二分类，宏平均 ROC-AUC | 0.801891 | 0.808857 |
+| 8 项多分类，宏平均 log loss | 0.326095 | 0.314804 |
+| Bioresponse，ROC-AUC | 0.789277 | 0.812915 |
+| kddcup09_appetency，ROC-AUC | 0.520971 | 0.706316 |
+| MIC，log loss | 0.555801 | 0.465470 |
+
+预测数组发生变化的共 14 折：Bioresponse 1 折、MIC 5 折、kddcup09_appetency 8 折；其余 580 折预测数组逐位一致。Bioresponse 的 repeat 0 / fold 0 从 AUC 0.615849 提高至 0.828589；MIC 的五个变化折 log loss 分别降低约 0.525–0.560。kddcup09_appetency 的变化范围超出之前 CPU 数值诊断列出的六折，具体 GPU 常量列统计未在本次另行对照；CPU 诊断结果不能当作 GPU 预测影响范围的完整清单。所有变化折见 [changed_folds.csv](../runs/finetune-preparation-20261205/comparison/changed_folds.csv)，全部逐折和逐任务数值保存在同一目录。
+
+KDD 的排序能力改善后，默认取最大概率类别的平衡准确率为 0.499983，MIC 为 0.233035；平衡准确率是各类别召回率的平均值。这两项仍需要在后续遗忘解释中同时关注排序或概率质量与类别召回。此次权重保持固定，表中变化属于归一化实现变化后的预测差异；后续微调的遗忘量使用修复后的 W0 成绩计算。
+
+本地复算命令为 `.venv-local/Scripts/python.exe runs/finetune-preparation-20261205/analyze_baseline.py`。它只读取已保存的预测，核对上下文、查询、标签、预处理参数及文件哈希，再重新计算指标。全部 2,572,316 条逐折查询通过核验，真实任务主要指标复算最大差异 0；合成原始分数的独立 FP64 复算最大差异为 3.57e-7。1,000 张合成表的三类逐表指标与原结果全部相同。证据为 [audit.json](../runs/finetune-preparation-20261205/comparison/audit.json)。
+
+实际源码身份为 `ff9b6e46011d297e1936945addcfca4a06783fcbb899cb46add2b279806f901b`，57 个源码文件与准备阶段提交 `f772456` 全部相同；运行时保留基于 `386bed5` 的未提交源码快照，见 [source-verification.json](../runs/w0-normalized-20261205/source-verification.json)。预测实现身份为 `783c5cea9f2ff961e0528cff00a479ddbc6be45d29b855d66dbaeb6497ea61c8`。完整远端结果归档 69,216,422 字节，取回后 SHA-256 与远端一致，所有已存在本地文件内容保持不变。权重、原预测和原数据保留；未使用本机 GPU，未进行微调或预训练。
+
+完整产物归档为 `w0-normalized-evaluation-20261205.tar.gz`，69,581,001 字节，SHA-256 为 `a86c7100b3cd94dedf8616ca29b406227896b4aadd6abae77a524c6a128e3efc`，共 3,232 个逐文件核验通过的文件。用户明确授权后，归档及两份清单已追加至[原私有 Release](https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126)，三份新增附件的大小与 SHA-256 均与服务器一致，原 16 份附件不变，当前共 19 份；见[发布核验](../runs/delivery-w0-normalized-20261205/publication-audit.json)。本次环境准备与基线评价已执行完成，交回用户审阅；微调任务和配置尚未采用。
 
 ## 实验登记内容
 

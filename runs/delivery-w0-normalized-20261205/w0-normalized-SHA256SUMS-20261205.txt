@@ -1,0 +1,2 @@
+a86c7100b3cd94dedf8616ca29b406227896b4aadd6abae77a524c6a128e3efc  w0-normalized-evaluation-20261205.tar.gz
+48c1d3be9cd9063d9b6542231f8c776a0f11439756fa7ad499ded1965d0b909f  w0-normalized-manifest-20261205.json

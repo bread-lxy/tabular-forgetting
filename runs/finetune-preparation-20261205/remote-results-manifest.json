@@ -1,0 +1,33 @@
+{
+  "file": "remote-results.tar.gz",
+  "bytes": 69216422,
+  "sha256": "f4c2f89d6c49e88d79398711ad7db5fa96b602816ae8bab38ca37b77aadcc928",
+  "summary": {
+    "status": "completed",
+    "training_updates": 0,
+    "W0_sha256": "c7ae1a4e836262cae4e17ca2890ad41463b2542908f4333c9d7ecb4f5c2b2ed0",
+    "W0_file_unchanged": true,
+    "synthetic_tables": 1000,
+    "real_folds": 594,
+    "synthetic_metrics": {
+      "ce10": 0.7872751110156533,
+      "ce_actual_classes": 0.7872467351756058,
+      "accuracy": 0.6703991175293923
+    },
+    "real_macro_means": {
+      "log_loss": 0.31480382396165507,
+      "roc_auc": 0.8088570355253629
+    },
+    "seconds_this_invocation": 1759.5334400758147,
+    "peak_allocated_GiB": 17.257943153381348,
+    "peak_reserved_GiB": 21.271484375,
+    "completed_at": "2026-12-05T02:00:07.347387+00:00"
+  },
+  "readiness": {
+    "disk_free_GiB": 26.781295776367188,
+    "gpu": "NVIDIA GeForce RTX 4090, 0 MiB, 0 %",
+    "gpu_processes": "",
+    "evaluation_status": "completed",
+    "training_updates": 0
+  }
+}

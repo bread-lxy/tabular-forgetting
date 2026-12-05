@@ -20,6 +20,7 @@
 | 本轮四份用户笔记与研究依据 | [规划资料](related_work/planning-notes-20261124.md)、[附件登记](reference/inputs-20261124.json) |
 | 官方代码来源 | [实现资料](复现/README.md) |
 | 评价与实验结果 | [实验入口](experiment/README.md)、[评价规则](experiment/evaluation.md)、[结果记录](experiment/results.md) |
+| 微调前的修复后 W0 基线 | [产物说明](runs/w0-normalized-20261205/artifact-README.md)、[逐任务结果](runs/w0-normalized-20261205/real38_tasks.csv) |
 | 问题、建议及采用决定 | [研究问题](brainstorm.md) |
 | 继承资料、历史代码与原始证据 | [资源索引](reference/README.md) |
 | 文档与资料的检查结果 | [初始化核查](reference/workspace-check.json)、[规划核查](reference/planning-check-20261124.json) |

@@ -1,0 +1,7 @@
+{
+  "disk_free_GiB": 26.781295776367188,
+  "gpu": "NVIDIA GeForce RTX 4090, 0 MiB, 0 %",
+  "gpu_processes": "",
+  "evaluation_status": "completed",
+  "training_updates": 0
+}
