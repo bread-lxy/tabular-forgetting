@@ -2,6 +2,14 @@
 
 本地工作区为 C:/Users/lixue/Documents/ChatGPT/nanotabpfn。正式实验的运行环境在对应任务开始时核查和登记。
 
+## 微调准备实例（2026-12-05）
+
+用户确认继续使用 `root@connect.bjb1.seetacloud.com:36910`。本次独立目录为 `/root/autodl-tmp/nanotabpfn-finetune-20261205`。准备开始时实查 RTX 4090 24GB、驱动 580.105.08、GPU 无计算进程，数据盘约剩余 35GB。原公开权重评价目录保留。
+
+本地使用 `.venv-local`、Python 3.12.7、PyTorch `2.9.1+cpu`，检查进程设置 `CUDA_VISIBLE_DEVICES=-1`。3,303 个 W0、数据、划分及原预测文件校验值匹配，共 518,304,003 字节；见[本地核查](../runs/finetune-preparation-20261205/local-audit.json)与[逐文件清单](../runs/finetune-preparation-20261205/verified-files.json)。本地检查未加载 W0、执行模型预测或训练，没有变更依赖。
+
+本次远端环境按已有 `requirements-linux.lock` 创建独立 `.venv`，复用原公开下载缓存，核对依赖版本与安装文件哈希。Python 为 3.12.3，PyTorch 为 `2.9.1+cu126`；81 个包通过兼容性检查，1,709 个本次评价输入文件的 SHA-256 全部匹配，14 项相关 CPU 测试通过（4.27 秒）。证据为[远端环境](../runs/finetune-preparation-20261205/remote-environment.json)与[测试记录](../runs/finetune-preparation-20261205/tests.xml)。依赖安装不构成对微调优化器及超参数的采用。用户已确认本次完成修复后的 W0 全量基线，取消单独八折推断对照；微调训练及其配置另行讨论。
+
 ## 公开权重评价实例（2026-12-04）
 
 用户确认公开权重全量评价使用 `root@connect.bjb1.seetacloud.com:36910`，独立目录 `/root/autodl-tmp/nanotabpfn-public-20261204`。实际为 RTX 4090 24GB、驱动 580.105.08、Ubuntu 22.04.5、Python 3.12.3；数据盘初始可用约 50GB。未重新连接原预训练实例，也未重新运行 W0。
