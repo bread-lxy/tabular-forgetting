@@ -1,0 +1,28 @@
+{
+  "completed_at": "2026-12-05T09:48:21.9418927+08:00",
+  "completed": true,
+  "deleted_files": 2226,
+  "deleted_file_bytes": 727919373,
+  "removed_paths": [
+    "scratch/official-comparison-20261204/tfm-playground-official-classifier.pth",
+    "runs/public-evaluation-20261204/public-reference-20261204",
+    "runs/public-evaluation-20261204/public-preflight-20261204",
+    "runs/public-evaluation-20261204/deployment/remote-results.tar.gz",
+    "runs/public-evaluation-20261204/deployment/input-data.tar.gz",
+    "runs/public-evaluation-20261204/deployment/source.tar.gz",
+    ".cache/uv/wheels-v6/url/342c3f66d7443cc2",
+    ".cache/uv/wheels-v6/url/f212e576572f7af5",
+    "runs/delivery-public-20261204/public-checkpoint-evaluation-20261204.tar.gz"
+  ],
+  "recovery_audit": "runs/local-cleanup-20261205/pre-delete-audit.json",
+  "protected_files_unchanged": {
+    "runs/pretrain-42-finite/generator.json": "91adaae7b7dedc6cf37134e6c00633b18ae6014fdf0d8e84a8a452dd264549b9",
+    "runs/pretrain-42-finite/config.yaml": "e0f23fd016c451848d18cf46a0264cf4e01210cd70ebf7adb13966faefdb8ee8",
+    "configs/real38.json": "9576f9e83ff72f9c600a18bf2005bb6c8ab88c8901d9b7fde0e1ba0a0b08420c",
+    "runs/pretrain-42-finite/W0.json": "34dcc350fd43ee0f31641a350a3d16c89b365de2d35e294f7858d8142c801bd3",
+    "runs/pretrain-42-finite/final-evaluation/real38_tasks.csv": "7d1a6a6e4fca31027fe847925cf4251292dfcd05910dac4fd72033db8909cfc8",
+    "runs/pretrain-42-finite/W0.pt": "c7ae1a4e836262cae4e17ca2890ad41463b2542908f4333c9d7ecb4f5c2b2ed0",
+    "configs/pretrain.yaml": "499d88ae1fc3ee9e14d8ddc7c0d29ebedae1f5db5aa1ecdcd9b3692cdbe8f8a6"
+  },
+  "remote_files_modified": false
+}

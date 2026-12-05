@@ -312,6 +312,8 @@ python scripts/plot_public_comparison.py --comparison runs/public-evaluation-202
 
 完成结果提交 `6b62a941cfa95989f958d7115c9d254edf6a00be` 已推送。完整归档 `public-checkpoint-evaluation-20261204.tar.gz` 为 111,071,139 字节，SHA-256 为 `db25918c026e86ef8a2c7bc6a5d57a9c9804959bfe84d6b79e0edf6f938bdf01`，2,251 个归档文件逐个校验通过。归档和两份清单已经追加至原私有 Release，三份服务器附件的大小与哈希全部匹配，原 13 份附件保持不变；[发布核验](../runs/delivery-public-20261204/publication-audit.json)。
 
+2026-12-05 按用户确认清理上述公开权重评价的本地原始结果、权重副本及冗余压缩包。删除前重新检查 GitHub 附件状态、大小和 SHA-256，逐文件验证发布包完整覆盖正式结果、预检结果及原下载包内容；预检权重与正式权重完全相同。共删除 2,226 个文件、727,919,373 字节，含两个只有空锁文件的 PyTorch 下载缓存目录。原 W0、固定数据、原预测、配置以及本次比较 CSV、图表保留，七份关键输入删除前后哈希一致。需要重新读取公开权重原始结果时，执行[恢复命令](../runs/public-evaluation-20261204/artifact-README.md#本地结果恢复)；[完整清理核验](../runs/local-cleanup-20261205/pre-delete-audit.json)与[完成记录](../runs/local-cleanup-20261205/completion.json)记录每个删除文件的恢复来源。本次没有模型计算，也未修改远端文件或下一阶段产物。
+
 ## 2026-12-05 修复后的 W0 基线
 
 用户通过弹窗确认本次微调前准备包含修复后的 W0 基线，范围为已有 1,000 张合成测试表与 38 项、594 折；取消单独八折对照，保留原 W0 和原成绩。目的为后续使用相同归一化实现的微调权重保存可比较的微调前结果。本次不执行参数更新。

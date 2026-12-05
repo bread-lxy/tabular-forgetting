@@ -18,6 +18,8 @@
 
 结果及分析提交 `6b62a941cfa95989f958d7115c9d254edf6a00be` 已推送。完整公开权重评价归档为 111,071,139 字节，含 2,251 个逐文件核验通过的文件；归档及两份清单已追加至[原私有 Release](https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126)。当前共 16 份附件，原 13 份保持不变，服务器返回的三份新增附件大小与 SHA-256 全部匹配；见[发布核验](runs/delivery-public-20261204/publication-audit.json)和[读取说明](runs/public-evaluation-20261204/artifact-README.md)。仅克隆 Git 时，仍需从 Release 获取被忽略的权重、数据和预测数组。
 
+2026-12-05，用户确认清理本次公开权重下载和冗余产物。GitHub 发布包及全部内容经重新核验后，本机已删除公开权重下载副本、正式结果和预检结果目录、三个部署／下载临时包、发布归档及两个未完成 PyTorch 下载的空缓存目录，共 2,226 个文件、727,919,373 字节。比较 CSV、图表、核验及来源清单保留；原 W0、训练配置、固定数据、原 W0 预测及微调准备的新运行目录均保留。需要读取公开权重或它的原始预测时，先按[恢复命令](runs/public-evaluation-20261204/artifact-README.md#本地结果恢复)从 Release 恢复。原下载包内容已全部收入正式发布包；清理证据见[删除前核验](runs/local-cleanup-20261205/pre-delete-audit.json)及[完成记录](runs/local-cleanup-20261205/completion.json)。
+
 保留的执行限制：用户曾允许轻量公开权重评价使用本机 GPU，随后明确将本轮全量评价改至上述远端；其他实验不自动取得本机 GPU 使用授权。常量列归一化修复已安装在本地适配层，14 项 CPU 测试及全部 594 折归一化检查通过，未加载 W0、重新预测或训练。8 折 W0 修复推断对照仍延期；本次用户要求不重测 W0，进入微调准备也不自动授权该对照或重新预训练。
 
 ## 微调对话的接续任务

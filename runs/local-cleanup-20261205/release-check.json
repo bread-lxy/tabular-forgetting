@@ -1,0 +1,48 @@
+{
+  "checked_on": "2026-12-05",
+  "url": "https://github.com/bread-lxy/tabular-forgetting/releases/tag/nanotabpfn-w0-20261126",
+  "assets": [
+    {
+      "apiUrl": "https://api.github.com/repos/bread-lxy/tabular-forgetting/releases/assets/832016977",
+      "contentType": "application/x-gtar",
+      "createdAt": "2026-12-04T12:12:54Z",
+      "digest": "sha256:db25918c026e86ef8a2c7bc6a5d57a9c9804959bfe84d6b79e0edf6f938bdf01",
+      "downloadCount": 0,
+      "id": "RA_kwDOV5mGG84xl5JR",
+      "label": "",
+      "name": "public-checkpoint-evaluation-20261204.tar.gz",
+      "size": 111071139,
+      "state": "uploaded",
+      "updatedAt": "2026-12-04T12:13:14Z",
+      "url": "https://github.com/bread-lxy/tabular-forgetting/releases/download/nanotabpfn-w0-20261126/public-checkpoint-evaluation-20261204.tar.gz"
+    },
+    {
+      "apiUrl": "https://api.github.com/repos/bread-lxy/tabular-forgetting/releases/assets/832016983",
+      "contentType": "application/json",
+      "createdAt": "2026-12-04T12:12:54Z",
+      "digest": "sha256:5d0896424cfcc60109ced673751cc38a9f3a0f0e5c5859464d210042aee73f69",
+      "downloadCount": 0,
+      "id": "RA_kwDOV5mGG84xl5JX",
+      "label": "",
+      "name": "public-evaluation-manifest-20261204.json",
+      "size": 539362,
+      "state": "uploaded",
+      "updatedAt": "2026-12-04T12:12:55Z",
+      "url": "https://github.com/bread-lxy/tabular-forgetting/releases/download/nanotabpfn-w0-20261126/public-evaluation-manifest-20261204.json"
+    },
+    {
+      "apiUrl": "https://api.github.com/repos/bread-lxy/tabular-forgetting/releases/assets/832016969",
+      "contentType": "text/plain; charset=utf-8",
+      "createdAt": "2026-12-04T12:12:54Z",
+      "digest": "sha256:652b924cc977284cf82ddc0f19e874917b9da4cfdeab7b3e55a4bb0061460fc2",
+      "downloadCount": 0,
+      "id": "RA_kwDOV5mGG84xl5JJ",
+      "label": "",
+      "name": "public-evaluation-SHA256SUMS-20261204.txt",
+      "size": 220,
+      "state": "uploaded",
+      "updatedAt": "2026-12-04T12:12:54Z",
+      "url": "https://github.com/bread-lxy/tabular-forgetting/releases/download/nanotabpfn-w0-20261126/public-evaluation-SHA256SUMS-20261204.txt"
+    }
+  ]
+}
